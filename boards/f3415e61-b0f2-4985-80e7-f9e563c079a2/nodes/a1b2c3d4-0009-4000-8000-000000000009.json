@@ -58,7 +58,5 @@
     ],
     "description": "Assign screen reached from the Bobby-only selection. Assign By defaults to Contact, showing Bobby as the only chip. By Group is enabled since Bobby's signal belongs to Wed/Sat Play. No project chosen yet."
   },
-  "hash": "s4lg9n",
-  "timestamp": 1789908115464,
-  "userId": "65dd089f-4c31-4a78-bc8c-1d923d44e2bb"
+  "hash": "s4lg9n"
 }

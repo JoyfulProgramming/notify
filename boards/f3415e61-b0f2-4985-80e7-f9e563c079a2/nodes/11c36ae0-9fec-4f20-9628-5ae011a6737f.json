@@ -37,7 +37,5 @@
     ],
     "description": "Same in-progress Assign screen state as AssignFlowView, now with assignMode='Group' — affectedGroups is recomputed as distinct(groupId) across signalIds, dropping any signal whose groupId is empty (e.g. Pete's signal 2 in the example selection)."
   },
-  "hash": "5wmprd",
-  "timestamp": 1756796105000,
-  "userId": null
+  "hash": "5wmprd"
 }

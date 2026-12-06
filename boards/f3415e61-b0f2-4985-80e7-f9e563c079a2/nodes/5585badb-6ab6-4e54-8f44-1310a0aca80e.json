@@ -45,12 +45,7 @@
       }
     ],
     "linkedTo": null,
-    "listElement": true,
-    "changedAttributes": [
-      "meta.title"
-    ]
+    "listElement": true
   },
-  "hash": "14dekcq",
-  "timestamp": 1789630000004,
-  "userId": null
+  "hash": "14dekcq"
 }

@@ -71,12 +71,7 @@
         "cardinality": "Single"
       }
     ],
-    "version": 6,
-    "changedAttributes": [
-      "meta.pages"
-    ]
+    "version": 6
   },
-  "hash": "ms1mwj",
-  "timestamp": 1788185403103,
-  "userId": null
+  "hash": "ms1mwj"
 }

@@ -58,7 +58,5 @@
     ],
     "description": "Step 7: Assign screen reached from step 4's selection (1 Mike + 1 Kathleen signal). Assign By defaults to Contact and is the only usable option — By Group is rendered disabled/greyed because neither selected signal belongs to a WhatsApp group. No project chosen yet."
   },
-  "hash": "bvf4sm",
-  "timestamp": 1789908084023,
-  "userId": "65dd089f-4c31-4a78-bc8c-1d923d44e2bb"
+  "hash": "bvf4sm"
 }

@@ -67,7 +67,5 @@
     "description": "Local demonstration copy of SignalsListView's post-assignment state: same rows as SignalsListView, but Mike's and Kathleen's signals now carry assignedProject='2M' after the By-Contact confirm.",
     "listElement": true
   },
-  "hash": "q7t547",
-  "timestamp": 1789650000001,
-  "userId": null
+  "hash": "q7t547"
 }

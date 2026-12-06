@@ -55,7 +55,5 @@
     "description": "Folds Sender Rule Created (add) and Sender Rule Deleted (remove by ruleId, e.g. when the owning project is deleted). Auto-Assign Signal reads this view, so a removed rule stops matching future signals immediately.",
     "listElement": true
   },
-  "hash": "121zprz",
-  "timestamp": 1789437205970,
-  "userId": "65dd089f-4c31-4a78-bc8c-1d923d44e2bb"
+  "hash": "121zprz"
 }

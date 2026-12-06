@@ -39,12 +39,7 @@
     "linkedTo": null,
     "listElement": false,
     "todoListElement": false,
-    "createsAggregate": false,
-    "changedAttributes": [
-      "meta.fields"
-    ]
+    "createsAggregate": false
   },
-  "hash": "2ferah",
-  "timestamp": 1790029171194,
-  "userId": null
+  "hash": "2ferah"
 }

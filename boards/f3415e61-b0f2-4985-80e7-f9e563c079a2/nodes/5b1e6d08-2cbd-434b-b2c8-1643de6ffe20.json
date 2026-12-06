@@ -50,7 +50,5 @@
     ],
     "description": "Fed by the same SignalsByGroupView readmodel as the base 'grouped by Group' screen. Reflects the carried-over selection from step 4 (1 Mike + 1 Kathleen signal) — both are group-less, so they fall into the 'None' pseudo-group alongside Steve's ungrouped signal (4 total). Since only 2 of those 4 are selected, the None row renders indeterminate."
   },
-  "hash": "ygnwsq",
-  "timestamp": 1789908079082,
-  "userId": "65dd089f-4c31-4a78-bc8c-1d923d44e2bb"
+  "hash": "ygnwsq"
 }

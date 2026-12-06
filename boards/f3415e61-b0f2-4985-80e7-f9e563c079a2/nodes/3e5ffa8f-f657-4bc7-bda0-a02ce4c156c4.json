@@ -58,12 +58,7 @@
     "linkedTo": null,
     "listElement": true,
     "todoListElement": false,
-    "createsAggregate": false,
-    "changedAttributes": [
-      "meta.title"
-    ]
+    "createsAggregate": false
   },
-  "hash": "6fp784",
-  "timestamp": 1789630000003,
-  "userId": null
+  "hash": "6fp784"
 }

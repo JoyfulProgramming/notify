@@ -48,7 +48,5 @@
     "description": "The lookup table for project colours. 'order', 'colour', and 'hex' are static reference data (not built from any event) — 'colour' is the stable name used everywhere else in the model, 'hex' is only ever resolved here, and 'order' is the fixed cycle position (1–6) that 'Next colour' advances through and wraps at. 'used' is the one derived field: folds ProjectCreated (colour becomes used) and ProjectDeleted (colour becomes free again once its owning project is deleted).",
     "listElement": true
   },
-  "hash": "1i63r30",
-  "timestamp": 1756533900000,
-  "userId": null
+  "hash": "1i63r30"
 }

@@ -15,12 +15,7 @@
     "type": "SLICE_BORDER",
     "colId": "f10c2f3d-1bca-41cf-b982-1b9bb5a2835c",
     "title": "ProjectRosterView (Create Project)",
-    "linkedTo": null,
-    "changedAttributes": [
-      "meta.title"
-    ]
+    "linkedTo": null
   },
-  "hash": "1vx5hd7",
-  "timestamp": 1789630000001,
-  "userId": null
+  "hash": "1vx5hd7"
 }

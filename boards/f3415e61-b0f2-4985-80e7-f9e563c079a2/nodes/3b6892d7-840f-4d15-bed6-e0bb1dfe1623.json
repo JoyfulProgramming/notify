@@ -13,7 +13,10 @@
   },
   "meta": {
     "type": "SLICE_BORDER",
-    "title": "Sender Rules View"
+    "colId": "57cb0d8a-13ea-49cc-bff6-418642a08abc",
+    "title": "Sender Rules View",
+    "linkedTo": null,
+    "sliceStatus": "Created"
   },
-  "hash": "1xmwghb"
+  "hash": "1mm3qkd"
 }

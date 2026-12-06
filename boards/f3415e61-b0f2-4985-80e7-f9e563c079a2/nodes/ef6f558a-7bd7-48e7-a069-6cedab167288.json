@@ -58,12 +58,7 @@
         "cardinality": "List"
       }
     ],
-    "linkedTo": null,
-    "changedAttributes": [
-      "meta.fields"
-    ]
+    "linkedTo": null
   },
-  "hash": "icvvkj",
-  "timestamp": 1790030075886,
-  "userId": null
+  "hash": "icvvkj"
 }

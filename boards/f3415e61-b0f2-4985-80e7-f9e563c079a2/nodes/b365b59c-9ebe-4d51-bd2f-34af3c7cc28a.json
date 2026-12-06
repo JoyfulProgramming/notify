@@ -54,12 +54,7 @@
         "mapping": "derived:previewShorthand(name)",
         "cardinality": "Single"
       }
-    ],
-    "changedAttributes": [
-      "meta.pages"
     ]
   },
-  "hash": "1or3caa",
-  "timestamp": 1788185440049,
-  "userId": null
+  "hash": "1or3caa"
 }

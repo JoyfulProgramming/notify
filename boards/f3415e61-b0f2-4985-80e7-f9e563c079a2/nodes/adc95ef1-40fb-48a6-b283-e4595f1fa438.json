@@ -33,7 +33,5 @@
     "description": "The id-to-name lookup for groups — folds Signal Captured, one row per distinct groupId (never per name). groupName is not unique: two different WhatsApp groups can share a display name, so nothing anywhere should key or dedupe on it. 'name' always reflects the most recently seen groupName for that groupId, since a group's display name can drift over time.",
     "listElement": true
   },
-  "hash": "1cfbf6x",
-  "timestamp": 1756536200000,
-  "userId": null
+  "hash": "1cfbf6x"
 }

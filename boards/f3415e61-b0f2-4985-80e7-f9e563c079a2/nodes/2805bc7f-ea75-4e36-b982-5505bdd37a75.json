@@ -42,12 +42,7 @@
         "cardinality": "Single"
       }
     ],
-    "linkedTo": null,
-    "changedAttributes": [
-      "meta.fields"
-    ]
+    "linkedTo": null
   },
-  "hash": "1wcs3mi",
-  "timestamp": 1790029171194,
-  "userId": null
+  "hash": "1wcs3mi"
 }

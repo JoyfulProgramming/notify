@@ -46,12 +46,7 @@
     ],
     "linkedTo": null,
     "description": "Purely forward-looking. Says what stops happening going forward once this project is deleted — never implies anything about past/already-delivered notifications, which remain exactly as they were (immutable history).",
-    "listElement": true,
-    "changedAttributes": [
-      "meta.listElement"
-    ]
+    "listElement": true
   },
-  "hash": "10vg2vu",
-  "timestamp": 1789610000004,
-  "userId": null
+  "hash": "10vg2vu"
 }

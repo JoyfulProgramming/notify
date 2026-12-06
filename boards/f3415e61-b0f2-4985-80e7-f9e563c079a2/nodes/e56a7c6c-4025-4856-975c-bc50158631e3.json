@@ -30,7 +30,5 @@
     ],
     "description": "Drives the in-progress Assign screen: which signals are being assigned and which Assign-By mode is currently selected (starts at the default from AssignFlowOpened, then updates in place when AssignModeSwitchedToGroup/Contact occurs — no navigation, same screen re-renders)."
   },
-  "hash": "1x7ljkg",
-  "timestamp": 1756796102000,
-  "userId": null
+  "hash": "1x7ljkg"
 }

@@ -58,12 +58,7 @@
         "mapping": "ProjectDetailView.scheduleId",
         "cardinality": "Single"
       }
-    ],
-    "changedAttributes": [
-      "meta.pages"
     ]
   },
-  "hash": "qnqiq7",
-  "timestamp": 1788187685671,
-  "userId": null
+  "hash": "qnqiq7"
 }

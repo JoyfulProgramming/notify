@@ -50,12 +50,7 @@
         "cardinality": "Single"
       }
     ],
-    "version": 7,
-    "changedAttributes": [
-      "meta.pages"
-    ]
+    "version": 7
   },
-  "hash": "w2swu9",
-  "timestamp": 1788187665893,
-  "userId": null
+  "hash": "w2swu9"
 }

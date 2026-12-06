@@ -23,12 +23,7 @@
     ],
     "linkedTo": null,
     "description": "Local demonstration copy of SignalsListView's post-archive state used for this walkthrough: rows whose signalId is NOT in SignalsArchived.signalIds. Shows the partial-archive case (3 of 9 rows removed, 6 remain) as a companion to the full-archive/inbox-zero walkthrough built earlier.",
-    "listElement": true,
-    "changedAttributes": [
-      "meta.listElement"
-    ]
+    "listElement": true
   },
-  "hash": "3s4zsb",
-  "timestamp": 1789610000002,
-  "userId": null
+  "hash": "3s4zsb"
 }

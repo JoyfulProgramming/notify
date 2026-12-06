@@ -13,10 +13,9 @@
   },
   "meta": {
     "type": "SLICE_BORDER",
+    "colId": "39b1dff0-0142-48cf-8472-7724eb7c1ed5",
     "title": "Rules Pending Deletion",
     "linkedTo": null
   },
-  "hash": "eubng5",
-  "timestamp": 1789640000001,
-  "userId": null
+  "hash": "eubng5"
 }

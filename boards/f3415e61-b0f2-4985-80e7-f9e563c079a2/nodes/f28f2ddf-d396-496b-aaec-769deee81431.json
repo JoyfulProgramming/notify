@@ -24,7 +24,5 @@
     ],
     "description": "Tracks which palette colour NAME is currently selected in the in-progress Create Project dialog for this session. Before any ProjectColourSelected event, defaults to the first ProjectColourPaletteView entry not already present in ProjectRosterView.colour. To render, look up this name in ProjectColourPaletteView for its hex value."
   },
-  "hash": "1qt34rl",
-  "timestamp": 1756533203000,
-  "userId": null
+  "hash": "1qt34rl"
 }

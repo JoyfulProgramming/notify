@@ -47,12 +47,7 @@
       }
     ],
     "linkedTo": null,
-    "listElement": true,
-    "changedAttributes": [
-      "meta.listElement"
-    ]
+    "listElement": true
   },
-  "hash": "1wi2yve",
-  "timestamp": 1789610000005,
-  "userId": null
+  "hash": "1wi2yve"
 }

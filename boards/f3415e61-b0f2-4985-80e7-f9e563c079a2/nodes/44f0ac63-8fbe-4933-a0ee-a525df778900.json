@@ -37,12 +37,7 @@
         "mapping": "ProjectDeletionImpactView.futureImpactStatement",
         "cardinality": "List"
       }
-    ],
-    "changedAttributes": [
-      "meta.fields"
     ]
   },
-  "hash": "18zcreh",
-  "timestamp": 1756535101000,
-  "userId": null
+  "hash": "18zcreh"
 }

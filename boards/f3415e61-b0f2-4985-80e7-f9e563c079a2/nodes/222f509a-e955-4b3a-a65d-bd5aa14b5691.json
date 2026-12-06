@@ -24,13 +24,7 @@
     "linkedTo": null,
     "listElement": false,
     "todoListElement": false,
-    "createsAggregate": false,
-    "changedAttributes": [
-      "meta.title",
-      "meta.fields"
-    ]
+    "createsAggregate": false
   },
-  "hash": "aawb65",
-  "timestamp": 1790028957320,
-  "userId": null
+  "hash": "aawb65"
 }

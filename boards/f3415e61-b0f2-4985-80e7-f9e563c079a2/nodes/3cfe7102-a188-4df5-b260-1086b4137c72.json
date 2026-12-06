@@ -46,12 +46,7 @@
         "cardinality": "Single"
       }
     ],
-    "linkedTo": "fafc2953-273b-41d1-9117-eec6b3a441d8",
-    "changedAttributes": [
-      "meta.linkedTo"
-    ]
+    "linkedTo": "fafc2953-273b-41d1-9117-eec6b3a441d8"
   },
-  "hash": "1k73qgg",
-  "timestamp": 1788183460697,
-  "userId": null
+  "hash": "1k73qgg"
 }

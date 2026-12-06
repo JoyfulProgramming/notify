@@ -15,12 +15,7 @@
     "type": "SLICE_BORDER",
     "colId": "8262dd16-3c78-4c16-b146-4b32f6387a00",
     "title": "AssignFlowView (from None-grouping list)",
-    "linkedTo": null,
-    "changedAttributes": [
-      "meta.title"
-    ]
+    "linkedTo": null
   },
-  "hash": "wklykm",
-  "timestamp": 1789750000005,
-  "userId": null
+  "hash": "wklykm"
 }

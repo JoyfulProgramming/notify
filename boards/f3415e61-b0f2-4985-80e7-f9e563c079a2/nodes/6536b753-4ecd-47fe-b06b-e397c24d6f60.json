@@ -5,6 +5,7 @@
     "x": -434.22129851168756,
     "y": 8894.385215231192
   },
+  "data": {},
   "meta": {
     "type": "CHAPTER",
     "title": "Bulma Form Demo",
@@ -127,7 +128,5 @@
       ]
     }
   },
-  "hash": null,
-  "timestamp": 1790031030597,
-  "userId": "65dd089f-4c31-4a78-bc8c-1d923d44e2bb"
+  "hash": "ikhxgz"
 }

@@ -51,12 +51,7 @@
         "mapping": "session:selectedProjectId",
         "cardinality": "Single"
       }
-    ],
-    "changedAttributes": [
-      "meta.pages"
     ]
   },
-  "hash": "1xydy95",
-  "timestamp": 1788187675248,
-  "userId": null
+  "hash": "1xydy95"
 }

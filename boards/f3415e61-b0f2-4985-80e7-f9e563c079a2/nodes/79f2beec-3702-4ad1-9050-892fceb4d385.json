@@ -29,12 +29,7 @@
       }
     ],
     "linkedTo": null,
-    "description": "Fired by pressing 'Assign' on the None-grouping Signals List once one or more individual signals are ticked. Defaults the resulting Assign screen to 'By Contact' since a None-grouping selection can span multiple unrelated contacts.",
-    "changedAttributes": [
-      "meta.title"
-    ]
+    "description": "Fired by pressing 'Assign' on the None-grouping Signals List once one or more individual signals are ticked. Defaults the resulting Assign screen to 'By Contact' since a None-grouping selection can span multiple unrelated contacts."
   },
-  "hash": "zym1hz",
-  "timestamp": 1789750000001,
-  "userId": null
+  "hash": "zym1hz"
 }

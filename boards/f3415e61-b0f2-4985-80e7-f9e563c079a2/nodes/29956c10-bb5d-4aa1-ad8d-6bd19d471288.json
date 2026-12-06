@@ -36,13 +36,7 @@
       }
     ],
     "linkedTo": null,
-    "description": "Drives the Assign Preview (None selection) screen — the selected signals and their distinct contacts, shown as icon chips under CONTACTS.",
-    "changedAttributes": [
-      "meta.title",
-      "meta.fields"
-    ]
+    "description": "Drives the Assign Preview (None selection) screen — the selected signals and their distinct contacts, shown as icon chips under CONTACTS."
   },
-  "hash": "lk7yl8",
-  "timestamp": 1789750000003,
-  "userId": null
+  "hash": "lk7yl8"
 }

@@ -67,7 +67,5 @@
     "description": "Local demonstration copy of SignalsListView's post-assignment state: same rows as SignalsListView, but every signal in Wed/Sat Play (Bobby, Rich, Michael) now carries assignedProject='3F' after the By-Group confirm.",
     "listElement": true
   },
-  "hash": "14q8vit",
-  "timestamp": 1789650000002,
-  "userId": null
+  "hash": "14q8vit"
 }

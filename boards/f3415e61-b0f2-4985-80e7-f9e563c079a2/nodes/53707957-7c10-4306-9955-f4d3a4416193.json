@@ -39,12 +39,7 @@
       }
     ],
     "linkedTo": null,
-    "listElement": true,
-    "changedAttributes": [
-      "meta.listElement"
-    ]
+    "listElement": true
   },
-  "hash": "i21x96",
-  "timestamp": 1789610000001,
-  "userId": null
+  "hash": "i21x96"
 }
