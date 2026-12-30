@@ -16,39 +16,38 @@
         "name": "survivingContactId",
         "type": "UUID",
         "example": "contact_mike",
-        "mapping": "ContactsView or SimilarContactsView.contactId, the contact to keep",
+        "mapping": "ContactsView.contactId, the contact to keep",
         "cardinality": "Single"
       },
       {
         "name": "mergedContactIds",
         "type": "UUID",
         "example": "[\"contact_mike_jones\",\"contact_mike_smith\"]",
-        "mapping": "ContactsView or SimilarContactsView.contactId for every other ticked contact",
+        "mapping": "ContactsView.contactId for every other ticked contact",
         "cardinality": "List"
       },
       {
         "name": "name",
         "type": "String",
         "example": "Mike",
-        "mapping": "user-entered, starts as ContactsView or SimilarContactsView.name of the kept contact",
+        "mapping": "user-entered, starts as ContactsView.name of the kept contact",
         "cardinality": "Single"
       },
       {
         "name": "projectId",
         "type": "String",
         "example": "2M",
-        "mapping": "user-selected from ContactsView or SimilarContactsView.ruleProjectId",
+        "mapping": "user-selected from ContactsView.ruleProjectId",
         "cardinality": "Single"
       }
     ],
     "linkedTo": null,
     "backgroundColor": "#ffffff",
     "changedAttributes": [
-      "meta.pages",
       "meta.fields"
     ]
   },
-  "hash": "r7os4p",
-  "timestamp": 1798654792316,
+  "hash": "ndlwg9",
+  "timestamp": 1798655329726,
   "userId": null
 }
