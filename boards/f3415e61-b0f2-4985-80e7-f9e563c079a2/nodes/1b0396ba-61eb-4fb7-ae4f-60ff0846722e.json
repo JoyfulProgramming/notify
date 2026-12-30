@@ -8,6 +8,7 @@
   "meta": {
     "type": "SCENARIO",
     "title": "",
+    "linkedTo": null,
     "storylines": [
       {
         "id": "5e1a2000-0000-4000-8000-000000000003",
@@ -23,8 +24,8 @@
           },
           {
             "type": "EVENT",
-            "refId": "8fb2030e-208f-4d43-b770-03328c36fb0d",
-            "title": "Signal Assigned To Project",
+            "refId": "08281ae3-97b1-4d8e-966a-eac634d814df",
+            "title": "Signals Assigned To Project",
             "instanceId": "5e1a2000-0000-4000-8000-000000000032"
           },
           {
@@ -63,9 +64,304 @@
         "description": "Only a manual assignment opens this todo item - an auto-assigned signal already matched an existing rule, so no new rule is needed."
       }
     ],
+    "changedAttributes": [
+      "meta.givenWhenThenScenario",
+      "meta.storylines"
+    ],
     "givenWhenThenScenario": {
-      "scenarios": []
+      "scenarios": [
+        {
+          "id": "73505514-38fc-4e1a-aa00-6bc8c89f0577",
+          "then": [
+            {
+              "id": "a299a501-e660-49c4-9a8d-062c7ba91ae9",
+              "type": "READMODEL",
+              "title": "Signals Awaiting Rule Creation"
+            }
+          ],
+          "when": [],
+          "given": [
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_mike_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Mike"
+                }
+              ]
+            },
+            {
+              "id": "08281ae3-97b1-4d8e-966a-eac634d814df",
+              "type": "EVENT",
+              "title": "Signals Assigned To Project",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_mike_1\"]"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                },
+                {
+                  "name": "assignedBy",
+                  "example": "user"
+                }
+              ]
+            }
+          ],
+          "title": "Assigning by Contact asks for a contact rule",
+          "examples": [
+            {
+              "sender_id": "Mike",
+              "signal_id": "sig_mike_1",
+              "project_id": "2M",
+              "assign_mode": "Contact"
+            }
+          ]
+        },
+        {
+          "id": "176d5026-4b55-4bd0-a366-b29d9266a9ac",
+          "then": [
+            {
+              "id": "a299a501-e660-49c4-9a8d-062c7ba91ae9",
+              "type": "READMODEL",
+              "title": "Signals Awaiting Rule Creation"
+            }
+          ],
+          "when": [],
+          "given": [
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_bobby_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Bobby Willis"
+                },
+                {
+                  "name": "groupId",
+                  "example": "grp_8821"
+                }
+              ]
+            },
+            {
+              "id": "dffaa071-c863-4469-bcb7-b6b2fffd84c5",
+              "type": "EVENT",
+              "title": "Signals Assigned To Project",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_bobby_1\"]"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Group"
+                },
+                {
+                  "name": "projectId",
+                  "example": "3F"
+                },
+                {
+                  "name": "assignedBy",
+                  "example": "user"
+                }
+              ]
+            }
+          ],
+          "title": "Assigning by Group asks for a group rule",
+          "examples": [
+            {
+              "group_id": "grp_8821",
+              "signal_id": "sig_bobby_1",
+              "project_id": "3F",
+              "assign_mode": "Group"
+            }
+          ]
+        },
+        {
+          "id": "a899eafc-073f-4e0a-9e63-387eb4ee8c36",
+          "then": [
+            {
+              "id": "a299a501-e660-49c4-9a8d-062c7ba91ae9",
+              "type": "READMODEL",
+              "title": "Signals Awaiting Rule Creation"
+            }
+          ],
+          "when": [],
+          "given": [
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_bobby_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Bobby Willis"
+                },
+                {
+                  "name": "groupId",
+                  "example": "grp_8821"
+                }
+              ]
+            },
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_rich_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Rich"
+                },
+                {
+                  "name": "groupId",
+                  "example": "grp_8821"
+                }
+              ]
+            },
+            {
+              "id": "dffaa071-c863-4469-bcb7-b6b2fffd84c5",
+              "type": "EVENT",
+              "title": "Signals Assigned To Project",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_bobby_1\", \"sig_rich_1\"]"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Group"
+                },
+                {
+                  "name": "projectId",
+                  "example": "3F"
+                },
+                {
+                  "name": "assignedBy",
+                  "example": "user"
+                }
+              ]
+            }
+          ],
+          "title": "Assigning several signals from one group asks for only one rule",
+          "examples": [
+            {
+              "group_id": "grp_8821",
+              "signal_id": "sig_bobby_1",
+              "project_id": "3F",
+              "assign_mode": "Group"
+            }
+          ]
+        },
+        {
+          "id": "254346f5-9242-4d0a-b00f-b3c0b8a280a9",
+          "then": [
+            {
+              "id": "a299a501-e660-49c4-9a8d-062c7ba91ae9",
+              "type": "READMODEL",
+              "title": "Signals Awaiting Rule Creation"
+            }
+          ],
+          "when": [],
+          "given": [
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_bobby_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Bobby Willis"
+                },
+                {
+                  "name": "groupId",
+                  "example": "grp_8821"
+                }
+              ]
+            },
+            {
+              "id": "dffaa071-c863-4469-bcb7-b6b2fffd84c5",
+              "type": "EVENT",
+              "title": "Signals Assigned To Project",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_bobby_1\"]"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Group"
+                },
+                {
+                  "name": "projectId",
+                  "example": "3F"
+                },
+                {
+                  "name": "assignedBy",
+                  "example": "user"
+                }
+              ]
+            },
+            {
+              "id": "49affe6d-66d2-4b4e-b95d-30bae3ebcd20",
+              "type": "EVENT",
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mums_chat"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Group"
+                },
+                {
+                  "name": "projectId",
+                  "example": "3F"
+                },
+                {
+                  "name": "groupId",
+                  "example": "grp_8821"
+                }
+              ]
+            }
+          ],
+          "title": "Nothing is waiting once the group rule exists",
+          "examples": [],
+          "expectEmptyList": true
+        }
+      ]
     }
   },
-  "hash": "1dwcds0"
+  "hash": "repnjf",
+  "timestamp": 1798593670450,
+  "userId": null
 }

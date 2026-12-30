@@ -30,11 +30,25 @@
         "generated": false,
         "subfields": [],
         "cardinality": "Single"
+      },
+      {
+        "name": "groupId",
+        "type": "String",
+        "example": "grp_8821",
+        "mapping": "Signal Captured.groupId — empty for a direct message",
+        "optional": true,
+        "generated": false,
+        "cardinality": "Single"
       }
     ],
     "version": 3,
     "linkedTo": null,
-    "listElement": true
+    "listElement": true,
+    "changedAttributes": [
+      "meta.fields"
+    ]
   },
-  "hash": "g9cytz"
+  "hash": "h5syhj",
+  "timestamp": 1798593670450,
+  "userId": null
 }

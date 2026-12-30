@@ -17,7 +17,7 @@
         "name": "signalId",
         "type": "UUID",
         "example": "sig_18f2",
-        "mapping": "Signal Assigned To Project.signalId",
+        "mapping": "Signals Assigned To Project.signalIds (one row per contact or group, keeping the first signal)",
         "generated": false,
         "cardinality": "Single"
       },
@@ -25,7 +25,17 @@
         "name": "senderId",
         "type": "String",
         "example": "Mike",
-        "mapping": "Signal Captured.sender",
+        "mapping": "Signal Captured.sender — Contact rules only; empty for a Group rule",
+        "optional": true,
+        "generated": false,
+        "cardinality": "Single"
+      },
+      {
+        "name": "groupId",
+        "type": "String",
+        "example": "grp_8821",
+        "mapping": "Signal Captured.groupId — Group rules only; empty for a Contact rule",
+        "optional": true,
         "generated": false,
         "cardinality": "Single"
       },
@@ -33,7 +43,7 @@
         "name": "assignMode",
         "type": "String",
         "example": "Contact",
-        "mapping": "Signal Assigned To Project.assignMode",
+        "mapping": "Signals Assigned To Project.assignMode",
         "generated": false,
         "cardinality": "Single"
       },
@@ -41,14 +51,21 @@
         "name": "projectId",
         "type": "String",
         "example": "2M",
-        "mapping": "Signal Assigned To Project.projectId",
+        "mapping": "Signals Assigned To Project.projectId",
         "generated": false,
         "cardinality": "Single"
       }
     ],
     "version": 0,
     "linkedTo": null,
-    "listElement": true
+    "description": "Opened only by an assignment made by hand (Signals Assigned To Project, by Contact or by Group). Signal Captured is used only to look up the sender or group of the assigned signals. There is one item per contact (Contact mode) or per group (Group mode), however many signals were selected. The item closes as soon as a rule exists for that contact or group.",
+    "listElement": true,
+    "changedAttributes": [
+      "meta.fields",
+      "meta.description"
+    ]
   },
-  "hash": "198t0o1"
+  "hash": "rp677z",
+  "timestamp": 1798593670450,
+  "userId": null
 }

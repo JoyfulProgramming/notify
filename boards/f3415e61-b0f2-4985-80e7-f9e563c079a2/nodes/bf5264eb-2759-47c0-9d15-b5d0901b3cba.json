@@ -8,6 +8,10 @@
   "meta": {
     "type": "SCENARIO",
     "title": "",
+    "linkedTo": null,
+    "changedAttributes": [
+      "meta.givenWhenThenScenario"
+    ],
     "givenWhenThenScenario": {
       "scenarios": [
         {
@@ -39,30 +43,70 @@
             {
               "id": "b8d242d7-f516-472a-a168-49a409b8a0d2",
               "type": "EVENT",
-              "title": "Sender Rule Created (Mike, Contact)"
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mike"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                },
+                {
+                  "name": "senderId",
+                  "example": "Mike"
+                }
+              ]
             },
             {
               "id": "b8d242d7-f516-472a-a168-49a409b8a0d2",
               "type": "EVENT",
-              "title": "Sender Rule Created (Mum's Chat, Group)"
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mums_chat"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Group"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                },
+                {
+                  "name": "groupId",
+                  "example": "grp_8821"
+                }
+              ]
             }
           ],
           "title": "Impact preview lists sender and group rules that will be deleted, framed as future impact only",
           "examples": [
             {
+              "rule_name": "Mike",
               "rule_sender_id": "Mike",
               "rule_assign_mode": "Contact",
               "future_impact_statement": "Future messages from Mike will not be assigned to this project"
             },
             {
-              "rule_sender_id": "Mum's Chat",
+              "rule_name": "Mum's Chat",
+              "rule_group_id": "grp_8821",
               "rule_assign_mode": "Group",
-              "future_impact_statement": "Future messages from Mum's Chat in this group will not be assigned to this project"
+              "future_impact_statement": "Future messages in Mum's Chat will not be assigned to this project"
             }
           ]
         }
       ]
     }
   },
-  "hash": "up9tka"
+  "hash": "1tb3pey",
+  "timestamp": 1798593670450,
+  "userId": null
 }

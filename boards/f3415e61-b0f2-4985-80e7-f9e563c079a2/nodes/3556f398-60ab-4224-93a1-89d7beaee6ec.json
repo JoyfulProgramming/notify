@@ -291,7 +291,7 @@
                 },
                 {
                   "name": "assignedBy",
-                  "example": "auto"
+                  "example": "rule"
                 }
               ]
             }
@@ -365,7 +365,7 @@
       ]
     }
   },
-  "hash": "1dzyqjg",
-  "timestamp": 1798593251405,
+  "hash": "rpapct",
+  "timestamp": 1798593670450,
   "userId": null
 }

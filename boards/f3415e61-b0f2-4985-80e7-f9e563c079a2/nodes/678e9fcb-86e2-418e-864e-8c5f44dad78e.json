@@ -15,7 +15,17 @@
         "name": "senderId",
         "type": "String",
         "example": "Mike",
-        "mapping": "Signals Awaiting Rule Creation.senderId",
+        "mapping": "Signals Awaiting Rule Creation.senderId — Contact rules only; empty for a Group rule",
+        "optional": true,
+        "generated": false,
+        "cardinality": "Single"
+      },
+      {
+        "name": "groupId",
+        "type": "String",
+        "example": "grp_8821",
+        "mapping": "Signals Awaiting Rule Creation.groupId — Group rules only; empty for a Contact rule",
+        "optional": true,
         "generated": false,
         "cardinality": "Single"
       },
@@ -36,7 +46,13 @@
         "cardinality": "Single"
       }
     ],
-    "version": 0
+    "version": 0,
+    "linkedTo": null,
+    "changedAttributes": [
+      "meta.fields"
+    ]
   },
-  "hash": "539uyp"
+  "hash": "1wh11q3",
+  "timestamp": 1798593670450,
+  "userId": null
 }

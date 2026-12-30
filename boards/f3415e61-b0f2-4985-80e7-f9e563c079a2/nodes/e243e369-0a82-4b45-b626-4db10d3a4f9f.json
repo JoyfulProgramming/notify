@@ -25,7 +25,17 @@
         "name": "senderId",
         "type": "String",
         "example": "Mike",
-        "mapping": "Sender Rule Created.senderId",
+        "mapping": "Sender Rule Created.senderId — Contact rules only; empty for a Group rule",
+        "optional": true,
+        "generated": false,
+        "cardinality": "List"
+      },
+      {
+        "name": "groupId",
+        "type": "String",
+        "example": "grp_8821",
+        "mapping": "Sender Rule Created.groupId — Group rules only; empty for a Contact rule",
+        "optional": true,
         "generated": false,
         "cardinality": "List"
       },
@@ -47,7 +57,12 @@
       }
     ],
     "linkedTo": null,
-    "listElement": true
+    "listElement": true,
+    "changedAttributes": [
+      "meta.fields"
+    ]
   },
-  "hash": "1wi2yve"
+  "hash": "v1nh7e",
+  "timestamp": 1798593670450,
+  "userId": null
 }

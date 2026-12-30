@@ -23,7 +23,17 @@
         "name": "senderId",
         "type": "String",
         "example": "Mike",
-        "mapping": "Rules Pending Deletion.senderId",
+        "mapping": "Rules Pending Deletion.senderId — Contact rules only; empty for a Group rule",
+        "optional": true,
+        "generated": false,
+        "cardinality": "Single"
+      },
+      {
+        "name": "groupId",
+        "type": "String",
+        "example": "grp_8821",
+        "mapping": "Rules Pending Deletion.groupId — Group rules only; empty for a Contact rule",
+        "optional": true,
         "generated": false,
         "cardinality": "Single"
       },
@@ -35,7 +45,13 @@
         "generated": false,
         "cardinality": "Single"
       }
+    ],
+    "linkedTo": null,
+    "changedAttributes": [
+      "meta.fields"
     ]
   },
-  "hash": "8tjd52"
+  "hash": "1yh0v62",
+  "timestamp": 1798593670450,
+  "userId": null
 }

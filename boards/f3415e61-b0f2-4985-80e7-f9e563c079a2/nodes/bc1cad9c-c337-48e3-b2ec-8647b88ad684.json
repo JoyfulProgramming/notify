@@ -8,6 +8,10 @@
   "meta": {
     "type": "SCENARIO",
     "title": "",
+    "linkedTo": null,
+    "changedAttributes": [
+      "meta.givenWhenThenScenario"
+    ],
     "givenWhenThenScenario": {
       "scenarios": [
         {
@@ -107,9 +111,97 @@
           ],
           "title": "Not triggered for a rule belonging to a different, still-active project",
           "expectEmptyList": false
+        },
+        {
+          "id": "503cea2f-965c-48ec-a830-d1b8cbbd9f03",
+          "then": [
+            {
+              "id": "7dc6497e-e611-4781-9cc0-e2ca27bff43b",
+              "type": "EVENT",
+              "title": "Sender Rule Deleted",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mums_chat"
+                },
+                {
+                  "name": "groupId",
+                  "example": "grp_8821"
+                },
+                {
+                  "name": "projectId",
+                  "example": "3F"
+                },
+                {
+                  "name": "reason",
+                  "example": "project_deleted"
+                }
+              ]
+            }
+          ],
+          "when": [
+            {
+              "id": "ae9bfd67-5bea-439f-ac9c-aea579d78fea",
+              "type": "COMMAND",
+              "title": "DeleteSenderRule",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mums_chat"
+                },
+                {
+                  "name": "groupId",
+                  "example": "grp_8821"
+                },
+                {
+                  "name": "projectId",
+                  "example": "3F"
+                }
+              ]
+            }
+          ],
+          "given": [
+            {
+              "id": "49affe6d-66d2-4b4e-b95d-30bae3ebcd20",
+              "type": "EVENT",
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mums_chat"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Group"
+                },
+                {
+                  "name": "projectId",
+                  "example": "3F"
+                },
+                {
+                  "name": "groupId",
+                  "example": "grp_8821"
+                }
+              ]
+            },
+            {
+              "id": "e1cf1a29-a225-4978-b3bd-95834e9f21d5",
+              "type": "EVENT",
+              "title": "ProjectDeleted",
+              "fields": [
+                {
+                  "name": "projectId",
+                  "example": "3F"
+                }
+              ]
+            }
+          ],
+          "title": "Deleting a project's rules removes its group rules too"
         }
       ]
     }
   },
-  "hash": "8cn5wo"
+  "hash": "209vng",
+  "timestamp": 1798593670450,
+  "userId": null
 }

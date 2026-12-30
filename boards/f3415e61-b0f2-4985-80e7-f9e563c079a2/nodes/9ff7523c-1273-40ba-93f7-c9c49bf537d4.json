@@ -11,6 +11,10 @@
     "type": "SCENARIO",
     "title": "",
     "version": 1,
+    "linkedTo": null,
+    "changedAttributes": [
+      "meta.givenWhenThenScenario"
+    ],
     "givenWhenThenScenario": {
       "scenarios": [
         {
@@ -27,27 +31,161 @@
             {
               "id": "49affe6d-66d2-4b4e-b95d-30bae3ebcd20",
               "type": "EVENT",
-              "title": "Sender Rule Created"
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mike"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                },
+                {
+                  "name": "senderId",
+                  "example": "Mike"
+                }
+              ]
+            },
+            {
+              "id": "49affe6d-66d2-4b4e-b95d-30bae3ebcd20",
+              "type": "EVENT",
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mums_chat"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Group"
+                },
+                {
+                  "name": "projectId",
+                  "example": "3F"
+                },
+                {
+                  "name": "groupId",
+                  "example": "grp_8821"
+                }
+              ]
             }
           ],
-          "title": "Sender Rules View accumulates one row per rule created",
+          "title": "Sender Rules View accumulates one row per rule created, for contacts and groups",
           "examples": [
             {
-              "rule_id": "rule-mike-1",
+              "rule_id": "rule_mike",
               "sender_id": "Mike",
               "project_id": "2M",
               "assign_mode": "Contact"
             },
             {
-              "rule_id": "rule-dave-1",
-              "sender_id": "Dave",
+              "rule_id": "rule_mums_chat",
+              "group_id": "grp_8821",
               "project_id": "3F",
               "assign_mode": "Group"
+            }
+          ]
+        },
+        {
+          "id": "8937108e-44b0-4d01-9f9c-d1142564abdc",
+          "then": [
+            {
+              "id": "0d397ca4-2c7e-4cef-8d27-8de66f0b0b08",
+              "type": "READMODEL",
+              "title": "Sender Rules View"
+            }
+          ],
+          "when": [],
+          "given": [
+            {
+              "id": "49affe6d-66d2-4b4e-b95d-30bae3ebcd20",
+              "type": "EVENT",
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mike"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                },
+                {
+                  "name": "senderId",
+                  "example": "Mike"
+                }
+              ]
+            },
+            {
+              "id": "49affe6d-66d2-4b4e-b95d-30bae3ebcd20",
+              "type": "EVENT",
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mums_chat"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Group"
+                },
+                {
+                  "name": "projectId",
+                  "example": "3F"
+                },
+                {
+                  "name": "groupId",
+                  "example": "grp_8821"
+                }
+              ]
+            },
+            {
+              "id": "7dc6497e-e611-4781-9cc0-e2ca27bff43b",
+              "type": "EVENT",
+              "title": "Sender Rule Deleted",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mums_chat"
+                },
+                {
+                  "name": "groupId",
+                  "example": "grp_8821"
+                },
+                {
+                  "name": "projectId",
+                  "example": "3F"
+                },
+                {
+                  "name": "reason",
+                  "example": "project_deleted"
+                }
+              ]
+            }
+          ],
+          "title": "A deleted group rule is removed and the contact rule stays",
+          "examples": [
+            {
+              "rule_id": "rule_mike",
+              "sender_id": "Mike",
+              "project_id": "2M",
+              "assign_mode": "Contact"
             }
           ]
         }
       ]
     }
   },
-  "hash": "1ryz1cl"
+  "hash": "7sso04",
+  "timestamp": 1798593670450,
+  "userId": null
 }

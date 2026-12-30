@@ -11,6 +11,9 @@
     "type": "SCENARIO",
     "title": "",
     "linkedTo": null,
+    "changedAttributes": [
+      "meta.givenWhenThenScenario"
+    ],
     "givenWhenThenScenario": {
       "scenarios": [
         {
@@ -19,31 +22,89 @@
             {
               "id": "49affe6d-66d2-4b4e-b95d-30bae3ebcd20",
               "type": "EVENT",
-              "title": "Sender Rule Created"
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mike"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                },
+                {
+                  "name": "senderId",
+                  "example": "Mike"
+                }
+              ]
             }
           ],
           "when": [
             {
               "id": "678e9fcb-86e2-418e-864e-8c5f44dad78e",
               "type": "COMMAND",
-              "title": "CreateSenderRule"
+              "title": "CreateSenderRule",
+              "fields": [
+                {
+                  "name": "senderId",
+                  "example": "Mike"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                }
+              ]
             }
           ],
           "given": [
             {
-              "id": "8fb2030e-208f-4d43-b770-03328c36fb0d",
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
               "type": "EVENT",
-              "title": "Signal Assigned To Project"
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_mike_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Mike"
+                }
+              ]
+            },
+            {
+              "id": "08281ae3-97b1-4d8e-966a-eac634d814df",
+              "type": "EVENT",
+              "title": "Signals Assigned To Project",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_mike_1\"]"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                },
+                {
+                  "name": "assignedBy",
+                  "example": "user"
+                }
+              ]
             }
           ],
-          "title": "Create a sender rule after a manual assignment by Contact",
-          "examples": [
-            {
-              "sender_id": "Mike",
-              "project_id": "2M",
-              "assign_mode": "Contact"
-            }
-          ]
+          "title": "Create a sender rule after a manual assignment by Contact"
         },
         {
           "id": "5e1a1000-0000-4000-8000-000000000011",
@@ -51,31 +112,210 @@
             {
               "id": "49affe6d-66d2-4b4e-b95d-30bae3ebcd20",
               "type": "EVENT",
-              "title": "Sender Rule Created"
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mums_chat"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Group"
+                },
+                {
+                  "name": "projectId",
+                  "example": "3F"
+                },
+                {
+                  "name": "groupId",
+                  "example": "grp_8821"
+                }
+              ]
             }
           ],
           "when": [
             {
               "id": "678e9fcb-86e2-418e-864e-8c5f44dad78e",
               "type": "COMMAND",
-              "title": "CreateSenderRule"
+              "title": "CreateSenderRule",
+              "fields": [
+                {
+                  "name": "groupId",
+                  "example": "grp_8821"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Group"
+                },
+                {
+                  "name": "projectId",
+                  "example": "3F"
+                }
+              ]
             }
           ],
           "given": [
             {
-              "id": "8fb2030e-208f-4d43-b770-03328c36fb0d",
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
               "type": "EVENT",
-              "title": "Signal Assigned To Project"
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_bobby_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Bobby Willis"
+                },
+                {
+                  "name": "groupId",
+                  "example": "grp_8821"
+                }
+              ]
+            },
+            {
+              "id": "dffaa071-c863-4469-bcb7-b6b2fffd84c5",
+              "type": "EVENT",
+              "title": "Signals Assigned To Project",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_bobby_1\"]"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Group"
+                },
+                {
+                  "name": "projectId",
+                  "example": "3F"
+                },
+                {
+                  "name": "assignedBy",
+                  "example": "user"
+                }
+              ]
             }
           ],
-          "title": "Create a sender rule after a manual assignment by Group",
-          "examples": [
+          "title": "Create a sender rule after a manual assignment by Group"
+        },
+        {
+          "id": "4d6a515d-3d8a-402b-bf34-0a7a5b1f1cbb",
+          "then": [
             {
-              "sender_id": "Humanists Group",
-              "project_id": "3F",
-              "assign_mode": "Group"
+              "id": "49affe6d-66d2-4b4e-b95d-30bae3ebcd20",
+              "type": "EVENT",
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mums_chat"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Group"
+                },
+                {
+                  "name": "projectId",
+                  "example": "3F"
+                },
+                {
+                  "name": "groupId",
+                  "example": "grp_8821"
+                }
+              ]
             }
-          ]
+          ],
+          "when": [
+            {
+              "id": "678e9fcb-86e2-418e-864e-8c5f44dad78e",
+              "type": "COMMAND",
+              "title": "CreateSenderRule",
+              "fields": [
+                {
+                  "name": "groupId",
+                  "example": "grp_8821"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Group"
+                },
+                {
+                  "name": "projectId",
+                  "example": "3F"
+                }
+              ]
+            }
+          ],
+          "given": [
+            {
+              "id": "49affe6d-66d2-4b4e-b95d-30bae3ebcd20",
+              "type": "EVENT",
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mike"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                },
+                {
+                  "name": "senderId",
+                  "example": "Mike"
+                }
+              ]
+            },
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_bobby_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Bobby Willis"
+                },
+                {
+                  "name": "groupId",
+                  "example": "grp_8821"
+                }
+              ]
+            },
+            {
+              "id": "dffaa071-c863-4469-bcb7-b6b2fffd84c5",
+              "type": "EVENT",
+              "title": "Signals Assigned To Project",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_bobby_1\"]"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Group"
+                },
+                {
+                  "name": "projectId",
+                  "example": "3F"
+                },
+                {
+                  "name": "assignedBy",
+                  "example": "user"
+                }
+              ]
+            }
+          ],
+          "title": "A group rule can be created even if someone in the group has a contact rule"
         },
         {
           "id": "5e1a1000-0000-4000-8000-000000000012",
@@ -84,26 +324,186 @@
             {
               "id": "678e9fcb-86e2-418e-864e-8c5f44dad78e",
               "type": "COMMAND",
-              "title": "CreateSenderRule"
+              "title": "CreateSenderRule",
+              "fields": [
+                {
+                  "name": "senderId",
+                  "example": "Mike"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                }
+              ]
             }
           ],
           "given": [
             {
-              "id": "8fb2030e-208f-4d43-b770-03328c36fb0d",
-              "type": "EVENT",
-              "title": "Signal Assigned To Project"
-            },
-            {
               "id": "49affe6d-66d2-4b4e-b95d-30bae3ebcd20",
               "type": "EVENT",
-              "title": "Sender Rule Created"
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mike"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                },
+                {
+                  "name": "senderId",
+                  "example": "Mike"
+                }
+              ]
+            },
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_mike_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Mike"
+                }
+              ]
+            },
+            {
+              "id": "08281ae3-97b1-4d8e-966a-eac634d814df",
+              "type": "EVENT",
+              "title": "Signals Assigned To Project",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_mike_1\"]"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                },
+                {
+                  "name": "assignedBy",
+                  "example": "user"
+                }
+              ]
             }
           ],
           "title": "Reject creating a duplicate rule for a sender that already has one",
           "examples": [],
           "expectError": true,
-          "expectEmptyList": false,
           "errorDescription": "a rule already exists for this sender"
+        },
+        {
+          "id": "317fdf2c-49a5-4f3a-aee5-d15ef3beae9a",
+          "then": [],
+          "when": [
+            {
+              "id": "678e9fcb-86e2-418e-864e-8c5f44dad78e",
+              "type": "COMMAND",
+              "title": "CreateSenderRule",
+              "fields": [
+                {
+                  "name": "groupId",
+                  "example": "grp_8821"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Group"
+                },
+                {
+                  "name": "projectId",
+                  "example": "3F"
+                }
+              ]
+            }
+          ],
+          "given": [
+            {
+              "id": "49affe6d-66d2-4b4e-b95d-30bae3ebcd20",
+              "type": "EVENT",
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mums_chat"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Group"
+                },
+                {
+                  "name": "projectId",
+                  "example": "3F"
+                },
+                {
+                  "name": "groupId",
+                  "example": "grp_8821"
+                }
+              ]
+            },
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_bobby_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Bobby Willis"
+                },
+                {
+                  "name": "groupId",
+                  "example": "grp_8821"
+                }
+              ]
+            },
+            {
+              "id": "dffaa071-c863-4469-bcb7-b6b2fffd84c5",
+              "type": "EVENT",
+              "title": "Signals Assigned To Project",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_bobby_1\"]"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Group"
+                },
+                {
+                  "name": "projectId",
+                  "example": "3F"
+                },
+                {
+                  "name": "assignedBy",
+                  "example": "user"
+                }
+              ]
+            }
+          ],
+          "title": "Reject creating a duplicate rule for a group that already has one",
+          "examples": [],
+          "expectError": true,
+          "errorDescription": "a rule already exists for this group"
         },
         {
           "id": "5e1a1000-0000-4000-8000-000000000013",
@@ -123,5 +523,7 @@
       ]
     }
   },
-  "hash": "gsj5rh"
+  "hash": "j3jb7u",
+  "timestamp": 1798593670450,
+  "userId": null
 }

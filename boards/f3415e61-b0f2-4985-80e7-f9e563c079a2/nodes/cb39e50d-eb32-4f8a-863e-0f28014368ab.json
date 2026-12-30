@@ -23,8 +23,26 @@
         "name": "ruleSenderId",
         "type": "String",
         "example": "Mike",
-        "mapping": "Sender Rule Created.senderId",
+        "mapping": "Sender Rule Created.senderId — Contact rules only; empty for a Group rule",
+        "optional": true,
         "generated": false,
+        "cardinality": "List"
+      },
+      {
+        "name": "ruleGroupId",
+        "type": "String",
+        "example": "grp_8821",
+        "mapping": "Sender Rule Created.groupId — Group rules only; empty for a Contact rule",
+        "optional": true,
+        "generated": false,
+        "cardinality": "List"
+      },
+      {
+        "name": "ruleName",
+        "type": "String",
+        "example": "Mike",
+        "mapping": "derived:ruleSenderId for a Contact rule; GroupsView.name looked up by ruleGroupId for a Group rule",
+        "generated": true,
         "cardinality": "List"
       },
       {
@@ -39,14 +57,19 @@
         "name": "futureImpactStatement",
         "type": "String",
         "example": "Future messages from Mike will not be assigned to this project",
-        "mapping": "derived:'Future messages from ' + ruleSenderId + (ruleAssignMode=='Group' ? ' in this group' : '') + ' will not be assigned to this project' — forward-tense only, no reference to past signals",
+        "mapping": "derived:'Future messages ' + (ruleAssignMode=='Group' ? 'in ' : 'from ') + ruleName + ' will not be assigned to this project' — forward-tense only, no reference to past signals",
         "generated": true,
         "cardinality": "List"
       }
     ],
     "linkedTo": null,
     "description": "Purely forward-looking. Says what stops happening going forward once this project is deleted — never implies anything about past/already-delivered notifications, which remain exactly as they were (immutable history).",
-    "listElement": true
+    "listElement": true,
+    "changedAttributes": [
+      "meta.fields"
+    ]
   },
-  "hash": "10vg2vu"
+  "hash": "1oc1u8x",
+  "timestamp": 1798593670450,
+  "userId": null
 }

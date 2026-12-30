@@ -26,9 +26,19 @@
         "name": "senderId",
         "type": "String",
         "example": "Mike",
-        "mapping": "Sender Rule Created.senderId",
+        "mapping": "Sender Rule Created.senderId — Contact rules only; empty for a Group rule",
+        "optional": true,
         "generated": false,
         "subfields": [],
+        "cardinality": "Single"
+      },
+      {
+        "name": "groupId",
+        "type": "String",
+        "example": "grp_8821",
+        "mapping": "Sender Rule Created.groupId — Group rules only; empty for a Contact rule",
+        "optional": true,
+        "generated": false,
         "cardinality": "Single"
       },
       {
@@ -53,7 +63,12 @@
     "version": 3,
     "linkedTo": null,
     "description": "Folds Sender Rule Created (add) and Sender Rule Deleted (remove by ruleId, e.g. when the owning project is deleted). Auto-Assign Signal reads this view, so a removed rule stops matching future signals immediately.",
-    "listElement": true
+    "listElement": true,
+    "changedAttributes": [
+      "meta.fields"
+    ]
   },
-  "hash": "121zprz"
+  "hash": "1h7wliv",
+  "timestamp": 1798593670450,
+  "userId": null
 }

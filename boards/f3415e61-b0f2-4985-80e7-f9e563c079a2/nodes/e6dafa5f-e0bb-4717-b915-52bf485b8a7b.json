@@ -8,6 +8,10 @@
   "meta": {
     "type": "SCENARIO",
     "title": "",
+    "linkedTo": null,
+    "changedAttributes": [
+      "meta.givenWhenThenScenario"
+    ],
     "givenWhenThenScenario": {
       "scenarios": [
         {
@@ -122,9 +126,67 @@
           ],
           "title": "A rule for a project that hasn't been deleted is not pending deletion",
           "expectEmptyList": true
+        },
+        {
+          "id": "b9e5e203-43c0-485b-bae5-c320b1c6e86b",
+          "then": [
+            {
+              "id": "e243e369-0a82-4b45-b626-4db10d3a4f9f",
+              "type": "READMODEL",
+              "title": "Rules Pending Deletion"
+            }
+          ],
+          "when": [],
+          "given": [
+            {
+              "id": "49affe6d-66d2-4b4e-b95d-30bae3ebcd20",
+              "type": "EVENT",
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mums_chat"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Group"
+                },
+                {
+                  "name": "projectId",
+                  "example": "3F"
+                },
+                {
+                  "name": "groupId",
+                  "example": "grp_8821"
+                }
+              ]
+            },
+            {
+              "id": "e1cf1a29-a225-4978-b3bd-95834e9f21d5",
+              "type": "EVENT",
+              "title": "ProjectDeleted",
+              "fields": [
+                {
+                  "name": "projectId",
+                  "example": "3F"
+                }
+              ]
+            }
+          ],
+          "title": "A group rule appears once its project is deleted",
+          "examples": [
+            {
+              "rule_id": "rule_mums_chat",
+              "group_id": "grp_8821",
+              "project_id": "3F",
+              "assign_mode": "Group"
+            }
+          ]
         }
       ]
     }
   },
-  "hash": "1f07wq6"
+  "hash": "f7ms7w",
+  "timestamp": 1798593670450,
+  "userId": null
 }

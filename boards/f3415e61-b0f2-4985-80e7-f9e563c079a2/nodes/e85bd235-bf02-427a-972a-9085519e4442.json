@@ -8,6 +8,7 @@
   "meta": {
     "type": "SCENARIO",
     "title": "",
+    "linkedTo": null,
     "storylines": [
       {
         "id": "5e1a2000-0000-4000-8000-000000000001",
@@ -61,9 +62,91 @@
         "description": "A signal opens a pending item as soon as it's captured, and the item disappears once it's assigned - by auto-assign if a rule already matches, or manually otherwise."
       }
     ],
+    "changedAttributes": [
+      "meta.givenWhenThenScenario"
+    ],
     "givenWhenThenScenario": {
-      "scenarios": []
+      "scenarios": [
+        {
+          "id": "afa685d6-0c12-421b-8731-a8f8554f891d",
+          "then": [
+            {
+              "id": "e26b6541-3e01-4a72-a471-88fe07db9b65",
+              "type": "READMODEL",
+              "title": "Unmatched Signals"
+            }
+          ],
+          "when": [],
+          "given": [
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_mike_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Mike"
+                },
+                {
+                  "name": "groupId",
+                  "example": "grp_8821"
+                }
+              ]
+            }
+          ],
+          "title": "A waiting signal records which group it came from",
+          "examples": [
+            {
+              "group_id": "grp_8821",
+              "sender_id": "Mike",
+              "signal_id": "sig_mike_1"
+            }
+          ]
+        },
+        {
+          "id": "2064c229-4cef-4f67-97f9-7bfeafeb3697",
+          "then": [
+            {
+              "id": "e26b6541-3e01-4a72-a471-88fe07db9b65",
+              "type": "READMODEL",
+              "title": "Unmatched Signals"
+            }
+          ],
+          "when": [],
+          "given": [
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_mike_2"
+                },
+                {
+                  "name": "sender",
+                  "example": "Mike"
+                }
+              ]
+            }
+          ],
+          "title": "A waiting direct message has no group",
+          "examples": [
+            {
+              "group_id": "",
+              "sender_id": "Mike",
+              "signal_id": "sig_mike_2"
+            }
+          ]
+        }
+      ]
     }
   },
-  "hash": "sp3s93"
+  "hash": "utwbgx",
+  "timestamp": 1798593670450,
+  "userId": null
 }

@@ -125,7 +125,7 @@
                 },
                 {
                   "name": "assignedBy",
-                  "example": "auto"
+                  "example": "rule"
                 }
               ]
             }
@@ -237,7 +237,7 @@
                 },
                 {
                   "name": "assignedBy",
-                  "example": "auto"
+                  "example": "rule"
                 }
               ]
             },
@@ -454,7 +454,7 @@
       ]
     }
   },
-  "hash": "1skvdla",
-  "timestamp": 1798593251405,
+  "hash": "1eo8d72",
+  "timestamp": 1798593670450,
   "userId": null
 }

@@ -12,7 +12,14 @@
   "meta": {
     "type": "AUTOMATION",
     "title": "Create Sender Rule",
-    "version": 0
+    "version": 0,
+    "linkedTo": null,
+    "description": "Creates one rule per item in Signals Awaiting Rule Creation. Contact mode creates a rule with senderId; Group mode creates a rule with groupId. A contact rule and a group rule can exist side by side.",
+    "changedAttributes": [
+      "meta.description"
+    ]
   },
-  "hash": "14f733p"
+  "hash": "ftxvbo",
+  "timestamp": 1798593670450,
+  "userId": null
 }

@@ -6,9 +6,7 @@
     "y": 0
   },
   "parentId": "586e58f7-7e7a-4fbd-bef6-fe1b4771028a",
-  "data": {
-    "backgroundColor": "#ffffff"
-  },
+  "data": {},
   "meta": {
     "type": "HTML_SCREEN",
     "pages": [
@@ -16,6 +14,14 @@
     ],
     "title": "What Deleting This Project Changes",
     "fields": [
+      {
+        "name": "ruleName",
+        "type": "String",
+        "example": "Mike",
+        "mapping": "ProjectDeletionImpactView.ruleName",
+        "generated": false,
+        "cardinality": "List"
+      },
       {
         "name": "ruleSenderId",
         "type": "String",
@@ -37,7 +43,14 @@
         "mapping": "ProjectDeletionImpactView.futureImpactStatement",
         "cardinality": "List"
       }
+    ],
+    "linkedTo": null,
+    "backgroundColor": "#ffffff",
+    "changedAttributes": [
+      "meta.fields"
     ]
   },
-  "hash": "18zcreh"
+  "hash": "19y3cv4",
+  "timestamp": 1798593670450,
+  "userId": null
 }
