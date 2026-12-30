@@ -31,12 +31,17 @@
         "name": "affectedContacts",
         "type": "String",
         "example": "[\"Mike\",\"Kathleen\"]",
-        "mapping": "derived:distinct(sender) across signalIds",
+        "mapping": "derived:distinct contacts (by contactId) across the selected signals, shown by name",
         "cardinality": "List"
       }
     ],
     "linkedTo": null,
-    "description": "Drives the Assign Preview (None selection) screen — the selected signals and their distinct contacts, shown as icon chips under CONTACTS."
+    "description": "Drives the Assign Preview (None selection) screen — the selected signals and their distinct contacts, shown as icon chips under CONTACTS.",
+    "changedAttributes": [
+      "meta.fields"
+    ]
   },
-  "hash": "lk7yl8"
+  "hash": "qchsoi",
+  "timestamp": 1798653301310,
+  "userId": null
 }

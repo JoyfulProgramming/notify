@@ -35,9 +35,13 @@
         "cardinality": "Single"
       }
     ],
-    "linkedTo": null
+    "linkedTo": null,
+    "description": "Moves the ticked identifiers to a new contact. At least one identifier must stay behind. The original contact keeps its rule; the new contact starts without one. Existing signals keep their project.",
+    "changedAttributes": [
+      "meta.description"
+    ]
   },
-  "hash": "17nylkv",
-  "timestamp": 1798653098200,
+  "hash": "1hefypk",
+  "timestamp": 1798653301310,
   "userId": null
 }

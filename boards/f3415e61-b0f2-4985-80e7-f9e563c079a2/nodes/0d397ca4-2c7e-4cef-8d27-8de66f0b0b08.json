@@ -23,10 +23,10 @@
         "cardinality": "Single"
       },
       {
-        "name": "senderId",
+        "name": "contactId",
         "type": "String",
-        "example": "Mike",
-        "mapping": "Sender Rule Created.senderId — Contact rules only; empty for a Group rule",
+        "example": "contact_mike",
+        "mapping": "Sender Rule Created.contactId — Contact rules only; empty for a Group rule",
         "optional": true,
         "generated": false,
         "subfields": [],
@@ -65,10 +65,10 @@
     "description": "Folds Sender Rule Created (add) and Sender Rule Deleted (remove by ruleId, when the owning project is deleted or the rule is replaced). Auto-Assign Signal reads this view, so a removed rule stops matching future signals immediately.",
     "listElement": true,
     "changedAttributes": [
-      "meta.description"
+      "meta.fields"
     ]
   },
-  "hash": "4esf71",
-  "timestamp": 1798648303675,
+  "hash": "xtd9zm",
+  "timestamp": 1798653301310,
   "userId": null
 }

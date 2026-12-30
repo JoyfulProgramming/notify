@@ -23,10 +23,10 @@
         "cardinality": "List"
       },
       {
-        "name": "ruleSenderId",
+        "name": "ruleContactId",
         "type": "String",
-        "example": "Mike",
-        "mapping": "ProjectDeletionImpactView.ruleSenderId",
+        "example": "contact_mike",
+        "mapping": "ProjectDeletionImpactView.ruleContactId",
         "cardinality": "List"
       },
       {
@@ -50,7 +50,7 @@
       "meta.fields"
     ]
   },
-  "hash": "19y3cv4",
-  "timestamp": 1798593670450,
+  "hash": "b9neov",
+  "timestamp": 1798653301310,
   "userId": null
 }

@@ -61,6 +61,10 @@
                   "example": "Bobby Willis"
                 },
                 {
+                  "name": "senderIdentifier",
+                  "example": "+447700900333"
+                },
+                {
                   "name": "groupId",
                   "example": "grp_4410"
                 }
@@ -87,7 +91,7 @@
       ]
     }
   },
-  "hash": "1fd0kmi",
-  "timestamp": 1798648728944,
+  "hash": "12z2tgq",
+  "timestamp": 1798653301310,
   "userId": null
 }

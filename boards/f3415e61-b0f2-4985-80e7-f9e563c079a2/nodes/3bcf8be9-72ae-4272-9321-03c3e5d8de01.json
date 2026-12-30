@@ -26,7 +26,7 @@
         "name": "affectedContacts",
         "type": "String",
         "example": "[\"Mike\",\"Kathleen\"]",
-        "mapping": "derived:distinct(sender) across session:selectedSignalIds",
+        "mapping": "derived:distinct contacts (by contactId) across the selected signals, shown by name",
         "cardinality": "List"
       },
       {
@@ -48,7 +48,12 @@
     "pageUrls": [
       ""
     ],
-    "description": "Follows the Mike + Kathleen 'By Contact disabled' preview: the user has now clicked the '2M Mum' project row. Confirm Assignment is enabled."
+    "description": "Follows the Mike + Kathleen 'By Contact disabled' preview: the user has now clicked the '2M Mum' project row. Confirm Assignment is enabled.",
+    "changedAttributes": [
+      "meta.fields"
+    ]
   },
-  "hash": "1b6kxx7"
+  "hash": "7rlvso",
+  "timestamp": 1798653301310,
+  "userId": null
 }

@@ -36,9 +36,13 @@
         "cardinality": "List"
       }
     ],
-    "linkedTo": null
+    "linkedTo": null,
+    "description": "One row per contact, listing all its identifiers. Each identifier belongs to exactly one contact. A merged contact disappears and its identifiers move to the contact that was kept.",
+    "changedAttributes": [
+      "meta.description"
+    ]
   },
-  "hash": "1fh2slq",
-  "timestamp": 1798653096709,
+  "hash": "zs81jw",
+  "timestamp": 1798653301310,
   "userId": null
 }

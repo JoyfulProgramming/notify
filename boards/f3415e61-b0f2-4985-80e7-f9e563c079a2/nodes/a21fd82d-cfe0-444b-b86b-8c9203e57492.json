@@ -35,7 +35,13 @@
         "cardinality": "Single"
       }
     ],
-    "linkedTo": null
+    "linkedTo": null,
+    "description": "Moves the selected signals and every other active signal in the same groups to the chosen project. Signals the user did not select stay put if their sender has their own contact rule, because a contact rule beats a group rule. Archived signals are frozen: they keep the project they had when they were archived.",
+    "changedAttributes": [
+      "meta.description"
+    ]
   },
-  "hash": "194cvop"
+  "hash": "zm2ipy",
+  "timestamp": 1798653301310,
+  "userId": null
 }

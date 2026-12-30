@@ -51,9 +51,13 @@
         "cardinality": "Single"
       }
     ],
-    "linkedTo": null
+    "linkedTo": null,
+    "description": "Sets of two or more contacts with the same or similar names. Names are similar when they match after ignoring capitals, accents, punctuation and spaces; when one is the start of the other in whole words (Mike / Mike Jones); or when they differ by one letter (Kathleen / Cathleen). A set disappears once its contacts are merged.",
+    "changedAttributes": [
+      "meta.description"
+    ]
   },
-  "hash": "1xrzyhk",
-  "timestamp": 1798653097027,
+  "hash": "1nb58eb",
+  "timestamp": 1798653301310,
   "userId": null
 }

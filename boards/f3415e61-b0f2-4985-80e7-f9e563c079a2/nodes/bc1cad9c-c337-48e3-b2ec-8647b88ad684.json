@@ -27,8 +27,8 @@
                   "example": "rule_9"
                 },
                 {
-                  "name": "senderId",
-                  "example": "Mike"
+                  "name": "contactId",
+                  "example": "contact_mike"
                 },
                 {
                   "name": "reason",
@@ -48,8 +48,8 @@
                   "example": "rule_9"
                 },
                 {
-                  "name": "senderId",
-                  "example": "Mike"
+                  "name": "contactId",
+                  "example": "contact_mike"
                 },
                 {
                   "name": "projectId",
@@ -69,8 +69,8 @@
                   "example": "rule_9"
                 },
                 {
-                  "name": "senderId",
-                  "example": "Mike"
+                  "name": "contactId",
+                  "example": "contact_mike"
                 }
               ]
             },
@@ -103,8 +103,8 @@
                   "example": "rule_9"
                 },
                 {
-                  "name": "senderId",
-                  "example": "Mike"
+                  "name": "contactId",
+                  "example": "contact_mike"
                 }
               ]
             }
@@ -201,7 +201,7 @@
       ]
     }
   },
-  "hash": "209vng",
-  "timestamp": 1798593670450,
+  "hash": "1d041fg",
+  "timestamp": 1798653301310,
   "userId": null
 }

@@ -12,10 +12,10 @@
     "title": "CreateSenderRule",
     "fields": [
       {
-        "name": "senderId",
+        "name": "contactId",
         "type": "String",
-        "example": "Mike",
-        "mapping": "Signals Awaiting Rule Creation.senderId — Contact rules only; empty for a Group rule",
+        "example": "contact_mike",
+        "mapping": "Signals Awaiting Rule Creation.contactId — Contact rules only; empty for a Group rule",
         "optional": true,
         "generated": false,
         "cardinality": "Single"
@@ -52,7 +52,7 @@
       "meta.fields"
     ]
   },
-  "hash": "1wh11q3",
-  "timestamp": 1798593670450,
+  "hash": "1gk6a1w",
+  "timestamp": 1798653301310,
   "userId": null
 }

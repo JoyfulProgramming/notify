@@ -17,7 +17,7 @@
         "name": "signalIds",
         "type": "String",
         "example": "[\"sig_bobby_1\"]",
-        "mapping": "AssignSignalsToProject.signalIds",
+        "mapping": "derived:AssignSignalsToProject.signalIds plus every other active signal in the same groups, except from contacts with their own rule; archived signals are never included",
         "cardinality": "List"
       },
       {
@@ -49,7 +49,12 @@
         "cardinality": "Single"
       }
     ],
-    "linkedTo": null
+    "linkedTo": null,
+    "changedAttributes": [
+      "meta.fields"
+    ]
   },
-  "hash": "1b1v40t"
+  "hash": "yzlthl",
+  "timestamp": 1798653301310,
+  "userId": null
 }

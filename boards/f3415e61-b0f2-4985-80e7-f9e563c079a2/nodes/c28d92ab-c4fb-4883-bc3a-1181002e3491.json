@@ -7,7 +7,8 @@
   },
   "parentId": "478317dc-e862-431a-bf09-41e79a63eefb",
   "data": {
-    "title": "ArchiveSignals"
+    "title": "ArchiveSignals",
+    "hasComments": true
   },
   "meta": {
     "type": "COMMAND",
@@ -21,7 +22,13 @@
         "cardinality": "List"
       }
     ],
-    "description": "Fired by the 'Archive' button on any Signals List screen (None/Contact/Group). Operates only on the currently selected signals (session:selectedSignalIds via the row checkboxes / Select All/None/Invert) — the button is inactive/disabled whenever the selection is empty. A common flow is Select All then Archive, sweeping every currently-visible signal off the screen in one go."
+    "linkedTo": null,
+    "description": "Fired by the 'Archive' button on any Signals List screen (None/Contact/Group). Operates only on the currently selected signals (session:selectedSignalIds via the row checkboxes / Select All/None/Invert) — the button is inactive/disabled whenever the selection is empty. A common flow is Select All then Archive, sweeping every currently-visible signal off the screen in one go. Archiving also freezes a signal: later assignments, rule changes and merges never change its project.",
+    "changedAttributes": [
+      "meta.description"
+    ]
   },
-  "hash": "1oamr0c"
+  "hash": "1ryords",
+  "timestamp": 1798653301310,
+  "userId": null
 }

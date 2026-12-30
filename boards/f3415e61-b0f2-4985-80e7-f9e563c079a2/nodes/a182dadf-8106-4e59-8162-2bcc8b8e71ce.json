@@ -64,6 +64,29 @@
           ],
           "given": [
             {
+              "id": "7ce2656a-652e-4a1d-856a-24dd771780f4",
+              "type": "EVENT",
+              "title": "Contact Created",
+              "fields": [
+                {
+                  "name": "contactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "identifier",
+                  "example": "+447700900111"
+                },
+                {
+                  "name": "identifierType",
+                  "example": "phone"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike"
+                }
+              ]
+            },
+            {
               "id": "49affe6d-66d2-4b4e-b95d-30bae3ebcd20",
               "type": "EVENT",
               "title": "Sender Rule Created",
@@ -81,8 +104,8 @@
                   "example": "2M"
                 },
                 {
-                  "name": "senderId",
-                  "example": "Mike"
+                  "name": "contactId",
+                  "example": "contact_mike"
                 }
               ]
             },
@@ -98,6 +121,10 @@
                 {
                   "name": "sender",
                   "example": "Mike"
+                },
+                {
+                  "name": "senderIdentifier",
+                  "example": "+447700900111"
                 }
               ]
             }
@@ -154,6 +181,29 @@
           ],
           "given": [
             {
+              "id": "7ce2656a-652e-4a1d-856a-24dd771780f4",
+              "type": "EVENT",
+              "title": "Contact Created",
+              "fields": [
+                {
+                  "name": "contactId",
+                  "example": "contact_bobby"
+                },
+                {
+                  "name": "identifier",
+                  "example": "+447700900333"
+                },
+                {
+                  "name": "identifierType",
+                  "example": "phone"
+                },
+                {
+                  "name": "name",
+                  "example": "Bobby Willis"
+                }
+              ]
+            },
+            {
               "id": "49affe6d-66d2-4b4e-b95d-30bae3ebcd20",
               "type": "EVENT",
               "title": "Sender Rule Created",
@@ -188,6 +238,10 @@
                 {
                   "name": "sender",
                   "example": "Bobby Willis"
+                },
+                {
+                  "name": "senderIdentifier",
+                  "example": "+447700900333"
                 },
                 {
                   "name": "groupId",
@@ -248,6 +302,29 @@
           ],
           "given": [
             {
+              "id": "7ce2656a-652e-4a1d-856a-24dd771780f4",
+              "type": "EVENT",
+              "title": "Contact Created",
+              "fields": [
+                {
+                  "name": "contactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "identifier",
+                  "example": "+447700900111"
+                },
+                {
+                  "name": "identifierType",
+                  "example": "phone"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike"
+                }
+              ]
+            },
+            {
               "id": "49affe6d-66d2-4b4e-b95d-30bae3ebcd20",
               "type": "EVENT",
               "title": "Sender Rule Created",
@@ -265,8 +342,8 @@
                   "example": "2M"
                 },
                 {
-                  "name": "senderId",
-                  "example": "Mike"
+                  "name": "contactId",
+                  "example": "contact_mike"
                 }
               ]
             },
@@ -305,6 +382,10 @@
                 {
                   "name": "sender",
                   "example": "Mike"
+                },
+                {
+                  "name": "senderIdentifier",
+                  "example": "+447700900111"
                 },
                 {
                   "name": "groupId",
@@ -365,6 +446,29 @@
           ],
           "given": [
             {
+              "id": "7ce2656a-652e-4a1d-856a-24dd771780f4",
+              "type": "EVENT",
+              "title": "Contact Created",
+              "fields": [
+                {
+                  "name": "contactId",
+                  "example": "contact_judith"
+                },
+                {
+                  "name": "identifier",
+                  "example": "+447700900666"
+                },
+                {
+                  "name": "identifierType",
+                  "example": "phone"
+                },
+                {
+                  "name": "name",
+                  "example": "Judith"
+                }
+              ]
+            },
+            {
               "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
               "type": "EVENT",
               "title": "Signal Captured",
@@ -376,6 +480,10 @@
                 {
                   "name": "sender",
                   "example": "Judith"
+                },
+                {
+                  "name": "senderIdentifier",
+                  "example": "+447700900666"
                 }
               ]
             }
@@ -432,6 +540,29 @@
           ],
           "given": [
             {
+              "id": "7ce2656a-652e-4a1d-856a-24dd771780f4",
+              "type": "EVENT",
+              "title": "Contact Created",
+              "fields": [
+                {
+                  "name": "contactId",
+                  "example": "contact_bobby"
+                },
+                {
+                  "name": "identifier",
+                  "example": "+447700900333"
+                },
+                {
+                  "name": "identifierType",
+                  "example": "phone"
+                },
+                {
+                  "name": "name",
+                  "example": "Bobby Willis"
+                }
+              ]
+            },
+            {
               "id": "49affe6d-66d2-4b4e-b95d-30bae3ebcd20",
               "type": "EVENT",
               "title": "Sender Rule Created",
@@ -466,6 +597,10 @@
                 {
                   "name": "sender",
                   "example": "Bobby Willis"
+                },
+                {
+                  "name": "senderIdentifier",
+                  "example": "+447700900333"
                 }
               ]
             }
@@ -522,6 +657,29 @@
           ],
           "given": [
             {
+              "id": "7ce2656a-652e-4a1d-856a-24dd771780f4",
+              "type": "EVENT",
+              "title": "Contact Created",
+              "fields": [
+                {
+                  "name": "contactId",
+                  "example": "contact_bobby"
+                },
+                {
+                  "name": "identifier",
+                  "example": "+447700900333"
+                },
+                {
+                  "name": "identifierType",
+                  "example": "phone"
+                },
+                {
+                  "name": "name",
+                  "example": "Bobby Willis"
+                }
+              ]
+            },
+            {
               "id": "49affe6d-66d2-4b4e-b95d-30bae3ebcd20",
               "type": "EVENT",
               "title": "Sender Rule Created",
@@ -556,6 +714,10 @@
                 {
                   "name": "sender",
                   "example": "Bobby Willis"
+                },
+                {
+                  "name": "senderIdentifier",
+                  "example": "+447700900333"
                 },
                 {
                   "name": "groupId",
@@ -616,6 +778,29 @@
           ],
           "given": [
             {
+              "id": "7ce2656a-652e-4a1d-856a-24dd771780f4",
+              "type": "EVENT",
+              "title": "Contact Created",
+              "fields": [
+                {
+                  "name": "contactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "identifier",
+                  "example": "+447700900111"
+                },
+                {
+                  "name": "identifierType",
+                  "example": "phone"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike"
+                }
+              ]
+            },
+            {
               "id": "49affe6d-66d2-4b4e-b95d-30bae3ebcd20",
               "type": "EVENT",
               "title": "Sender Rule Created",
@@ -633,8 +818,8 @@
                   "example": "2M"
                 },
                 {
-                  "name": "senderId",
-                  "example": "Mike"
+                  "name": "contactId",
+                  "example": "contact_mike"
                 }
               ]
             },
@@ -656,8 +841,8 @@
                   "example": "replaced"
                 },
                 {
-                  "name": "senderId",
-                  "example": "Mike"
+                  "name": "contactId",
+                  "example": "contact_mike"
                 }
               ]
             },
@@ -679,8 +864,8 @@
                   "example": "1W"
                 },
                 {
-                  "name": "senderId",
-                  "example": "Mike"
+                  "name": "contactId",
+                  "example": "contact_mike"
                 }
               ]
             },
@@ -696,16 +881,323 @@
                 {
                   "name": "sender",
                   "example": "Mike"
+                },
+                {
+                  "name": "senderIdentifier",
+                  "example": "+447700900111"
                 }
               ]
             }
           ],
           "title": "New messages follow the replacement rule"
+        },
+        {
+          "id": "1ed0fa6b-a2f5-4c6c-9268-647610a4e292",
+          "then": [
+            {
+              "id": "29fcbf5a-2f3c-492e-abe6-2417445bb1e3",
+              "type": "EVENT",
+              "title": "Signal Assigned To Project",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_other_mike_1"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Default"
+                },
+                {
+                  "name": "projectId",
+                  "example": "unassigned"
+                },
+                {
+                  "name": "assignedBy",
+                  "example": "default"
+                }
+              ]
+            }
+          ],
+          "when": [
+            {
+              "id": "7ffebbad-718e-4d1b-b474-ae63ae2ea1f1",
+              "type": "COMMAND",
+              "title": "AssignSignalToProject",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_other_mike_1"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Default"
+                },
+                {
+                  "name": "projectId",
+                  "example": "unassigned"
+                }
+              ]
+            }
+          ],
+          "given": [
+            {
+              "id": "7ce2656a-652e-4a1d-856a-24dd771780f4",
+              "type": "EVENT",
+              "title": "Contact Created",
+              "fields": [
+                {
+                  "name": "contactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "identifier",
+                  "example": "+447700900111"
+                },
+                {
+                  "name": "identifierType",
+                  "example": "phone"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike"
+                }
+              ]
+            },
+            {
+              "id": "7ce2656a-652e-4a1d-856a-24dd771780f4",
+              "type": "EVENT",
+              "title": "Contact Created",
+              "fields": [
+                {
+                  "name": "contactId",
+                  "example": "contact_mike_email"
+                },
+                {
+                  "name": "identifier",
+                  "example": "mike@example.com"
+                },
+                {
+                  "name": "identifierType",
+                  "example": "email"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike"
+                }
+              ]
+            },
+            {
+              "id": "49affe6d-66d2-4b4e-b95d-30bae3ebcd20",
+              "type": "EVENT",
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mike"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                },
+                {
+                  "name": "contactId",
+                  "example": "contact_mike"
+                }
+              ]
+            },
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_other_mike_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Mike"
+                },
+                {
+                  "name": "senderIdentifier",
+                  "example": "mike@example.com"
+                }
+              ]
+            }
+          ],
+          "title": "Someone else with the same name does not match Mike's rule"
+        },
+        {
+          "id": "e70073ba-5a25-46e9-b4b2-acd30c2501ea",
+          "then": [
+            {
+              "id": "29fcbf5a-2f3c-492e-abe6-2417445bb1e3",
+              "type": "EVENT",
+              "title": "Signal Assigned To Project",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_mike_7"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                },
+                {
+                  "name": "assignedBy",
+                  "example": "rule"
+                }
+              ]
+            }
+          ],
+          "when": [
+            {
+              "id": "7ffebbad-718e-4d1b-b474-ae63ae2ea1f1",
+              "type": "COMMAND",
+              "title": "AssignSignalToProject",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_mike_7"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                }
+              ]
+            }
+          ],
+          "given": [
+            {
+              "id": "7ce2656a-652e-4a1d-856a-24dd771780f4",
+              "type": "EVENT",
+              "title": "Contact Created",
+              "fields": [
+                {
+                  "name": "contactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "identifier",
+                  "example": "+447700900111"
+                },
+                {
+                  "name": "identifierType",
+                  "example": "phone"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike"
+                }
+              ]
+            },
+            {
+              "id": "7ce2656a-652e-4a1d-856a-24dd771780f4",
+              "type": "EVENT",
+              "title": "Contact Created",
+              "fields": [
+                {
+                  "name": "contactId",
+                  "example": "contact_mike_email"
+                },
+                {
+                  "name": "identifier",
+                  "example": "mike@example.com"
+                },
+                {
+                  "name": "identifierType",
+                  "example": "email"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike"
+                }
+              ]
+            },
+            {
+              "id": "49affe6d-66d2-4b4e-b95d-30bae3ebcd20",
+              "type": "EVENT",
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mike"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                },
+                {
+                  "name": "contactId",
+                  "example": "contact_mike"
+                }
+              ]
+            },
+            {
+              "id": "788d30b9-9f00-4682-a119-16f02e08f7da",
+              "type": "EVENT",
+              "title": "Contacts Merged",
+              "fields": [
+                {
+                  "name": "survivingContactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "mergedContactIds",
+                  "example": "[\"contact_mike_email\"]"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike"
+                },
+                {
+                  "name": "identifiers",
+                  "example": "[\"+447700900111\",\"mike@example.com\"]"
+                }
+              ]
+            },
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_mike_7"
+                },
+                {
+                  "name": "sender",
+                  "example": "Mike"
+                },
+                {
+                  "name": "senderIdentifier",
+                  "example": "mike@example.com"
+                }
+              ]
+            }
+          ],
+          "title": "After a merge, Mike's rule also applies to his other identifiers"
         }
       ]
     }
   },
-  "hash": "p11gff",
-  "timestamp": 1798648728944,
+  "hash": "6m2xd3",
+  "timestamp": 1798653301310,
   "userId": null
 }

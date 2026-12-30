@@ -17,7 +17,7 @@
         "name": "senderIdentifier",
         "type": "String",
         "example": "+447700900111",
-        "mapping": "Signal Captured.senderIdentifier",
+        "mapping": "Signal Captured.contactIdentifier",
         "cardinality": "Single",
         "idAttribute": true
       },
@@ -36,9 +36,14 @@
         "cardinality": "Single"
       }
     ],
-    "linkedTo": null
+    "linkedTo": null,
+    "description": "To-do list for Register New Contact. One item per identifier that does not belong to any contact yet. The item closes when Contact Created is recorded for it.",
+    "changedAttributes": [
+      "meta.fields",
+      "meta.description"
+    ]
   },
-  "hash": "1dpnlre",
-  "timestamp": 1798653095953,
+  "hash": "1i12evz",
+  "timestamp": 1798653301310,
   "userId": null
 }

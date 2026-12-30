@@ -13,9 +13,13 @@
   "meta": {
     "type": "AUTOMATION",
     "title": "Register New Contact",
-    "linkedTo": null
+    "linkedTo": null,
+    "description": "Creates one contact for each identifier in Unknown Senders, using the display name from the first message. It never merges by name: two people can share a name, so merging is always the user's choice.",
+    "changedAttributes": [
+      "meta.description"
+    ]
   },
-  "hash": "19wbiiy",
-  "timestamp": 1798653096151,
+  "hash": "11jusje",
+  "timestamp": 1798653301310,
   "userId": null
 }

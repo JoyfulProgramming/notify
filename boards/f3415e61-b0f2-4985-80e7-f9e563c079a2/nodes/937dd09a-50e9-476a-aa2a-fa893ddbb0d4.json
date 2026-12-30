@@ -35,7 +35,13 @@
         "cardinality": "Single"
       }
     ],
-    "linkedTo": null
+    "linkedTo": null,
+    "description": "Moves the selected signals and every other active signal from the same contacts to the chosen project, including signals in groups and from the contact's other identifiers. Archived signals are frozen: they keep the project they had when they were archived.",
+    "changedAttributes": [
+      "meta.description"
+    ]
   },
-  "hash": "19dxtyr"
+  "hash": "1c5lp2e",
+  "timestamp": 1798653301310,
+  "userId": null
 }

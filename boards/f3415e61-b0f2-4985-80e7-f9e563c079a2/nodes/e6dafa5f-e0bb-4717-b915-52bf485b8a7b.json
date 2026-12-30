@@ -27,8 +27,8 @@
                   "example": "rule_9"
                 },
                 {
-                  "name": "senderId",
-                  "example": "Mike"
+                  "name": "contactId",
+                  "example": "contact_mike"
                 },
                 {
                   "name": "projectId",
@@ -61,8 +61,8 @@
                   "example": "rule_9"
                 },
                 {
-                  "name": "senderId",
-                  "example": "Mike"
+                  "name": "contactId",
+                  "example": "contact_mike"
                 },
                 {
                   "name": "assignMode",
@@ -118,8 +118,8 @@
                   "example": "rule_9"
                 },
                 {
-                  "name": "senderId",
-                  "example": "Mike"
+                  "name": "contactId",
+                  "example": "contact_mike"
                 }
               ]
             }
@@ -212,8 +212,8 @@
                   "example": "2M"
                 },
                 {
-                  "name": "senderId",
-                  "example": "Mike"
+                  "name": "contactId",
+                  "example": "contact_mike"
                 }
               ]
             },
@@ -238,8 +238,8 @@
                   "example": "rule_mike"
                 },
                 {
-                  "name": "senderId",
-                  "example": "Mike"
+                  "name": "contactId",
+                  "example": "contact_mike"
                 },
                 {
                   "name": "projectId",
@@ -285,8 +285,8 @@
                   "example": "2M"
                 },
                 {
-                  "name": "senderId",
-                  "example": "Mike"
+                  "name": "contactId",
+                  "example": "contact_mike"
                 }
               ]
             },
@@ -300,8 +300,8 @@
                   "example": "rule_mike"
                 },
                 {
-                  "name": "senderId",
-                  "example": "Mike"
+                  "name": "contactId",
+                  "example": "contact_mike"
                 },
                 {
                   "name": "projectId",
@@ -331,8 +331,8 @@
                   "example": "1W"
                 },
                 {
-                  "name": "senderId",
-                  "example": "Mike"
+                  "name": "contactId",
+                  "example": "contact_mike"
                 }
               ]
             },
@@ -355,7 +355,7 @@
       ]
     }
   },
-  "hash": "1i1f7uk",
-  "timestamp": 1798648728944,
+  "hash": "1cwhjj0",
+  "timestamp": 1798653301310,
   "userId": null
 }

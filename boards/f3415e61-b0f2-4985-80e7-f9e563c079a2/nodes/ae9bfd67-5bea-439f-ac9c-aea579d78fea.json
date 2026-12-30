@@ -20,10 +20,10 @@
         "cardinality": "Single"
       },
       {
-        "name": "senderId",
+        "name": "contactId",
         "type": "String",
-        "example": "Mike",
-        "mapping": "Rules Pending Deletion.senderId — Contact rules only; empty for a Group rule",
+        "example": "contact_mike",
+        "mapping": "Rules Pending Deletion.contactId — Contact rules only; empty for a Group rule",
         "optional": true,
         "generated": false,
         "cardinality": "Single"
@@ -51,7 +51,7 @@
       "meta.fields"
     ]
   },
-  "hash": "1yh0v62",
-  "timestamp": 1798593670450,
+  "hash": "11c9h2t",
+  "timestamp": 1798653301310,
   "userId": null
 }

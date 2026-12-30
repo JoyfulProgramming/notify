@@ -46,8 +46,8 @@
                   "example": "2M"
                 },
                 {
-                  "name": "senderId",
-                  "example": "Mike"
+                  "name": "contactId",
+                  "example": "contact_mike"
                 }
               ]
             },
@@ -79,7 +79,7 @@
           "examples": [
             {
               "rule_id": "rule_mike",
-              "sender_id": "Mike",
+              "contact_id": "contact_mike",
               "project_id": "2M",
               "assign_mode": "Contact"
             },
@@ -120,8 +120,8 @@
                   "example": "2M"
                 },
                 {
-                  "name": "senderId",
-                  "example": "Mike"
+                  "name": "contactId",
+                  "example": "contact_mike"
                 }
               ]
             },
@@ -176,7 +176,7 @@
           "examples": [
             {
               "rule_id": "rule_mike",
-              "sender_id": "Mike",
+              "contact_id": "contact_mike",
               "project_id": "2M",
               "assign_mode": "Contact"
             }
@@ -211,8 +211,8 @@
                   "example": "2M"
                 },
                 {
-                  "name": "senderId",
-                  "example": "Mike"
+                  "name": "contactId",
+                  "example": "contact_mike"
                 }
               ]
             },
@@ -234,8 +234,8 @@
                   "example": "replaced"
                 },
                 {
-                  "name": "senderId",
-                  "example": "Mike"
+                  "name": "contactId",
+                  "example": "contact_mike"
                 }
               ]
             },
@@ -257,8 +257,8 @@
                   "example": "1W"
                 },
                 {
-                  "name": "senderId",
-                  "example": "Mike"
+                  "name": "contactId",
+                  "example": "contact_mike"
                 }
               ]
             }
@@ -267,7 +267,7 @@
           "examples": [
             {
               "rule_id": "rule_mike_new",
-              "sender_id": "Mike",
+              "contact_id": "contact_mike",
               "project_id": "1W",
               "assign_mode": "Contact"
             }
@@ -276,7 +276,7 @@
       ]
     }
   },
-  "hash": "p3esm8",
-  "timestamp": 1798648303675,
+  "hash": "1hhcgsg",
+  "timestamp": 1798653301310,
   "userId": null
 }

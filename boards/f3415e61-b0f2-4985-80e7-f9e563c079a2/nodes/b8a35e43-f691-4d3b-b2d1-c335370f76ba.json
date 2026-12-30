@@ -17,7 +17,7 @@
         "name": "identifier",
         "type": "String",
         "example": "+447700900111",
-        "mapping": "Unknown Senders.senderIdentifier",
+        "mapping": "Unknown Senders.contactIdentifier",
         "cardinality": "Single"
       },
       {
@@ -35,9 +35,12 @@
         "cardinality": "Single"
       }
     ],
-    "linkedTo": null
+    "linkedTo": null,
+    "changedAttributes": [
+      "meta.fields"
+    ]
   },
-  "hash": "oxmj4s",
-  "timestamp": 1798653096340,
+  "hash": "194k4mv",
+  "timestamp": 1798653301310,
   "userId": null
 }

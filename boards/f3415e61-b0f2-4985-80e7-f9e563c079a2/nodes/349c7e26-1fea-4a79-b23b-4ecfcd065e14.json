@@ -103,6 +103,10 @@
                 {
                   "name": "sender",
                   "example": "Mike"
+                },
+                {
+                  "name": "senderIdentifier",
+                  "example": "+447700900111"
                 }
               ]
             },
@@ -118,6 +122,10 @@
                 {
                   "name": "sender",
                   "example": "Kathleen"
+                },
+                {
+                  "name": "senderIdentifier",
+                  "example": "+447700900222"
                 }
               ]
             },
@@ -133,6 +141,10 @@
                 {
                   "name": "sender",
                   "example": "Pete"
+                },
+                {
+                  "name": "senderIdentifier",
+                  "example": "+447700900555"
                 }
               ]
             },
@@ -148,6 +160,10 @@
                 {
                   "name": "sender",
                   "example": "Rich"
+                },
+                {
+                  "name": "senderIdentifier",
+                  "example": "+447700900444"
                 }
               ]
             },
@@ -211,6 +227,10 @@
                 {
                   "name": "sender",
                   "example": "Mike"
+                },
+                {
+                  "name": "senderIdentifier",
+                  "example": "+447700900111"
                 }
               ]
             },
@@ -226,6 +246,10 @@
                 {
                   "name": "sender",
                   "example": "Kathleen"
+                },
+                {
+                  "name": "senderIdentifier",
+                  "example": "+447700900222"
                 }
               ]
             },
@@ -243,11 +267,97 @@
           ],
           "title": "Archiving every visible signal clears the list completely (inbox zero)",
           "expectEmptyList": true
+        },
+        {
+          "id": "66209cdf-13be-4135-9ed1-f93cb1a75c16",
+          "then": [
+            {
+              "id": "80ea221d-95fc-432d-b04c-e32a7bd6c37c",
+              "type": "READMODEL",
+              "title": "SignalsListView"
+            }
+          ],
+          "when": [],
+          "given": [
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_mike_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Mike"
+                },
+                {
+                  "name": "senderIdentifier",
+                  "example": "+447700900111"
+                }
+              ]
+            },
+            {
+              "id": "29fcbf5a-2f3c-492e-abe6-2417445bb1e3",
+              "type": "EVENT",
+              "title": "Signal Assigned To Project",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_mike_1"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Default"
+                },
+                {
+                  "name": "projectId",
+                  "example": "unassigned"
+                },
+                {
+                  "name": "assignedBy",
+                  "example": "default"
+                }
+              ]
+            },
+            {
+              "id": "54e7b704-033e-4251-8020-8fc12d22349d",
+              "type": "EVENT",
+              "title": "Signals Assigned To Project",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_mike_1\"]"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                },
+                {
+                  "name": "assignedBy",
+                  "example": "user"
+                }
+              ]
+            }
+          ],
+          "title": "A project assigned by hand shows in the main list",
+          "examples": [
+            {
+              "sender": "Mike",
+              "signal_id": "sig_mike_1",
+              "assigned_project": "2M"
+            }
+          ]
         }
       ]
     }
   },
-  "hash": "cynoqj",
-  "timestamp": 1798648728944,
+  "hash": "icxuej",
+  "timestamp": 1798653301310,
   "userId": null
 }

@@ -12,10 +12,18 @@
     "title": "SignalsByContactView",
     "fields": [
       {
+        "name": "contactId",
+        "type": "UUID",
+        "example": "contact_mike",
+        "mapping": "ContactsView.contactId, looked up by Signal Captured.senderIdentifier",
+        "generated": false,
+        "cardinality": "Single"
+      },
+      {
         "name": "sender",
         "type": "String",
         "example": "Mike",
-        "mapping": "Signal Captured.sender",
+        "mapping": "the contact's current name, from Contact Created, Contacts Merged or Contact Split",
         "generated": false,
         "subfields": [],
         "cardinality": "Single"
@@ -24,7 +32,7 @@
         "name": "sourceApp",
         "type": "String",
         "example": "WhatsApp",
-        "mapping": "latest:Signal Captured.sourceApp for this sender, ignoring archived signals",
+        "mapping": "latest:Signal Captured.sourceApp for this contact, ignoring archived signals",
         "generated": false,
         "subfields": [],
         "cardinality": "Single"
@@ -33,7 +41,7 @@
         "name": "signalCount",
         "type": "Number",
         "example": "3",
-        "mapping": "derived:count(Signal Captured where sender matches and signalId not in SignalsArchived.signalIds)",
+        "mapping": "derived:count(Signal Captured where the sender belongs to this contact and signalId not in SignalsArchived.signalIds)",
         "generated": true,
         "subfields": [],
         "cardinality": "Single"
@@ -42,7 +50,7 @@
         "name": "latestPreview",
         "type": "String",
         "example": "Prescription's sorted...",
-        "mapping": "latest:Signal Captured.body for this sender, ignoring archived signals",
+        "mapping": "latest:Signal Captured.body for this contact, ignoring archived signals",
         "generated": false,
         "subfields": [],
         "cardinality": "Single"
@@ -51,7 +59,7 @@
         "name": "latestReceivedAt",
         "type": "DateTime",
         "example": "2026-08-29T00:02:00Z",
-        "mapping": "latest:Signal Captured.receivedAt for this sender, ignoring archived signals",
+        "mapping": "latest:Signal Captured.receivedAt for this contact, ignoring archived signals",
         "generated": false,
         "subfields": [],
         "cardinality": "Single"
@@ -60,7 +68,7 @@
         "name": "assignedProject",
         "type": "String",
         "example": "unassigned",
-        "mapping": "projectId from the latest Signal Assigned To Project (automatic) or Signals Assigned To Project (by hand) for this sender's most recent unarchived signal; 'unassigned' if there is none",
+        "mapping": "projectId from the latest Signal Assigned To Project (automatic) or Signals Assigned To Project (by hand) for this contact's most recent unarchived signal; 'unassigned' if there is none",
         "generated": false,
         "subfields": [],
         "cardinality": "Single"
@@ -68,13 +76,14 @@
     ],
     "version": 5,
     "linkedTo": null,
-    "description": "A signal is hidden once its signalId appears in any SignalsArchived.signalIds, same rule as SignalsListView — a contact row's count/preview reflect only its still-unarchived signals; the row itself disappears once all its signals are archived. A row's badge shows a grey '?' instead of a project number/colour when that contact's remaining signals span more than one assigned project.",
+    "description": "A signal is hidden once its signalId appears in any SignalsArchived.signalIds, same rule as SignalsListView — a contact row's count/preview reflect only its still-unarchived signals; the row itself disappears once all its signals are archived. A row's badge shows a grey '?' instead of a project number/colour when that contact's remaining signals span more than one assigned project. One row per contact, not per name: two people called Mike get separate rows, and one person using several emails or phone numbers gets a single row.",
     "listElement": true,
     "changedAttributes": [
-      "meta.fields"
+      "meta.fields",
+      "meta.description"
     ]
   },
-  "hash": "15101k3",
-  "timestamp": 1798593251405,
+  "hash": "13cqd0h",
+  "timestamp": 1798653301310,
   "userId": null
 }

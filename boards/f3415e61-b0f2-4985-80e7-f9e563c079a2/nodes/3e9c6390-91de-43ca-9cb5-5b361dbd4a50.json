@@ -12,6 +12,9 @@
     "title": "",
     "version": 3,
     "linkedTo": null,
+    "changedAttributes": [
+      "meta.givenWhenThenScenario"
+    ],
     "givenWhenThenScenario": {
       "scenarios": [
         {
@@ -169,6 +172,10 @@
                   "example": "Steve"
                 },
                 {
+                  "name": "senderIdentifier",
+                  "example": "steve"
+                },
+                {
                   "name": "sourceApp",
                   "example": "GitHub"
                 },
@@ -197,5 +204,7 @@
       ]
     }
   },
-  "hash": "5g4pw6"
+  "hash": "10xs9k6",
+  "timestamp": 1798653301310,
+  "userId": null
 }

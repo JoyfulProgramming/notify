@@ -63,7 +63,7 @@
       }
     ],
     "changedAttributes": [
-      "meta.storylines"
+      "meta.givenWhenThenScenario"
     ],
     "givenWhenThenScenario": {
       "scenarios": [
@@ -92,6 +92,10 @@
                   "example": "Mike"
                 },
                 {
+                  "name": "senderIdentifier",
+                  "example": "+447700900111"
+                },
+                {
                   "name": "groupId",
                   "example": "grp_8821"
                 }
@@ -102,8 +106,8 @@
           "examples": [
             {
               "group_id": "grp_8821",
-              "sender_id": "Mike",
-              "signal_id": "sig_mike_1"
+              "signal_id": "sig_mike_1",
+              "sender_identifier": "+447700900111"
             }
           ]
         },
@@ -130,6 +134,10 @@
                 {
                   "name": "sender",
                   "example": "Mike"
+                },
+                {
+                  "name": "senderIdentifier",
+                  "example": "+447700900111"
                 }
               ]
             }
@@ -138,15 +146,15 @@
           "examples": [
             {
               "group_id": "",
-              "sender_id": "Mike",
-              "signal_id": "sig_mike_2"
+              "signal_id": "sig_mike_2",
+              "sender_identifier": "+447700900111"
             }
           ]
         }
       ]
     }
   },
-  "hash": "lictlo",
-  "timestamp": 1798648303675,
+  "hash": "14ia1q4",
+  "timestamp": 1798653301310,
   "userId": null
 }

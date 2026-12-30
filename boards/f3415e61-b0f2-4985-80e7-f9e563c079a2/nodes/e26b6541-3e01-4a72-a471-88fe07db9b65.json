@@ -23,10 +23,10 @@
         "cardinality": "Single"
       },
       {
-        "name": "senderId",
+        "name": "senderIdentifier",
         "type": "String",
-        "example": "Mike",
-        "mapping": "Signal Captured.sender",
+        "example": "+447700900111",
+        "mapping": "Signal Captured.senderIdentifier",
         "generated": false,
         "subfields": [],
         "cardinality": "Single"
@@ -48,7 +48,7 @@
       "meta.fields"
     ]
   },
-  "hash": "h5syhj",
-  "timestamp": 1798593670450,
+  "hash": "iuel0z",
+  "timestamp": 1798653301310,
   "userId": null
 }

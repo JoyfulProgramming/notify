@@ -22,10 +22,10 @@
         "cardinality": "Single"
       },
       {
-        "name": "senderId",
+        "name": "contactId",
         "type": "String",
-        "example": "Mike",
-        "mapping": "Signal Captured.sender — Contact rules only; empty for a Group rule",
+        "example": "contact_mike",
+        "mapping": "ContactsView.contactId, looked up by Signal Captured.senderIdentifier — Contact rules only; empty for a Group rule",
         "optional": true,
         "generated": false,
         "cardinality": "Single"
@@ -58,13 +58,14 @@
     ],
     "version": 0,
     "linkedTo": null,
-    "description": "Opened only by an assignment made by hand (Signals Assigned To Project, by Contact or by Group). Signal Captured is used only to look up the sender or group of the assigned signals. There is one item per contact (Contact mode) or per group (Group mode), however many signals were selected. No item opens if that contact or group already has a rule for the same project; a rule for a different project does open one, so it can be replaced. The item closes when a rule for the chosen project is created, and deleting that rule later does not reopen it.",
+    "description": "Opened only by an assignment made by hand (Signals Assigned To Project, by Contact or by Group). Signal Captured and the contact events are used only to look up the contact or group of the assigned signals. There is one item per contact (Contact mode) or per group (Group mode), however many signals were selected. No item opens if that contact or group already has a rule for the same project; a rule for a different project does open one, so it can be replaced. The item closes when a rule for the chosen project is created, and deleting that rule later does not reopen it.",
     "listElement": true,
     "changedAttributes": [
+      "meta.fields",
       "meta.description"
     ]
   },
-  "hash": "9rg8p",
-  "timestamp": 1798648303675,
+  "hash": "pi6x2l",
+  "timestamp": 1798653301310,
   "userId": null
 }

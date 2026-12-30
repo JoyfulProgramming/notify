@@ -22,10 +22,10 @@
         "cardinality": "List"
       },
       {
-        "name": "senderId",
+        "name": "contactId",
         "type": "String",
-        "example": "Mike",
-        "mapping": "Sender Rule Created.senderId — Contact rules only; empty for a Group rule",
+        "example": "contact_mike",
+        "mapping": "Sender Rule Created.contactId — Contact rules only; empty for a Group rule",
         "optional": true,
         "generated": false,
         "cardinality": "List"
@@ -60,10 +60,10 @@
     "description": "To-do list for Delete Rules For Deleted Project. A rule appears when its project is deleted and leaves as soon as Sender Rule Deleted is recorded for its ruleId. A rule that was already deleted or replaced before the project was deleted never appears.",
     "listElement": true,
     "changedAttributes": [
-      "meta.description"
+      "meta.fields"
     ]
   },
-  "hash": "1roo730",
-  "timestamp": 1798648728944,
+  "hash": "f22vyb",
+  "timestamp": 1798653301310,
   "userId": null
 }

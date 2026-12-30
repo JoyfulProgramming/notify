@@ -26,7 +26,7 @@
         "name": "affectedContacts",
         "type": "String",
         "example": "[\"Bobby Willis\"]",
-        "mapping": "derived:distinct(sender) across session:selectedSignalIds",
+        "mapping": "derived:distinct contacts (by contactId) across the selected signals, shown by name",
         "cardinality": "List"
       },
       {
@@ -56,7 +56,12 @@
     "pageUrls": [
       ""
     ],
-    "description": "Assign screen reached from the Bobby-only selection. Assign By defaults to Contact, showing Bobby as the only chip. By Group is enabled since Bobby's signal belongs to Wed/Sat Play. No project chosen yet."
+    "description": "Assign screen reached from the Bobby-only selection. Assign By defaults to Contact, showing Bobby as the only chip. By Group is enabled since Bobby's signal belongs to Wed/Sat Play. No project chosen yet.",
+    "changedAttributes": [
+      "meta.fields"
+    ]
   },
-  "hash": "s4lg9n"
+  "hash": "13iuwm0",
+  "timestamp": 1798653301310,
+  "userId": null
 }
