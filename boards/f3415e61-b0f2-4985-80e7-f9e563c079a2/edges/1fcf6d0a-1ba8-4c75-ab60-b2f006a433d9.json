@@ -1,0 +1,19 @@
+{
+  "id": "1fcf6d0a-1ba8-4c75-ab60-b2f006a433d9",
+  "source": "e15d60bc-adfb-437f-bc71-c535d94585fc",
+  "target": "df44dbac-fb8b-45d6-ab23-71cc6380b5ce",
+  "sourceHandle": "source-top",
+  "targetHandle": "target-bottom",
+  "style": {
+    "stroke": "#7fa94d",
+    "opacity": 1,
+    "strokeColor": "#7fa94d",
+    "strokeStyle": "normal",
+    "strokeWidth": 4,
+    "endStrokeCap": "arrow",
+    "startStrokeCap": "none"
+  },
+  "markerEnd": {
+    "type": "arrowclosed"
+  }
+}
