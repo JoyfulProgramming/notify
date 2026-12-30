@@ -132,13 +132,6 @@
           "nodeType": "HTML_SCREEN"
         },
         {
-          "id": "4ce8c1e0-62c4-4ad1-bb5d-2acbb409951a-2d91f46f-1f81-48b4-bda0-985c06c9258c",
-          "colId": "2d91f46f-1f81-48b4-bda0-985c06c9258c",
-          "rowId": "4ce8c1e0-62c4-4ad1-bb5d-2acbb409951a",
-          "nodeId": "6ab53f1c-7c75-4069-97e9-76dc47081666",
-          "nodeType": "HTML_SCREEN"
-        },
-        {
           "id": "4ce8c1e0-62c4-4ad1-bb5d-2acbb409951a-860e1c66-13ba-4e0b-af62-ffb76341bd57",
           "colId": "860e1c66-13ba-4e0b-af62-ffb76341bd57",
           "rowId": "4ce8c1e0-62c4-4ad1-bb5d-2acbb409951a",
@@ -288,6 +281,6 @@
     }
   },
   "hash": null,
-  "timestamp": 1798653289177,
+  "timestamp": 1798655334640,
   "userId": null
 }
