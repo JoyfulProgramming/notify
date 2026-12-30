@@ -1,0 +1,20 @@
+{
+  "id": "b8dee745-ef30-422a-9348-a93b730673bf",
+  "type": "sticky_note",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "parentId": "478317dc-e862-431a-bf09-41e79a63eefb",
+  "data": {
+    "title": "SignalsArchived"
+  },
+  "meta": {
+    "type": "EVENT",
+    "title": "SignalsArchived",
+    "linkedTo": null
+  },
+  "hash": "upuso7",
+  "timestamp": 1798593010927,
+  "userId": null
+}
