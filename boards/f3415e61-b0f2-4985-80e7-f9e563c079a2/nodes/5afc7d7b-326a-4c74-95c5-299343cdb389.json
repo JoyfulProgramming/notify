@@ -8,12 +8,150 @@
   "meta": {
     "type": "SCENARIO",
     "title": "",
-    "linkedTo": null,
     "givenWhenThenScenario": {
-      "scenarios": []
+      "scenarios": [
+        {
+          "id": "c47d926b-e21b-4710-afa8-3af249996efe",
+          "then": [
+            {
+              "id": "e15d60bc-adfb-437f-bc71-c535d94585fc",
+              "type": "READMODEL",
+              "title": "Signals In Deleted Projects"
+            }
+          ],
+          "when": [],
+          "given": [
+            {
+              "id": "29fcbf5a-2f3c-492e-abe6-2417445bb1e3",
+              "type": "EVENT",
+              "title": "Signal Assigned To Project",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_mike_1"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                }
+              ]
+            },
+            {
+              "id": "29fcbf5a-2f3c-492e-abe6-2417445bb1e3",
+              "type": "EVENT",
+              "title": "Signal Assigned To Project",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_mike_2"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                }
+              ]
+            },
+            {
+              "id": "c8aca613-70c8-408a-949c-d34a0b9f508c",
+              "type": "EVENT",
+              "title": "SignalsArchived",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_mike_2\"]"
+                }
+              ]
+            },
+            {
+              "id": "e1cf1a29-a225-4978-b3bd-95834e9f21d5",
+              "type": "EVENT",
+              "title": "ProjectDeleted",
+              "fields": [
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                }
+              ]
+            }
+          ],
+          "title": "Only active messages of the deleted project are listed",
+          "examples": [
+            {
+              "project_id": "2M",
+              "signal_ids": [
+                "sig_mike_1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "6015ed57-3048-498e-8d4a-09a568931509",
+          "then": [
+            {
+              "id": "e15d60bc-adfb-437f-bc71-c535d94585fc",
+              "type": "READMODEL",
+              "title": "Signals In Deleted Projects"
+            }
+          ],
+          "when": [],
+          "given": [
+            {
+              "id": "29fcbf5a-2f3c-492e-abe6-2417445bb1e3",
+              "type": "EVENT",
+              "title": "Signal Assigned To Project",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_mike_1"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                }
+              ]
+            },
+            {
+              "id": "e1cf1a29-a225-4978-b3bd-95834e9f21d5",
+              "type": "EVENT",
+              "title": "ProjectDeleted",
+              "fields": [
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                }
+              ]
+            },
+            {
+              "id": "41d724f0-0087-40a2-bb96-361332a8d4a6",
+              "type": "EVENT",
+              "title": "Signals Assigned To Project",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_mike_1\"]"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Default"
+                },
+                {
+                  "name": "projectId",
+                  "example": "unassigned"
+                },
+                {
+                  "name": "assignedBy",
+                  "example": "system"
+                }
+              ]
+            }
+          ],
+          "title": "Nothing is waiting once the messages are in Unassigned",
+          "expectEmptyList": true
+        }
+      ]
     }
   },
-  "hash": "ghyio1",
-  "timestamp": 1798659894540,
+  "hash": "udyvdd",
+  "timestamp": 1798659894757,
   "userId": null
 }

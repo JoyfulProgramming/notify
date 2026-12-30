@@ -1,0 +1,93 @@
+{
+  "id": "f316b8df-4b19-41a9-99d5-ea69bfc398b2",
+  "type": "spec_node",
+  "parentId": "478317dc-e862-431a-bf09-41e79a63eefb",
+  "data": {
+    "title": ""
+  },
+  "meta": {
+    "type": "SCENARIO",
+    "title": "",
+    "givenWhenThenScenario": {
+      "scenarios": [
+        {
+          "id": "c00faa3a-8462-4264-a305-0894803c4175",
+          "then": [
+            {
+              "id": "41d724f0-0087-40a2-bb96-361332a8d4a6",
+              "type": "EVENT",
+              "title": "Signals Assigned To Project",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_mike_1\"]"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Default"
+                },
+                {
+                  "name": "projectId",
+                  "example": "unassigned"
+                },
+                {
+                  "name": "assignedBy",
+                  "example": "system"
+                }
+              ]
+            }
+          ],
+          "when": [
+            {
+              "id": "becbf1f7-0dc2-483a-b1bd-90bd03558d5e",
+              "type": "COMMAND",
+              "title": "UnassignSignals",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_mike_1\"]"
+                },
+                {
+                  "name": "projectId",
+                  "example": "unassigned"
+                }
+              ]
+            }
+          ],
+          "given": [
+            {
+              "id": "29fcbf5a-2f3c-492e-abe6-2417445bb1e3",
+              "type": "EVENT",
+              "title": "Signal Assigned To Project",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_mike_1"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                }
+              ]
+            },
+            {
+              "id": "e1cf1a29-a225-4978-b3bd-95834e9f21d5",
+              "type": "EVENT",
+              "title": "ProjectDeleted",
+              "fields": [
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                }
+              ]
+            }
+          ],
+          "title": "Deleting a project moves its active messages to Unassigned"
+        }
+      ]
+    }
+  },
+  "hash": "nun7b6",
+  "timestamp": 1798659895222,
+  "userId": null
+}

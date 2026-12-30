@@ -1,0 +1,123 @@
+{
+  "id": "0b6ac49d-b691-42f0-b0a5-c55b0e6f0ab2",
+  "type": "spec_node",
+  "parentId": "8d1e7552-7809-428a-beb2-2594fa60d8e7",
+  "data": {
+    "title": ""
+  },
+  "meta": {
+    "type": "SCENARIO",
+    "title": "",
+    "givenWhenThenScenario": {
+      "scenarios": [
+        {
+          "id": "a5e1be55-97cf-433f-bbfc-409f353f1dec",
+          "then": [
+            {
+              "id": "fc481004-7864-48d6-b026-96f84fa604d5",
+              "type": "EVENT",
+              "title": "Contact Renamed",
+              "fields": [
+                {
+                  "name": "contactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike Jones"
+                }
+              ]
+            }
+          ],
+          "when": [
+            {
+              "id": "8955000c-719d-495b-8ba9-88c3ee9f4c45",
+              "type": "COMMAND",
+              "title": "RenameContact",
+              "fields": [
+                {
+                  "name": "contactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike Jones"
+                }
+              ]
+            }
+          ],
+          "given": [
+            {
+              "id": "13416841-2718-406b-b548-010e4174458d",
+              "type": "EVENT",
+              "title": "Contact Created",
+              "fields": [
+                {
+                  "name": "contactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "identifier",
+                  "example": "+447700900111"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike"
+                }
+              ]
+            }
+          ],
+          "title": "Rename a contact"
+        },
+        {
+          "id": "7744dd03-40b7-4c1a-929e-a06343d6c86e",
+          "then": [],
+          "when": [
+            {
+              "id": "8955000c-719d-495b-8ba9-88c3ee9f4c45",
+              "type": "COMMAND",
+              "title": "RenameContact",
+              "fields": [
+                {
+                  "name": "contactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "name",
+                  "example": ""
+                }
+              ]
+            }
+          ],
+          "given": [
+            {
+              "id": "13416841-2718-406b-b548-010e4174458d",
+              "type": "EVENT",
+              "title": "Contact Created",
+              "fields": [
+                {
+                  "name": "contactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "identifier",
+                  "example": "+447700900111"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike"
+                }
+              ]
+            }
+          ],
+          "title": "Reject an empty name",
+          "expectError": true,
+          "errorDescription": "a contact must have a name"
+        }
+      ]
+    }
+  },
+  "hash": "6mqn6c",
+  "timestamp": 1798659896668,
+  "userId": null
+}

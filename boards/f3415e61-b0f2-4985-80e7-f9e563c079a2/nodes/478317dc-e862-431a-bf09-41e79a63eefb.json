@@ -733,6 +733,20 @@
           "rowId": "a9c61482-67bf-462e-b9be-6b79dbde6f6f",
           "nodeId": "5afc7d7b-326a-4c74-95c5-299343cdb389",
           "nodeType": "SCENARIO"
+        },
+        {
+          "id": "a9c61482-67bf-462e-b9be-6b79dbde6f6f-b4b87cc5-6a65-4cd5-9759-affc80094379",
+          "colId": "b4b87cc5-6a65-4cd5-9759-affc80094379",
+          "rowId": "a9c61482-67bf-462e-b9be-6b79dbde6f6f",
+          "nodeId": "f316b8df-4b19-41a9-99d5-ea69bfc398b2",
+          "nodeType": "SCENARIO"
+        },
+        {
+          "id": "a9c61482-67bf-462e-b9be-6b79dbde6f6f-f654e1ef-d778-4ca5-ad21-187c87b43a21",
+          "colId": "f654e1ef-d778-4ca5-ad21-187c87b43a21",
+          "rowId": "a9c61482-67bf-462e-b9be-6b79dbde6f6f",
+          "nodeId": "ec1f963a-feaf-4b97-be21-122c305229dd",
+          "nodeType": "SCENARIO"
         }
       ],
       "columns": [
@@ -871,6 +885,6 @@
     }
   },
   "hash": null,
-  "timestamp": 1798659894540,
+  "timestamp": 1798659895482,
   "userId": null
 }

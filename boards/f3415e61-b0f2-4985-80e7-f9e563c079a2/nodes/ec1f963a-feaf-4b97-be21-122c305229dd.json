@@ -1,0 +1,131 @@
+{
+  "id": "ec1f963a-feaf-4b97-be21-122c305229dd",
+  "type": "spec_node",
+  "parentId": "478317dc-e862-431a-bf09-41e79a63eefb",
+  "data": {
+    "title": ""
+  },
+  "meta": {
+    "type": "SCENARIO",
+    "title": "",
+    "givenWhenThenScenario": {
+      "scenarios": [
+        {
+          "id": "28537ad3-804f-47ef-8ca7-5bca5f622522",
+          "then": [
+            {
+              "id": "8d6a10bd-9b82-4f66-a3b1-7f4ca0b614a9",
+              "type": "READMODEL",
+              "title": "ArchivedSignalsView"
+            }
+          ],
+          "when": [],
+          "given": [
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_mike_2"
+                },
+                {
+                  "name": "sender",
+                  "example": "Mike"
+                },
+                {
+                  "name": "senderIdentifier",
+                  "example": "+447700900111"
+                }
+              ]
+            },
+            {
+              "id": "29fcbf5a-2f3c-492e-abe6-2417445bb1e3",
+              "type": "EVENT",
+              "title": "Signal Assigned To Project",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_mike_2"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                }
+              ]
+            },
+            {
+              "id": "c8aca613-70c8-408a-949c-d34a0b9f508c",
+              "type": "EVENT",
+              "title": "SignalsArchived",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_mike_2\"]"
+                }
+              ]
+            },
+            {
+              "id": "e1cf1a29-a225-4978-b3bd-95834e9f21d5",
+              "type": "EVENT",
+              "title": "ProjectDeleted",
+              "fields": [
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                }
+              ]
+            }
+          ],
+          "title": "An archived message keeps its project after the project is deleted",
+          "examples": [
+            {
+              "sender": "Mike",
+              "signal_id": "sig_mike_2",
+              "project_id": "2M",
+              "project_deleted": true
+            }
+          ]
+        },
+        {
+          "id": "ac9e6978-4206-4b35-a92e-21ac74cca5f1",
+          "then": [
+            {
+              "id": "8d6a10bd-9b82-4f66-a3b1-7f4ca0b614a9",
+              "type": "READMODEL",
+              "title": "ArchivedSignalsView"
+            }
+          ],
+          "when": [],
+          "given": [
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_mike_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Mike"
+                },
+                {
+                  "name": "senderIdentifier",
+                  "example": "+447700900111"
+                }
+              ]
+            }
+          ],
+          "title": "Active messages are not in the archive",
+          "expectEmptyList": true
+        }
+      ]
+    }
+  },
+  "hash": "g1vr0w",
+  "timestamp": 1798659895822,
+  "userId": null
+}
