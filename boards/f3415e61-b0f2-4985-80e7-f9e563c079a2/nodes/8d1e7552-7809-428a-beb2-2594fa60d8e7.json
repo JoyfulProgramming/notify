@@ -186,6 +186,27 @@
           "rowId": "bfc9f59f-eb9b-476e-8604-c45367d29be7",
           "nodeId": "b876bdde-1b68-41a0-83a6-917623e0e60b",
           "nodeType": "EVENT"
+        },
+        {
+          "id": "b812702e-114a-489d-9199-2bd5684bc6ec-860e1c66-13ba-4e0b-af62-ffb76341bd57",
+          "colId": "860e1c66-13ba-4e0b-af62-ffb76341bd57",
+          "rowId": "b812702e-114a-489d-9199-2bd5684bc6ec",
+          "nodeId": "2e8f84af-0822-4375-a7d0-43d550340a8d",
+          "nodeType": "EVENT"
+        },
+        {
+          "id": "bfc9f59f-eb9b-476e-8604-c45367d29be7-860e1c66-13ba-4e0b-af62-ffb76341bd57",
+          "colId": "860e1c66-13ba-4e0b-af62-ffb76341bd57",
+          "rowId": "bfc9f59f-eb9b-476e-8604-c45367d29be7",
+          "nodeId": "79a5a2c0-f50a-4d2c-9a8d-8f4e99c34c1f",
+          "nodeType": "EVENT"
+        },
+        {
+          "id": "0f332cac-33fb-4270-a9f6-87d59d08ed66-860e1c66-13ba-4e0b-af62-ffb76341bd57",
+          "colId": "860e1c66-13ba-4e0b-af62-ffb76341bd57",
+          "rowId": "0f332cac-33fb-4270-a9f6-87d59d08ed66",
+          "nodeId": "ce502aa6-9750-420b-a496-752005dc3698",
+          "nodeType": "EVENT"
         }
       ],
       "columns": [
@@ -225,6 +246,6 @@
     }
   },
   "hash": null,
-  "timestamp": 1798653134247,
+  "timestamp": 1798653136208,
   "userId": null
 }

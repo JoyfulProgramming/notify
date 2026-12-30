@@ -1,0 +1,75 @@
+{
+  "id": "79a5a2c0-f50a-4d2c-9a8d-8f4e99c34c1f",
+  "type": "sticky_note",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "parentId": "8d1e7552-7809-428a-beb2-2594fa60d8e7",
+  "data": {
+    "title": "Sender Rule Deleted"
+  },
+  "meta": {
+    "type": "EVENT",
+    "title": "Sender Rule Deleted",
+    "fields": [
+      {
+        "name": "ruleId",
+        "type": "UUID",
+        "example": "rule_9",
+        "mapping": "DeleteSenderRule.ruleId; when replaced, the old rule's ruleId",
+        "generated": false,
+        "cardinality": "Single"
+      },
+      {
+        "name": "senderId",
+        "type": "String",
+        "example": "Mike",
+        "mapping": "DeleteSenderRule.senderId — Contact rules only; empty for a Group rule; when replaced, the old rule's senderId",
+        "optional": true,
+        "generated": false,
+        "cardinality": "Single"
+      },
+      {
+        "name": "groupId",
+        "type": "String",
+        "example": "grp_8821",
+        "mapping": "DeleteSenderRule.groupId — Group rules only; empty for a Contact rule; when replaced, the old rule's groupId",
+        "optional": true,
+        "generated": false,
+        "cardinality": "Single"
+      },
+      {
+        "name": "projectId",
+        "type": "String",
+        "example": "2M",
+        "mapping": "DeleteSenderRule.projectId; when replaced, the old rule's projectId",
+        "generated": false,
+        "cardinality": "Single"
+      },
+      {
+        "name": "reason",
+        "type": "String",
+        "example": "project_deleted",
+        "mapping": "derived:'project_deleted' when its project was deleted, 'replaced' when a new rule took over",
+        "generated": true,
+        "cardinality": "Single"
+      },
+      {
+        "name": "deletedAt",
+        "type": "DateTime",
+        "example": "2026-08-30T09:10:00Z",
+        "mapping": "derived:now()",
+        "generated": true,
+        "cardinality": "Single"
+      }
+    ],
+    "linkedTo": "7dc6497e-e611-4781-9cc0-e2ca27bff43b",
+    "changedAttributes": [
+      "meta.linkedTo"
+    ]
+  },
+  "hash": "1a6d4j2",
+  "timestamp": 1798653135722,
+  "userId": null
+}

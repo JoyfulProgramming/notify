@@ -1,0 +1,60 @@
+{
+  "id": "ce502aa6-9750-420b-a496-752005dc3698",
+  "type": "sticky_note",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "parentId": "8d1e7552-7809-428a-beb2-2594fa60d8e7",
+  "data": {
+    "title": "Signals Assigned To Project"
+  },
+  "meta": {
+    "type": "EVENT",
+    "title": "Signals Assigned To Project",
+    "fields": [
+      {
+        "name": "signalIds",
+        "type": "String",
+        "example": "[\"sig_18f2\",\"sig_9a01\"]",
+        "mapping": "AssignSignalsToProject.signalIds",
+        "cardinality": "List"
+      },
+      {
+        "name": "assignMode",
+        "type": "String",
+        "example": "Contact",
+        "mapping": "AssignSignalsToProject.assignMode",
+        "cardinality": "Single"
+      },
+      {
+        "name": "projectId",
+        "type": "String",
+        "example": "2M",
+        "mapping": "AssignSignalsToProject.projectId",
+        "cardinality": "Single"
+      },
+      {
+        "name": "assignedAt",
+        "type": "DateTime",
+        "example": "2026-08-29T00:05:00Z",
+        "mapping": "derived:server clock at handling time",
+        "cardinality": "Single"
+      },
+      {
+        "name": "assignedBy",
+        "type": "String",
+        "example": "user",
+        "mapping": "session:currentUserId",
+        "cardinality": "Single"
+      }
+    ],
+    "linkedTo": "08281ae3-97b1-4d8e-966a-eac634d814df",
+    "changedAttributes": [
+      "meta.linkedTo"
+    ]
+  },
+  "hash": "sawnr6",
+  "timestamp": 1798653136884,
+  "userId": null
+}

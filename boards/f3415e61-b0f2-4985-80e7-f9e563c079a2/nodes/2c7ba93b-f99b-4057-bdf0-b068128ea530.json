@@ -1,0 +1,20 @@
+{
+  "id": "2c7ba93b-f99b-4057-bdf0-b068128ea530",
+  "type": "sticky_note",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "parentId": "478317dc-e862-431a-bf09-41e79a63eefb",
+  "data": {
+    "title": "Contact Split"
+  },
+  "meta": {
+    "type": "EVENT",
+    "title": "Contact Split",
+    "linkedTo": null
+  },
+  "hash": "13k6fr2",
+  "timestamp": 1798653138547,
+  "userId": null
+}
