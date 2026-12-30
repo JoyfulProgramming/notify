@@ -1,0 +1,47 @@
+{
+  "id": "36488386-5fe9-4661-862d-49c962e2de71",
+  "type": "sticky_note",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "parentId": "478317dc-e862-431a-bf09-41e79a63eefb",
+  "data": {
+    "title": "ContactsView"
+  },
+  "meta": {
+    "type": "READMODEL",
+    "title": "ContactsView",
+    "fields": [
+      {
+        "name": "contactId",
+        "type": "UUID",
+        "example": "contact_mike",
+        "mapping": "Contact Created.contactId, or Contact Split.newContactId",
+        "cardinality": "Single",
+        "idAttribute": true
+      },
+      {
+        "name": "name",
+        "type": "String",
+        "example": "Mike",
+        "mapping": "latest:Contact Created.name, Contacts Merged.name or Contact Split.newName for this contact",
+        "cardinality": "Single"
+      },
+      {
+        "name": "identifiers",
+        "type": "String",
+        "example": "[\"+447700900111\",\"mike@example.com\"]",
+        "mapping": "derived:Contact Created.identifier, plus Contacts Merged.identifiers, minus Contact Split.identifiers moved to another contact",
+        "cardinality": "List"
+      }
+    ],
+    "linkedTo": "d2471e70-0751-43f6-83f3-0552124ca0e8",
+    "changedAttributes": [
+      "meta.linkedTo"
+    ]
+  },
+  "hash": "11xwyrn",
+  "timestamp": 1798653139455,
+  "userId": null
+}
