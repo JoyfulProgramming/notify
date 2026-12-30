@@ -90,13 +90,6 @@
           "nodeType": "READMODEL"
         },
         {
-          "id": "23cab184-fac6-42d3-8137-2ad0c21d2425-2d91f46f-1f81-48b4-bda0-985c06c9258c",
-          "colId": "2d91f46f-1f81-48b4-bda0-985c06c9258c",
-          "rowId": "23cab184-fac6-42d3-8137-2ad0c21d2425",
-          "nodeId": "a55014c5-848e-4d1a-8247-449907c3bafe",
-          "nodeType": "READMODEL"
-        },
-        {
           "id": "23cab184-fac6-42d3-8137-2ad0c21d2425-860e1c66-13ba-4e0b-af62-ffb76341bd57",
           "colId": "860e1c66-13ba-4e0b-af62-ffb76341bd57",
           "rowId": "23cab184-fac6-42d3-8137-2ad0c21d2425",
@@ -223,13 +216,6 @@
           "nodeType": "SCENARIO"
         },
         {
-          "id": "f55b35ee-5686-4b3b-8ce2-b5aa2ab439f3-2d91f46f-1f81-48b4-bda0-985c06c9258c",
-          "colId": "2d91f46f-1f81-48b4-bda0-985c06c9258c",
-          "rowId": "f55b35ee-5686-4b3b-8ce2-b5aa2ab439f3",
-          "nodeId": "c91fb308-ea7f-4a12-be52-0eb981c86f0a",
-          "nodeType": "SCENARIO"
-        },
-        {
           "id": "f55b35ee-5686-4b3b-8ce2-b5aa2ab439f3-860e1c66-13ba-4e0b-af62-ffb76341bd57",
           "colId": "860e1c66-13ba-4e0b-af62-ffb76341bd57",
           "rowId": "f55b35ee-5686-4b3b-8ce2-b5aa2ab439f3",
@@ -281,6 +267,6 @@
     }
   },
   "hash": null,
-  "timestamp": 1798655334640,
+  "timestamp": 1798655335266,
   "userId": null
 }
