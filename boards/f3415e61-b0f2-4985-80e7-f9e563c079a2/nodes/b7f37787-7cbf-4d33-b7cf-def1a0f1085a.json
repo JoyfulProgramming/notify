@@ -8,6 +8,10 @@
   "meta": {
     "type": "SCENARIO",
     "title": "",
+    "linkedTo": null,
+    "changedAttributes": [
+      "meta.givenWhenThenScenario"
+    ],
     "givenWhenThenScenario": {
       "scenarios": [
         {
@@ -86,32 +90,10 @@
             {
               "id": "18840ff5-d6d5-4969-b928-c523318c0ff9",
               "type": "READMODEL",
-              "title": "SignalsByContactView",
-              "fields": [
-                {
-                  "name": "sender",
-                  "example": "Mike"
-                },
-                {
-                  "name": "assignedProject",
-                  "example": "2M"
-                }
-              ]
+              "title": "SignalsByContactView"
             }
           ],
-          "when": [
-            {
-              "id": "34340018-0000-4000-8000-0000000000q2",
-              "type": "QUERY",
-              "title": "View Signals by Contact",
-              "fields": [
-                {
-                  "name": "query",
-                  "example": "list contacts"
-                }
-              ]
-            }
-          ],
+          "when": [],
           "given": [
             {
               "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
@@ -119,28 +101,177 @@
               "title": "Signal Captured",
               "fields": [
                 {
+                  "name": "signalId",
+                  "example": "sig_mike_1"
+                },
+                {
                   "name": "sender",
                   "example": "Mike"
                 }
               ]
             },
             {
-              "id": "8fb2030e-208f-4d43-b770-03328c36fb0d",
+              "id": "29fcbf5a-2f3c-492e-abe6-2417445bb1e3",
               "type": "EVENT",
               "title": "Signal Assigned To Project",
               "fields": [
                 {
-                  "name": "senderId",
-                  "example": "Mike"
+                  "name": "signalId",
+                  "example": "sig_mike_1"
                 },
                 {
                   "name": "projectId",
                   "example": "2M"
+                },
+                {
+                  "name": "assignedBy",
+                  "example": "auto"
                 }
               ]
             }
           ],
-          "title": "Assigning a project updates the contact's assigned project"
+          "title": "Assigning a project automatically updates the contact's assigned project",
+          "examples": [
+            {
+              "sender": "Mike",
+              "assigned_project": "2M"
+            }
+          ]
+        },
+        {
+          "id": "a075da9e-ac9a-463c-a9bf-6aca3766892d",
+          "then": [
+            {
+              "id": "18840ff5-d6d5-4969-b928-c523318c0ff9",
+              "type": "READMODEL",
+              "title": "SignalsByContactView"
+            }
+          ],
+          "when": [],
+          "given": [
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_mike_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Mike"
+                }
+              ]
+            },
+            {
+              "id": "54e7b704-033e-4251-8020-8fc12d22349d",
+              "type": "EVENT",
+              "title": "Signals Assigned To Project",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_mike_1\"]"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                },
+                {
+                  "name": "assignedBy",
+                  "example": "user"
+                }
+              ]
+            }
+          ],
+          "title": "Assigning a project by hand updates the contact's assigned project",
+          "examples": [
+            {
+              "sender": "Mike",
+              "assigned_project": "2M"
+            }
+          ]
+        },
+        {
+          "id": "a8b3567e-8788-40d2-9e96-432d79e2244a",
+          "then": [
+            {
+              "id": "18840ff5-d6d5-4969-b928-c523318c0ff9",
+              "type": "READMODEL",
+              "title": "SignalsByContactView"
+            }
+          ],
+          "when": [],
+          "given": [
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_mike_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Mike"
+                }
+              ]
+            },
+            {
+              "id": "29fcbf5a-2f3c-492e-abe6-2417445bb1e3",
+              "type": "EVENT",
+              "title": "Signal Assigned To Project",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_mike_1"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                },
+                {
+                  "name": "assignedBy",
+                  "example": "auto"
+                }
+              ]
+            },
+            {
+              "id": "54e7b704-033e-4251-8020-8fc12d22349d",
+              "type": "EVENT",
+              "title": "Signals Assigned To Project",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_mike_1\"]"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "1W"
+                },
+                {
+                  "name": "assignedBy",
+                  "example": "user"
+                }
+              ]
+            }
+          ],
+          "title": "Reassigning by hand replaces the contact's earlier project",
+          "examples": [
+            {
+              "sender": "Mike",
+              "assigned_project": "1W"
+            }
+          ]
         },
         {
           "id": "34340018-0000-4000-8000-000000000003",
@@ -323,7 +454,7 @@
       ]
     }
   },
-  "hash": "s43r8u",
-  "timestamp": 1798593057915,
+  "hash": "1skvdla",
+  "timestamp": 1798593251405,
   "userId": null
 }

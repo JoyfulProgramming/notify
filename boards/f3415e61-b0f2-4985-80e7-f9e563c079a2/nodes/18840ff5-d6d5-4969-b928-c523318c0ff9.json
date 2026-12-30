@@ -60,7 +60,7 @@
         "name": "assignedProject",
         "type": "String",
         "example": "unassigned",
-        "mapping": "latest:Signal Assigned To Project.projectId for this sender's most recent unarchived signal",
+        "mapping": "projectId from the latest Signal Assigned To Project (automatic) or Signals Assigned To Project (by hand) for this sender's most recent unarchived signal; 'unassigned' if there is none",
         "generated": false,
         "subfields": [],
         "cardinality": "Single"
@@ -74,7 +74,7 @@
       "meta.fields"
     ]
   },
-  "hash": "1ev0hhu",
-  "timestamp": 1798593058629,
+  "hash": "15101k3",
+  "timestamp": 1798593251405,
   "userId": null
 }

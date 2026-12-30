@@ -8,6 +8,10 @@
   "meta": {
     "type": "SCENARIO",
     "title": "",
+    "linkedTo": null,
+    "changedAttributes": [
+      "meta.givenWhenThenScenario"
+    ],
     "givenWhenThenScenario": {
       "scenarios": [
         {
@@ -245,11 +249,123 @@
               "signal_count": "1"
             }
           ]
+        },
+        {
+          "id": "3be2a971-f998-400b-9664-f9a9ef8eafa9",
+          "then": [
+            {
+              "id": "eb4d5c42-a8e6-4825-bae3-2caa0d398490",
+              "type": "READMODEL",
+              "title": "SignalsByGroupView"
+            }
+          ],
+          "when": [],
+          "given": [
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_mike_1"
+                },
+                {
+                  "name": "groupId",
+                  "example": "grp_8821"
+                }
+              ]
+            },
+            {
+              "id": "29fcbf5a-2f3c-492e-abe6-2417445bb1e3",
+              "type": "EVENT",
+              "title": "Signal Assigned To Project",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_mike_1"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                },
+                {
+                  "name": "assignedBy",
+                  "example": "auto"
+                }
+              ]
+            }
+          ],
+          "title": "Assigning a project automatically updates the group's assigned project",
+          "examples": [
+            {
+              "group_id": "grp_8821",
+              "assigned_project": "2M"
+            }
+          ]
+        },
+        {
+          "id": "c2504261-a39b-4397-9bf7-8f5d1f06c759",
+          "then": [
+            {
+              "id": "eb4d5c42-a8e6-4825-bae3-2caa0d398490",
+              "type": "READMODEL",
+              "title": "SignalsByGroupView"
+            }
+          ],
+          "when": [],
+          "given": [
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_bobby_1"
+                },
+                {
+                  "name": "groupId",
+                  "example": "grp_4410"
+                }
+              ]
+            },
+            {
+              "id": "54e7b704-033e-4251-8020-8fc12d22349d",
+              "type": "EVENT",
+              "title": "Signals Assigned To Project",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_bobby_1\"]"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Group"
+                },
+                {
+                  "name": "projectId",
+                  "example": "3F"
+                },
+                {
+                  "name": "assignedBy",
+                  "example": "user"
+                }
+              ]
+            }
+          ],
+          "title": "Assigning a project by hand updates the group's assigned project",
+          "examples": [
+            {
+              "group_id": "grp_4410",
+              "assigned_project": "3F"
+            }
+          ]
         }
       ]
     }
   },
-  "hash": "bhzlz9",
-  "timestamp": 1798593058319,
+  "hash": "1dzyqjg",
+  "timestamp": 1798593251405,
   "userId": null
 }

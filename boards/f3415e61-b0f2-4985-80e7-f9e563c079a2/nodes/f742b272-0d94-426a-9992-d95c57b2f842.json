@@ -11,6 +11,10 @@
     "type": "SCENARIO",
     "title": "",
     "version": 12,
+    "linkedTo": null,
+    "changedAttributes": [
+      "meta.givenWhenThenScenario"
+    ],
     "givenWhenThenScenario": {
       "scenarios": [
         {
@@ -46,7 +50,7 @@
               "fields": [
                 {
                   "name": "projectId",
-                  "example": "11111111-aaaa-4000-8000-000000000001"
+                  "example": "1W"
                 },
                 {
                   "name": "number",
@@ -73,7 +77,7 @@
               "fields": [
                 {
                   "name": "projectId",
-                  "example": "8b1e7f2a-0000-4000-8000-000000000002"
+                  "example": "2M"
                 },
                 {
                   "name": "number",
@@ -101,14 +105,14 @@
               "colour": "Blue",
               "number": "1",
               "shorthand": "1W",
-              "project_id": "11111111-aaaa-4000-8000-000000000001"
+              "project_id": "1W"
             },
             {
               "name": "Mum",
               "colour": "Green",
               "number": "2",
               "shorthand": "2M",
-              "project_id": "8b1e7f2a-0000-4000-8000-000000000002"
+              "project_id": "2M"
             }
           ]
         },
@@ -130,7 +134,7 @@
               "fields": [
                 {
                   "name": "projectId",
-                  "example": "11111111-aaaa-4000-8000-000000000001"
+                  "example": "1W"
                 },
                 {
                   "name": "number",
@@ -157,7 +161,7 @@
               "fields": [
                 {
                   "name": "projectId",
-                  "example": "8b1e7f2a-0000-4000-8000-000000000002"
+                  "example": "2M"
                 },
                 {
                   "name": "number",
@@ -184,7 +188,7 @@
               "fields": [
                 {
                   "name": "projectId",
-                  "example": "33333333-cccc-4000-8000-000000000003"
+                  "example": "3F"
                 },
                 {
                   "name": "number",
@@ -211,7 +215,7 @@
               "fields": [
                 {
                   "name": "projectId",
-                  "example": "44444444-dddd-4000-8000-000000000004"
+                  "example": "4H"
                 },
                 {
                   "name": "number",
@@ -238,7 +242,7 @@
               "fields": [
                 {
                   "name": "projectId",
-                  "example": "55555555-eeee-4000-8000-000000000005"
+                  "example": "5T"
                 },
                 {
                   "name": "number",
@@ -265,7 +269,7 @@
               "fields": [
                 {
                   "name": "projectId",
-                  "example": "66666666-ffff-4000-8000-000000000006"
+                  "example": "6H"
                 },
                 {
                   "name": "number",
@@ -293,42 +297,42 @@
               "colour": "Blue",
               "number": "1",
               "shorthand": "1W",
-              "project_id": "11111111-aaaa-4000-8000-000000000001"
+              "project_id": "1W"
             },
             {
               "name": "Mum",
               "colour": "Green",
               "number": "2",
               "shorthand": "2M",
-              "project_id": "8b1e7f2a-0000-4000-8000-000000000002"
+              "project_id": "2M"
             },
             {
               "name": "Friends",
               "colour": "Red",
               "number": "3",
               "shorthand": "3F",
-              "project_id": "33333333-cccc-4000-8000-000000000003"
+              "project_id": "3F"
             },
             {
               "name": "Health",
               "colour": "Purple",
               "number": "4",
               "shorthand": "4H",
-              "project_id": "44444444-dddd-4000-8000-000000000004"
+              "project_id": "4H"
             },
             {
               "name": "Travel",
               "colour": "Orange",
               "number": "5",
               "shorthand": "5T",
-              "project_id": "55555555-eeee-4000-8000-000000000005"
+              "project_id": "5T"
             },
             {
               "name": "Hobbies",
               "colour": "Teal",
               "number": "6",
               "shorthand": "6H",
-              "project_id": "66666666-ffff-4000-8000-000000000006"
+              "project_id": "6H"
             }
           ]
         },
@@ -529,7 +533,7 @@
               "fields": [
                 {
                   "name": "projectId",
-                  "example": "11111111-aaaa-4000-8000-000000000001"
+                  "example": "1W"
                 },
                 {
                   "name": "number",
@@ -556,7 +560,7 @@
               "fields": [
                 {
                   "name": "projectId",
-                  "example": "8b1e7f2a-0000-4000-8000-000000000002"
+                  "example": "2M"
                 },
                 {
                   "name": "number",
@@ -583,7 +587,7 @@
               "fields": [
                 {
                   "name": "projectId",
-                  "example": "8b1e7f2a-0000-4000-8000-000000000002"
+                  "example": "2M"
                 },
                 {
                   "name": "shorthand",
@@ -603,14 +607,14 @@
               "colour": "Blue",
               "number": "1",
               "shorthand": "1W",
-              "project_id": "11111111-aaaa-4000-8000-000000000001"
+              "project_id": "1W"
             }
           ]
         }
       ]
     }
   },
-  "hash": "1diks5z",
-  "timestamp": 1798592807452,
+  "hash": "1qkxhmo",
+  "timestamp": 1798593251405,
   "userId": null
 }

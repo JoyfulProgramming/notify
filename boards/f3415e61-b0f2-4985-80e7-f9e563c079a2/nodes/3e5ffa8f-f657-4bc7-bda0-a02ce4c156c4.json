@@ -6,15 +6,17 @@
     "y": 507
   },
   "parentId": "bb4f520b-d356-44cb-beff-86a59e23d021",
-  "data": {},
+  "data": {
+    "hasComments": true
+  },
   "meta": {
     "type": "READMODEL",
     "title": "ProjectRosterView (Create Project)",
     "fields": [
       {
         "name": "projectId",
-        "type": "UUID",
-        "example": "8b1e7f2a-0000-4000-8000-000000000002",
+        "type": "String",
+        "example": "2M",
         "mapping": "ProjectCreated.projectId",
         "generated": false,
         "cardinality": "Single"
@@ -58,7 +60,12 @@
     "linkedTo": null,
     "listElement": true,
     "todoListElement": false,
-    "createsAggregate": false
+    "createsAggregate": false,
+    "changedAttributes": [
+      "meta.fields"
+    ]
   },
-  "hash": "6fp784"
+  "hash": "1l4lzld",
+  "timestamp": 1798593251405,
+  "userId": null
 }

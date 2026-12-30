@@ -8,6 +8,10 @@
   "meta": {
     "type": "SCENARIO",
     "title": "",
+    "linkedTo": null,
+    "changedAttributes": [
+      "meta.givenWhenThenScenario"
+    ],
     "givenWhenThenScenario": {
       "scenarios": [
         {
@@ -47,7 +51,7 @@
               "fields": [
                 {
                   "name": "projectId",
-                  "example": "8b1e7f2a-0000-4000-8000-000000000002"
+                  "example": "2M"
                 },
                 {
                   "name": "shorthand",
@@ -66,7 +70,7 @@
               "fields": [
                 {
                   "name": "projectId",
-                  "example": "8b1e7f2a-0000-4000-8000-000000000002"
+                  "example": "2M"
                 },
                 {
                   "name": "shorthand",
@@ -85,7 +89,7 @@
       ]
     }
   },
-  "hash": "ccm7od",
-  "timestamp": 1798592809247,
+  "hash": "e0z28a",
+  "timestamp": 1798593251405,
   "userId": null
 }

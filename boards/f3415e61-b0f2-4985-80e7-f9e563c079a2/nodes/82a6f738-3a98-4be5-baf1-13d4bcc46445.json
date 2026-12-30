@@ -8,6 +8,10 @@
   "meta": {
     "type": "SCENARIO",
     "title": "",
+    "linkedTo": null,
+    "changedAttributes": [
+      "meta.givenWhenThenScenario"
+    ],
     "givenWhenThenScenario": {
       "scenarios": [
         {
@@ -65,7 +69,7 @@
               "fields": [
                 {
                   "name": "projectId",
-                  "example": "11111111-aaaa-4000-8000-000000000001"
+                  "example": "1W"
                 },
                 {
                   "name": "name",
@@ -80,7 +84,7 @@
               "fields": [
                 {
                   "name": "projectId",
-                  "example": "8b1e7f2a-0000-4000-8000-000000000002"
+                  "example": "2M"
                 },
                 {
                   "name": "name",
@@ -95,7 +99,7 @@
               "fields": [
                 {
                   "name": "projectId",
-                  "example": "33333333-cccc-4000-8000-000000000003"
+                  "example": "3F"
                 },
                 {
                   "name": "name",
@@ -110,7 +114,7 @@
               "fields": [
                 {
                   "name": "projectId",
-                  "example": "44444444-dddd-4000-8000-000000000004"
+                  "example": "4H"
                 },
                 {
                   "name": "name",
@@ -125,7 +129,7 @@
               "fields": [
                 {
                   "name": "projectId",
-                  "example": "55555555-eeee-4000-8000-000000000005"
+                  "example": "5T"
                 },
                 {
                   "name": "name",
@@ -140,7 +144,7 @@
               "fields": [
                 {
                   "name": "projectId",
-                  "example": "66666666-ffff-4000-8000-000000000006"
+                  "example": "6H"
                 },
                 {
                   "name": "name",
@@ -155,7 +159,7 @@
               "fields": [
                 {
                   "name": "projectId",
-                  "example": "8b1e7f2a-0000-4000-8000-000000000002"
+                  "example": "2M"
                 },
                 {
                   "name": "name",
@@ -175,7 +179,7 @@
       ]
     }
   },
-  "hash": "q7btl1",
-  "timestamp": 1798592807806,
+  "hash": "vqls4r",
+  "timestamp": 1798593251405,
   "userId": null
 }

@@ -6,9 +6,7 @@
     "y": 0
   },
   "parentId": "586e58f7-7e7a-4fbd-bef6-fe1b4771028a",
-  "data": {
-    "backgroundColor": "#ffffff"
-  },
+  "data": {},
   "meta": {
     "type": "HTML_SCREEN",
     "pages": [
@@ -18,8 +16,8 @@
     "fields": [
       {
         "name": "projectId",
-        "type": "UUID",
-        "example": "8b1e7f2a-0000-4000-8000-000000000002",
+        "type": "String",
+        "example": "2M",
         "mapping": "ProjectDetailView.projectId",
         "cardinality": "Single"
       },
@@ -58,7 +56,14 @@
         "mapping": "ProjectDetailView.scheduleId",
         "cardinality": "Single"
       }
+    ],
+    "linkedTo": null,
+    "backgroundColor": "#ffffff",
+    "changedAttributes": [
+      "meta.fields"
     ]
   },
-  "hash": "qnqiq7"
+  "hash": "1iyr0l7",
+  "timestamp": 1798593251405,
+  "userId": null
 }

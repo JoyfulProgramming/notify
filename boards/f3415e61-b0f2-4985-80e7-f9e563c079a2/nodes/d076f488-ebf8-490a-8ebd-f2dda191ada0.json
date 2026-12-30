@@ -15,8 +15,8 @@
     "fields": [
       {
         "name": "projectId",
-        "type": "UUID",
-        "example": "8b1e7f2a-0000-4000-8000-000000000002",
+        "type": "String",
+        "example": "2M",
         "mapping": "DeleteProject.projectId",
         "generated": false,
         "cardinality": "Single"
@@ -48,10 +48,10 @@
     ],
     "linkedTo": "fafc2953-273b-41d1-9117-eec6b3a441d8",
     "changedAttributes": [
-      "meta.linkedTo"
+      "meta.fields"
     ]
   },
-  "hash": "bk31n4",
-  "timestamp": 1798592769912,
+  "hash": "1835ahh",
+  "timestamp": 1798593251405,
   "userId": null
 }

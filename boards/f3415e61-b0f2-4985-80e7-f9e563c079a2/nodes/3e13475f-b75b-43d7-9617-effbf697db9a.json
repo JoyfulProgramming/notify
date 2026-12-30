@@ -6,15 +6,17 @@
     "y": 0
   },
   "parentId": "586e58f7-7e7a-4fbd-bef6-fe1b4771028a",
-  "data": {},
+  "data": {
+    "hasComments": true
+  },
   "meta": {
     "type": "READMODEL",
     "title": "ProjectDetailView",
     "fields": [
       {
         "name": "projectId",
-        "type": "UUID",
-        "example": "8b1e7f2a-0000-4000-8000-000000000002",
+        "type": "String",
+        "example": "2M",
         "mapping": "ProjectCreated.projectId",
         "generated": false,
         "cardinality": "Single"
@@ -51,7 +53,13 @@
         "generated": false,
         "cardinality": "Single"
       }
+    ],
+    "linkedTo": null,
+    "changedAttributes": [
+      "meta.fields"
     ]
   },
-  "hash": "153xf4d"
+  "hash": "12evhzz",
+  "timestamp": 1798593251405,
+  "userId": null
 }

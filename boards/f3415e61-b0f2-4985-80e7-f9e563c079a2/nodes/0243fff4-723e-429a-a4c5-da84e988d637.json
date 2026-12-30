@@ -13,9 +13,9 @@
     "fields": [
       {
         "name": "projectId",
-        "type": "UUID",
-        "example": "8b1e7f2a-0000-4000-8000-000000000002",
-        "mapping": "derived:uuid()",
+        "type": "String",
+        "example": "2M",
+        "mapping": "derived:number+name[0] — the short code, same value as shorthand",
         "generated": true,
         "cardinality": "Single"
       },
@@ -70,9 +70,15 @@
     ],
     "compact": true,
     "context": "INTERNAL",
+    "linkedTo": null,
     "listElement": false,
     "todoListElement": false,
-    "createsAggregate": false
+    "createsAggregate": false,
+    "changedAttributes": [
+      "meta.fields"
+    ]
   },
-  "hash": "j4s2vw"
+  "hash": "1k7p2rb",
+  "timestamp": 1798593251405,
+  "userId": null
 }
