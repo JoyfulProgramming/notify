@@ -1,0 +1,23 @@
+{
+  "id": "80c0dc98-2113-43f0-ac85-eff92119f757",
+  "type": "slice_border",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "parentId": "478317dc-e862-431a-bf09-41e79a63eefb",
+  "data": {
+    "type": "SLICE_BORDER",
+    "colId": "c965576b-9651-45fd-991d-27b08cdb5b41",
+    "title": "slice-10"
+  },
+  "meta": {
+    "type": "SLICE_BORDER",
+    "colId": "c965576b-9651-45fd-991d-27b08cdb5b41",
+    "title": "slice-10",
+    "linkedTo": null
+  },
+  "hash": "p9snjt",
+  "timestamp": 1798593489064,
+  "userId": "65dd089f-4c31-4a78-bc8c-1d923d44e2bb"
+}
