@@ -98,9 +98,98 @@
               "project_id": "8b1e7f2a-0000-4000-8000-000000000002"
             }
           ]
+        },
+        {
+          "id": "6db9563f-3ac5-4207-81ce-f5c32c0e5d99",
+          "then": [
+            {
+              "id": "5585badb-6ab6-4e54-8f44-1310a0aca80e",
+              "type": "READMODEL",
+              "title": "ProjectRosterView"
+            }
+          ],
+          "when": [],
+          "given": [
+            {
+              "id": "ae46ae59-a3f4-46d2-be62-65f92f14edc2",
+              "type": "EVENT",
+              "title": "ProjectCreated",
+              "fields": [
+                {
+                  "name": "projectId",
+                  "example": "11111111-aaaa-4000-8000-000000000001"
+                },
+                {
+                  "name": "shorthand",
+                  "example": "1W"
+                },
+                {
+                  "name": "name",
+                  "example": "Work"
+                },
+                {
+                  "name": "colour",
+                  "example": "Blue"
+                }
+              ]
+            },
+            {
+              "id": "ae46ae59-a3f4-46d2-be62-65f92f14edc2",
+              "type": "EVENT",
+              "title": "ProjectCreated",
+              "fields": [
+                {
+                  "name": "projectId",
+                  "example": "8b1e7f2a-0000-4000-8000-000000000002"
+                },
+                {
+                  "name": "shorthand",
+                  "example": "2M"
+                },
+                {
+                  "name": "name",
+                  "example": "Mum"
+                },
+                {
+                  "name": "colour",
+                  "example": "Green"
+                }
+              ]
+            },
+            {
+              "id": "5a90d0de-fcce-4335-8c80-b42d1ac093d4",
+              "type": "EVENT",
+              "title": "ProjectDeleted",
+              "fields": [
+                {
+                  "name": "projectId",
+                  "example": "8b1e7f2a-0000-4000-8000-000000000002"
+                },
+                {
+                  "name": "shorthand",
+                  "example": "2M"
+                },
+                {
+                  "name": "name",
+                  "example": "Mum"
+                }
+              ]
+            }
+          ],
+          "title": "Roster no longer shows a project once it is deleted",
+          "examples": [
+            {
+              "name": "Work",
+              "colour": "Blue",
+              "shorthand": "1W",
+              "project_id": "11111111-aaaa-4000-8000-000000000001"
+            }
+          ]
         }
       ]
     }
   },
-  "hash": "laoh16"
+  "hash": "1mkmx0m",
+  "timestamp": 1798592808446,
+  "userId": null
 }

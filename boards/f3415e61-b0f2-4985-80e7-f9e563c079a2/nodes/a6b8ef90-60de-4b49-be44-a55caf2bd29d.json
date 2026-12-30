@@ -28,9 +28,64 @@
             }
           ],
           "title": "Project details display after the project is created"
+        },
+        {
+          "id": "025c717c-6ab7-4696-89de-24b679bcbcd0",
+          "then": [
+            {
+              "id": "3e13475f-b75b-43d7-9617-effbf697db9a",
+              "type": "READMODEL",
+              "title": "ProjectDetailView"
+            }
+          ],
+          "when": [],
+          "given": [
+            {
+              "id": "522ae700-ca95-4552-b837-f7d337050aae",
+              "type": "EVENT",
+              "title": "ProjectCreated",
+              "fields": [
+                {
+                  "name": "projectId",
+                  "example": "8b1e7f2a-0000-4000-8000-000000000002"
+                },
+                {
+                  "name": "shorthand",
+                  "example": "2M"
+                },
+                {
+                  "name": "name",
+                  "example": "Mum"
+                }
+              ]
+            },
+            {
+              "id": "5a90d0de-fcce-4335-8c80-b42d1ac093d4",
+              "type": "EVENT",
+              "title": "ProjectDeleted",
+              "fields": [
+                {
+                  "name": "projectId",
+                  "example": "8b1e7f2a-0000-4000-8000-000000000002"
+                },
+                {
+                  "name": "shorthand",
+                  "example": "2M"
+                },
+                {
+                  "name": "name",
+                  "example": "Mum"
+                }
+              ]
+            }
+          ],
+          "title": "Project details are no longer available once the project is deleted",
+          "expectEmptyList": true
         }
       ]
     }
   },
-  "hash": "7z6xwl"
+  "hash": "ccm7od",
+  "timestamp": 1798592809247,
+  "userId": null
 }

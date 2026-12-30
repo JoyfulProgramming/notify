@@ -6,7 +6,9 @@
     "y": 827
   },
   "parentId": "bb4f520b-d356-44cb-beff-86a59e23d021",
-  "data": {},
+  "data": {
+    "hasComments": true
+  },
   "meta": {
     "type": "READMODEL",
     "title": "ProjectSlotsView",
@@ -15,7 +17,7 @@
         "name": "slotsRemaining",
         "type": "Number",
         "example": "4",
-        "mapping": "derived:6-count(ProjectCreated)",
+        "mapping": "derived:6-(count(ProjectCreated)-count(ProjectDeleted))",
         "generated": true,
         "subfields": [],
         "cardinality": "Single"
@@ -24,13 +26,19 @@
         "name": "slotsUsed",
         "type": "Number",
         "example": "2",
-        "mapping": "derived:count(ProjectCreated)",
+        "mapping": "derived:count(ProjectCreated)-count(ProjectDeleted)",
         "generated": true,
         "subfields": [],
         "cardinality": "Single"
       }
     ],
-    "version": 1
+    "version": 1,
+    "linkedTo": null,
+    "changedAttributes": [
+      "meta.fields"
+    ]
   },
-  "hash": "au1g8j"
+  "hash": "1wgopyd",
+  "timestamp": 1798592809649,
+  "userId": null
 }

@@ -10,6 +10,10 @@
   "meta": {
     "type": "SCENARIO",
     "title": "",
+    "linkedTo": null,
+    "changedAttributes": [
+      "meta.givenWhenThenScenario"
+    ],
     "givenWhenThenScenario": {
       "scenarios": [
         {
@@ -22,8 +26,66 @@
             }
           ],
           "when": [],
-          "given": [],
-          "title": "GAP: ProjectListView expected rows (no ProjectCreated event modeled on this timeline yet)",
+          "given": [
+            {
+              "id": "2aad4f6b-8b06-4de1-8e89-5a00c186fa6d",
+              "type": "EVENT",
+              "title": "ProjectCreated",
+              "fields": [
+                {
+                  "name": "projectId",
+                  "example": "1W"
+                },
+                {
+                  "name": "shorthand",
+                  "example": "1W"
+                },
+                {
+                  "name": "name",
+                  "example": "Work"
+                }
+              ]
+            },
+            {
+              "id": "2aad4f6b-8b06-4de1-8e89-5a00c186fa6d",
+              "type": "EVENT",
+              "title": "ProjectCreated",
+              "fields": [
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                },
+                {
+                  "name": "shorthand",
+                  "example": "2M"
+                },
+                {
+                  "name": "name",
+                  "example": "Mum"
+                }
+              ]
+            },
+            {
+              "id": "2aad4f6b-8b06-4de1-8e89-5a00c186fa6d",
+              "type": "EVENT",
+              "title": "ProjectCreated",
+              "fields": [
+                {
+                  "name": "projectId",
+                  "example": "3F"
+                },
+                {
+                  "name": "shorthand",
+                  "example": "3F"
+                },
+                {
+                  "name": "name",
+                  "example": "Friends"
+                }
+              ]
+            }
+          ],
+          "title": "Project list shows the projects created so far",
           "examples": [
             {
               "name": "Work",
@@ -41,9 +103,89 @@
               "project_id": "3F"
             }
           ]
+        },
+        {
+          "id": "5e1a1000-0000-4000-8000-000000000051",
+          "then": [
+            {
+              "id": "53707957-7c10-4306-9955-f4d3a4416193",
+              "type": "READMODEL",
+              "title": "ProjectListView"
+            }
+          ],
+          "when": [],
+          "given": [
+            {
+              "id": "2aad4f6b-8b06-4de1-8e89-5a00c186fa6d",
+              "type": "EVENT",
+              "title": "ProjectCreated",
+              "fields": [
+                {
+                  "name": "projectId",
+                  "example": "1W"
+                },
+                {
+                  "name": "shorthand",
+                  "example": "1W"
+                },
+                {
+                  "name": "name",
+                  "example": "Work"
+                }
+              ]
+            },
+            {
+              "id": "2aad4f6b-8b06-4de1-8e89-5a00c186fa6d",
+              "type": "EVENT",
+              "title": "ProjectCreated",
+              "fields": [
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                },
+                {
+                  "name": "shorthand",
+                  "example": "2M"
+                },
+                {
+                  "name": "name",
+                  "example": "Mum"
+                }
+              ]
+            },
+            {
+              "id": "d076f488-ebf8-490a-8ebd-f2dda191ada0",
+              "type": "EVENT",
+              "title": "ProjectDeleted",
+              "fields": [
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                },
+                {
+                  "name": "shorthand",
+                  "example": "2M"
+                },
+                {
+                  "name": "name",
+                  "example": "Mum"
+                }
+              ]
+            }
+          ],
+          "title": "Project list no longer shows a project once it is deleted",
+          "examples": [
+            {
+              "name": "Work",
+              "shorthand": "1W",
+              "project_id": "1W"
+            }
+          ]
         }
       ]
     }
   },
-  "hash": "1vtteyf"
+  "hash": "4c9awq",
+  "timestamp": 1798592809649,
+  "userId": null
 }

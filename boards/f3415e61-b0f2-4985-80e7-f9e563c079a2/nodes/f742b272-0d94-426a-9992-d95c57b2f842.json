@@ -510,9 +510,107 @@
               "slots_remaining": "0"
             }
           ]
+        },
+        {
+          "id": "4cfbe2ed-9293-45d7-88a9-0a3ffacdbe16",
+          "then": [
+            {
+              "id": "3e5ffa8f-f657-4bc7-bda0-a02ce4c156c4",
+              "type": "READMODEL",
+              "title": "ProjectRosterView"
+            }
+          ],
+          "when": [],
+          "given": [
+            {
+              "id": "5b9e55a7-a1b7-47ce-a88f-db2624073662",
+              "type": "EVENT",
+              "title": "ProjectCreated",
+              "fields": [
+                {
+                  "name": "projectId",
+                  "example": "11111111-aaaa-4000-8000-000000000001"
+                },
+                {
+                  "name": "number",
+                  "example": "1"
+                },
+                {
+                  "name": "shorthand",
+                  "example": "1W"
+                },
+                {
+                  "name": "name",
+                  "example": "Work"
+                },
+                {
+                  "name": "colour",
+                  "example": "Blue"
+                }
+              ]
+            },
+            {
+              "id": "5b9e55a7-a1b7-47ce-a88f-db2624073662",
+              "type": "EVENT",
+              "title": "ProjectCreated",
+              "fields": [
+                {
+                  "name": "projectId",
+                  "example": "8b1e7f2a-0000-4000-8000-000000000002"
+                },
+                {
+                  "name": "number",
+                  "example": "2"
+                },
+                {
+                  "name": "shorthand",
+                  "example": "2M"
+                },
+                {
+                  "name": "name",
+                  "example": "Mum"
+                },
+                {
+                  "name": "colour",
+                  "example": "Green"
+                }
+              ]
+            },
+            {
+              "id": "97936eaf-d062-4804-97c4-f5e1f196913d",
+              "type": "EVENT",
+              "title": "ProjectDeleted",
+              "fields": [
+                {
+                  "name": "projectId",
+                  "example": "8b1e7f2a-0000-4000-8000-000000000002"
+                },
+                {
+                  "name": "shorthand",
+                  "example": "2M"
+                },
+                {
+                  "name": "name",
+                  "example": "Mum"
+                }
+              ]
+            }
+          ],
+          "title": "Roster no longer shows a project once it is deleted",
+          "examples": [
+            {
+              "name": "Work",
+              "colour": "Blue",
+              "number": "1",
+              "shorthand": "1W",
+              "project_id": "11111111-aaaa-4000-8000-000000000001"
+            }
+          ]
         }
       ]
     }
   },
-  "hash": "1qta469"
+  "hash": "1diks5z",
+  "timestamp": 1798592807452,
+  "userId": null
 }

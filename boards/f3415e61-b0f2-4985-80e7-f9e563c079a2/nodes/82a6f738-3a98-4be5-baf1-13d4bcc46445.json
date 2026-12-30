@@ -46,9 +46,136 @@
               "slots_remaining": 4
             }
           ]
+        },
+        {
+          "id": "92663932-cdcd-4f03-b46c-67d1ac84b5f0",
+          "then": [
+            {
+              "id": "eb711e6d-7850-4b53-89b7-a43ca8fcc2e9",
+              "type": "READMODEL",
+              "title": "ProjectSlotsView"
+            }
+          ],
+          "when": [],
+          "given": [
+            {
+              "id": "5b9e55a7-a1b7-47ce-a88f-db2624073662",
+              "type": "EVENT",
+              "title": "ProjectCreated",
+              "fields": [
+                {
+                  "name": "projectId",
+                  "example": "11111111-aaaa-4000-8000-000000000001"
+                },
+                {
+                  "name": "name",
+                  "example": "Work"
+                }
+              ]
+            },
+            {
+              "id": "5b9e55a7-a1b7-47ce-a88f-db2624073662",
+              "type": "EVENT",
+              "title": "ProjectCreated",
+              "fields": [
+                {
+                  "name": "projectId",
+                  "example": "8b1e7f2a-0000-4000-8000-000000000002"
+                },
+                {
+                  "name": "name",
+                  "example": "Mum"
+                }
+              ]
+            },
+            {
+              "id": "5b9e55a7-a1b7-47ce-a88f-db2624073662",
+              "type": "EVENT",
+              "title": "ProjectCreated",
+              "fields": [
+                {
+                  "name": "projectId",
+                  "example": "33333333-cccc-4000-8000-000000000003"
+                },
+                {
+                  "name": "name",
+                  "example": "Friends"
+                }
+              ]
+            },
+            {
+              "id": "5b9e55a7-a1b7-47ce-a88f-db2624073662",
+              "type": "EVENT",
+              "title": "ProjectCreated",
+              "fields": [
+                {
+                  "name": "projectId",
+                  "example": "44444444-dddd-4000-8000-000000000004"
+                },
+                {
+                  "name": "name",
+                  "example": "Health"
+                }
+              ]
+            },
+            {
+              "id": "5b9e55a7-a1b7-47ce-a88f-db2624073662",
+              "type": "EVENT",
+              "title": "ProjectCreated",
+              "fields": [
+                {
+                  "name": "projectId",
+                  "example": "55555555-eeee-4000-8000-000000000005"
+                },
+                {
+                  "name": "name",
+                  "example": "Travel"
+                }
+              ]
+            },
+            {
+              "id": "5b9e55a7-a1b7-47ce-a88f-db2624073662",
+              "type": "EVENT",
+              "title": "ProjectCreated",
+              "fields": [
+                {
+                  "name": "projectId",
+                  "example": "66666666-ffff-4000-8000-000000000006"
+                },
+                {
+                  "name": "name",
+                  "example": "Hobbies"
+                }
+              ]
+            },
+            {
+              "id": "97936eaf-d062-4804-97c4-f5e1f196913d",
+              "type": "EVENT",
+              "title": "ProjectDeleted",
+              "fields": [
+                {
+                  "name": "projectId",
+                  "example": "8b1e7f2a-0000-4000-8000-000000000002"
+                },
+                {
+                  "name": "name",
+                  "example": "Mum"
+                }
+              ]
+            }
+          ],
+          "title": "Deleting one of six projects frees up one slot",
+          "examples": [
+            {
+              "slots_used": "5",
+              "slots_remaining": "1"
+            }
+          ]
         }
       ]
     }
   },
-  "hash": "glhtn7"
+  "hash": "q7btl1",
+  "timestamp": 1798592807806,
+  "userId": null
 }
