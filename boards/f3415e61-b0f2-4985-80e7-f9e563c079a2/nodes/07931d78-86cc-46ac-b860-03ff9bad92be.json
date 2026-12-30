@@ -1,0 +1,20 @@
+{
+  "id": "07931d78-86cc-46ac-b860-03ff9bad92be",
+  "type": "sticky_note",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "parentId": "586e58f7-7e7a-4fbd-bef6-fe1b4771028a",
+  "data": {
+    "title": "Sender Rule Deleted"
+  },
+  "meta": {
+    "type": "EVENT",
+    "title": "Sender Rule Deleted",
+    "linkedTo": null
+  },
+  "hash": "1l7cbg4",
+  "timestamp": 1798649629082,
+  "userId": null
+}
