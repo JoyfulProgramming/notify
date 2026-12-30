@@ -1,0 +1,13 @@
+{
+  "id": "49a2050d-2b78-43bf-b8e7-ac221d94f876",
+  "nodeId": "eb711e6d-7850-4b53-89b7-a43ca8fcc2e9",
+  "boardId": "f3415e61-b0f2-4985-80e7-f9e563c079a2",
+  "text": "Deleting a project doesn't free up its slot, so after 6 projects you could never create another. ProjectDeleted should feed this view and reduce the used count.",
+  "type": "TASK",
+  "timestamp": 1798592635693,
+  "resolved": false,
+  "agentRequest": true,
+  "author": "Claude",
+  "hidden": false,
+  "mentions": []
+}

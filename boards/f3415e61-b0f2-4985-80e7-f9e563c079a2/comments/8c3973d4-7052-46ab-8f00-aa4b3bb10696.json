@@ -1,0 +1,13 @@
+{
+  "id": "8c3973d4-7052-46ab-8f00-aa4b3bb10696",
+  "nodeId": "5585badb-6ab6-4e54-8f44-1310a0aca80e",
+  "boardId": "f3415e61-b0f2-4985-80e7-f9e563c079a2",
+  "text": "Deleted projects still show in this list. ProjectDeleted should feed this view and remove the project.",
+  "type": "TASK",
+  "timestamp": 1798592635693,
+  "resolved": false,
+  "agentRequest": true,
+  "author": "Claude",
+  "hidden": false,
+  "mentions": []
+}
