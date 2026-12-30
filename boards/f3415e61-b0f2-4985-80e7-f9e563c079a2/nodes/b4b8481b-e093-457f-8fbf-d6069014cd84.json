@@ -12,9 +12,37 @@
   "meta": {
     "type": "EVENT",
     "title": "Contact Renamed",
-    "linkedTo": null
+    "fields": [
+      {
+        "name": "contactId",
+        "type": "UUID",
+        "example": "contact_mike",
+        "mapping": "RenameContact.contactId",
+        "cardinality": "Single",
+        "idAttribute": true
+      },
+      {
+        "name": "name",
+        "type": "String",
+        "example": "Mike Jones",
+        "mapping": "RenameContact.name",
+        "cardinality": "Single"
+      },
+      {
+        "name": "renamedAt",
+        "type": "DateTime",
+        "example": "2026-09-01T12:00:00Z",
+        "mapping": "derived:now()",
+        "generated": true,
+        "cardinality": "Single"
+      }
+    ],
+    "linkedTo": "fc481004-7864-48d6-b026-96f84fa604d5",
+    "changedAttributes": [
+      "meta.linkedTo"
+    ]
   },
-  "hash": "cjqzw8",
-  "timestamp": 1798659838544,
+  "hash": "rpt48a",
+  "timestamp": 1798659838780,
   "userId": null
 }
