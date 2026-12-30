@@ -8,13 +8,19 @@
   "parentId": "478317dc-e862-431a-bf09-41e79a63eefb",
   "data": {
     "type": "SLICE_BORDER",
-    "colId": "de4f53e4-40eb-4615-9e56-7f97efe65db4",
+    "colId": "0869d26f-0594-440d-a9c6-19792a6b83bc",
     "title": "ArchiveSignals"
   },
   "meta": {
     "type": "SLICE_BORDER",
-    "colId": "de4f53e4-40eb-4615-9e56-7f97efe65db4",
-    "title": "ArchiveSignals"
+    "colId": "0869d26f-0594-440d-a9c6-19792a6b83bc",
+    "title": "ArchiveSignals",
+    "linkedTo": null,
+    "changedAttributes": [
+      "meta.colId"
+    ]
   },
-  "hash": "1yh99na"
+  "hash": "1yr830",
+  "timestamp": 1798592453700,
+  "userId": null
 }
