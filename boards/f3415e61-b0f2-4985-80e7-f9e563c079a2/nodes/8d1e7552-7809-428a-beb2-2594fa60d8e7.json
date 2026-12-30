@@ -242,6 +242,13 @@
           "rowId": "f55b35ee-5686-4b3b-8ce2-b5aa2ab439f3",
           "nodeId": "2d85c451-86b5-4405-be16-426a6eed399f",
           "nodeType": "SCENARIO"
+        },
+        {
+          "id": "f55b35ee-5686-4b3b-8ce2-b5aa2ab439f3-44be920e-2d5c-4dfb-965c-0f0a0839ee3b",
+          "colId": "44be920e-2d5c-4dfb-965c-0f0a0839ee3b",
+          "rowId": "f55b35ee-5686-4b3b-8ce2-b5aa2ab439f3",
+          "nodeId": "d8583e9a-1062-4f84-a9cc-81452e2ed39d",
+          "nodeType": "SCENARIO"
         }
       ],
       "columns": [
@@ -281,6 +288,6 @@
     }
   },
   "hash": null,
-  "timestamp": 1798653288715,
+  "timestamp": 1798653289177,
   "userId": null
 }

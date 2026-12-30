@@ -1,0 +1,143 @@
+{
+  "id": "d8583e9a-1062-4f84-a9cc-81452e2ed39d",
+  "type": "spec_node",
+  "parentId": "8d1e7552-7809-428a-beb2-2594fa60d8e7",
+  "data": {
+    "title": ""
+  },
+  "meta": {
+    "type": "SCENARIO",
+    "title": "",
+    "givenWhenThenScenario": {
+      "scenarios": [
+        {
+          "id": "ef95cba0-6dcb-4184-8042-b7dcd11e8252",
+          "then": [
+            {
+              "id": "60d2137f-cf76-4c1c-8ee6-9eef798fb098",
+              "type": "EVENT",
+              "title": "Contact Split",
+              "fields": [
+                {
+                  "name": "contactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "newContactId",
+                  "example": "contact_mike_work"
+                },
+                {
+                  "name": "identifiers",
+                  "example": "[\"mike@example.com\"]"
+                },
+                {
+                  "name": "newName",
+                  "example": "Mike (work)"
+                }
+              ]
+            }
+          ],
+          "when": [
+            {
+              "id": "41bdb633-1991-4f6e-89cd-7db1d2c5524f",
+              "type": "COMMAND",
+              "title": "SplitContact",
+              "fields": [
+                {
+                  "name": "contactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "identifiers",
+                  "example": "[\"mike@example.com\"]"
+                },
+                {
+                  "name": "newName",
+                  "example": "Mike (work)"
+                }
+              ]
+            }
+          ],
+          "given": [
+            {
+              "id": "c757dec4-3a5b-444c-b9a0-5439a9c6038d",
+              "type": "EVENT",
+              "title": "Contacts Merged",
+              "fields": [
+                {
+                  "name": "survivingContactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "mergedContactIds",
+                  "example": "[\"contact_mike_email\"]"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike"
+                },
+                {
+                  "name": "identifiers",
+                  "example": "[\"+447700900111\",\"mike@example.com\"]"
+                }
+              ]
+            }
+          ],
+          "title": "Split an email address off into its own contact"
+        },
+        {
+          "id": "dedbf910-e28b-46a3-a43c-27835ccaf857",
+          "then": [],
+          "when": [
+            {
+              "id": "41bdb633-1991-4f6e-89cd-7db1d2c5524f",
+              "type": "COMMAND",
+              "title": "SplitContact",
+              "fields": [
+                {
+                  "name": "contactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "identifiers",
+                  "example": "[\"+447700900111\"]"
+                },
+                {
+                  "name": "newName",
+                  "example": "Mike (work)"
+                }
+              ]
+            }
+          ],
+          "given": [
+            {
+              "id": "13416841-2718-406b-b548-010e4174458d",
+              "type": "EVENT",
+              "title": "Contact Created",
+              "fields": [
+                {
+                  "name": "contactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "identifier",
+                  "example": "+447700900111"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike"
+                }
+              ]
+            }
+          ],
+          "title": "Reject a split that leaves the original contact with no identifiers",
+          "expectError": true,
+          "errorDescription": "the original contact must keep at least one identifier"
+        }
+      ]
+    }
+  },
+  "hash": "50y2e0",
+  "timestamp": 1798653289377,
+  "userId": null
+}

@@ -8,12 +8,592 @@
   "meta": {
     "type": "SCENARIO",
     "title": "",
-    "linkedTo": null,
     "givenWhenThenScenario": {
-      "scenarios": []
+      "scenarios": [
+        {
+          "id": "715e8aee-4167-46e0-9c6c-c20d4714a9d7",
+          "then": [
+            {
+              "id": "b2da2a56-aa74-47fe-a89e-735ba8602fe4",
+              "type": "EVENT",
+              "title": "Contacts Merged",
+              "fields": [
+                {
+                  "name": "survivingContactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "mergedContactIds",
+                  "example": "[\"contact_mike_email\"]"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike"
+                },
+                {
+                  "name": "identifiers",
+                  "example": "[\"+447700900111\",\"mike@example.com\"]"
+                }
+              ]
+            },
+            {
+              "id": "79a5a2c0-f50a-4d2c-9a8d-8f4e99c34c1f",
+              "type": "EVENT",
+              "title": "Sender Rule Deleted",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mike_email"
+                },
+                {
+                  "name": "contactId",
+                  "example": "contact_mike_email"
+                },
+                {
+                  "name": "projectId",
+                  "example": "1W"
+                },
+                {
+                  "name": "reason",
+                  "example": "merged"
+                }
+              ]
+            },
+            {
+              "id": "ce502aa6-9750-420b-a496-752005dc3698",
+              "type": "EVENT",
+              "title": "Signals Assigned To Project",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_mike_8\"]"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                },
+                {
+                  "name": "assignedBy",
+                  "example": "user"
+                }
+              ]
+            }
+          ],
+          "when": [
+            {
+              "id": "60c8dae3-8dd8-4f95-894b-12614a5eb31c",
+              "type": "COMMAND",
+              "title": "MergeContacts",
+              "fields": [
+                {
+                  "name": "survivingContactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "mergedContactIds",
+                  "example": "[\"contact_mike_email\"]"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                }
+              ]
+            }
+          ],
+          "given": [
+            {
+              "id": "13416841-2718-406b-b548-010e4174458d",
+              "type": "EVENT",
+              "title": "Contact Created",
+              "fields": [
+                {
+                  "name": "contactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "identifier",
+                  "example": "+447700900111"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike"
+                }
+              ]
+            },
+            {
+              "id": "13416841-2718-406b-b548-010e4174458d",
+              "type": "EVENT",
+              "title": "Contact Created",
+              "fields": [
+                {
+                  "name": "contactId",
+                  "example": "contact_mike_email"
+                },
+                {
+                  "name": "identifier",
+                  "example": "mike@example.com"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike Jones"
+                }
+              ]
+            },
+            {
+              "id": "b8d1e5bd-50d4-4edf-941a-a0f34a8091c0",
+              "type": "EVENT",
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mike"
+                },
+                {
+                  "name": "contactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                }
+              ]
+            },
+            {
+              "id": "b8d1e5bd-50d4-4edf-941a-a0f34a8091c0",
+              "type": "EVENT",
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mike_email"
+                },
+                {
+                  "name": "contactId",
+                  "example": "contact_mike_email"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "1W"
+                }
+              ]
+            },
+            {
+              "id": "75b29122-226a-4d66-8c98-65d6cc1c62eb",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_mike_8"
+                },
+                {
+                  "name": "sender",
+                  "example": "Mike Jones"
+                },
+                {
+                  "name": "senderIdentifier",
+                  "example": "mike@example.com"
+                }
+              ]
+            }
+          ],
+          "title": "Merging contacts with different projects uses the project the user chose"
+        },
+        {
+          "id": "f841aa99-ba35-4a60-93ed-6a72d353c557",
+          "then": [
+            {
+              "id": "b2da2a56-aa74-47fe-a89e-735ba8602fe4",
+              "type": "EVENT",
+              "title": "Contacts Merged",
+              "fields": [
+                {
+                  "name": "survivingContactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "mergedContactIds",
+                  "example": "[\"contact_mike_email\"]"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike"
+                },
+                {
+                  "name": "identifiers",
+                  "example": "[\"+447700900111\",\"mike@example.com\"]"
+                }
+              ]
+            },
+            {
+              "id": "79a5a2c0-f50a-4d2c-9a8d-8f4e99c34c1f",
+              "type": "EVENT",
+              "title": "Sender Rule Deleted",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mike"
+                },
+                {
+                  "name": "contactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                },
+                {
+                  "name": "reason",
+                  "example": "merged"
+                }
+              ]
+            },
+            {
+              "id": "79a5a2c0-f50a-4d2c-9a8d-8f4e99c34c1f",
+              "type": "EVENT",
+              "title": "Sender Rule Deleted",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mike_email"
+                },
+                {
+                  "name": "contactId",
+                  "example": "contact_mike_email"
+                },
+                {
+                  "name": "projectId",
+                  "example": "1W"
+                },
+                {
+                  "name": "reason",
+                  "example": "merged"
+                }
+              ]
+            },
+            {
+              "id": "2e8f84af-0822-4375-a7d0-43d550340a8d",
+              "type": "EVENT",
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mike_merged"
+                },
+                {
+                  "name": "contactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "1W"
+                }
+              ]
+            }
+          ],
+          "when": [
+            {
+              "id": "60c8dae3-8dd8-4f95-894b-12614a5eb31c",
+              "type": "COMMAND",
+              "title": "MergeContacts",
+              "fields": [
+                {
+                  "name": "survivingContactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "mergedContactIds",
+                  "example": "[\"contact_mike_email\"]"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike"
+                },
+                {
+                  "name": "projectId",
+                  "example": "1W"
+                }
+              ]
+            }
+          ],
+          "given": [
+            {
+              "id": "13416841-2718-406b-b548-010e4174458d",
+              "type": "EVENT",
+              "title": "Contact Created",
+              "fields": [
+                {
+                  "name": "contactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "identifier",
+                  "example": "+447700900111"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike"
+                }
+              ]
+            },
+            {
+              "id": "13416841-2718-406b-b548-010e4174458d",
+              "type": "EVENT",
+              "title": "Contact Created",
+              "fields": [
+                {
+                  "name": "contactId",
+                  "example": "contact_mike_email"
+                },
+                {
+                  "name": "identifier",
+                  "example": "mike@example.com"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike Jones"
+                }
+              ]
+            },
+            {
+              "id": "b8d1e5bd-50d4-4edf-941a-a0f34a8091c0",
+              "type": "EVENT",
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mike"
+                },
+                {
+                  "name": "contactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                }
+              ]
+            },
+            {
+              "id": "b8d1e5bd-50d4-4edf-941a-a0f34a8091c0",
+              "type": "EVENT",
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mike_email"
+                },
+                {
+                  "name": "contactId",
+                  "example": "contact_mike_email"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "1W"
+                }
+              ]
+            }
+          ],
+          "title": "Choosing the other contact's project gives the kept contact a new rule"
+        },
+        {
+          "id": "c9ec8044-1e8d-4b01-a752-4d5b55f23ff6",
+          "then": [
+            {
+              "id": "b2da2a56-aa74-47fe-a89e-735ba8602fe4",
+              "type": "EVENT",
+              "title": "Contacts Merged",
+              "fields": [
+                {
+                  "name": "survivingContactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "mergedContactIds",
+                  "example": "[\"contact_mike_email\"]"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike"
+                },
+                {
+                  "name": "identifiers",
+                  "example": "[\"+447700900111\",\"mike@example.com\"]"
+                }
+              ]
+            }
+          ],
+          "when": [
+            {
+              "id": "60c8dae3-8dd8-4f95-894b-12614a5eb31c",
+              "type": "COMMAND",
+              "title": "MergeContacts",
+              "fields": [
+                {
+                  "name": "survivingContactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "mergedContactIds",
+                  "example": "[\"contact_mike_email\"]"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike"
+                }
+              ]
+            }
+          ],
+          "given": [
+            {
+              "id": "13416841-2718-406b-b548-010e4174458d",
+              "type": "EVENT",
+              "title": "Contact Created",
+              "fields": [
+                {
+                  "name": "contactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "identifier",
+                  "example": "+447700900111"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike"
+                }
+              ]
+            },
+            {
+              "id": "13416841-2718-406b-b548-010e4174458d",
+              "type": "EVENT",
+              "title": "Contact Created",
+              "fields": [
+                {
+                  "name": "contactId",
+                  "example": "contact_mike_email"
+                },
+                {
+                  "name": "identifier",
+                  "example": "mike@example.com"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike Jones"
+                }
+              ]
+            }
+          ],
+          "title": "Merging contacts without rules only merges the contacts"
+        },
+        {
+          "id": "cd53c400-fe75-431c-b8ae-a5ebed69b6e2",
+          "then": [],
+          "when": [
+            {
+              "id": "60c8dae3-8dd8-4f95-894b-12614a5eb31c",
+              "type": "COMMAND",
+              "title": "MergeContacts",
+              "fields": [
+                {
+                  "name": "survivingContactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "mergedContactIds",
+                  "example": "[\"contact_mike_email\"]"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike"
+                }
+              ]
+            }
+          ],
+          "given": [
+            {
+              "id": "b8d1e5bd-50d4-4edf-941a-a0f34a8091c0",
+              "type": "EVENT",
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mike"
+                },
+                {
+                  "name": "contactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                }
+              ]
+            },
+            {
+              "id": "b8d1e5bd-50d4-4edf-941a-a0f34a8091c0",
+              "type": "EVENT",
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mike_email"
+                },
+                {
+                  "name": "contactId",
+                  "example": "contact_mike_email"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "1W"
+                }
+              ]
+            }
+          ],
+          "title": "Reject a merge when the projects differ and none was chosen",
+          "expectError": true,
+          "errorDescription": "choose which project the merged contact should use"
+        }
+      ]
     }
   },
-  "hash": "ghyio1",
-  "timestamp": 1798653288715,
+  "hash": "r8cr4h",
+  "timestamp": 1798653288926,
   "userId": null
 }
