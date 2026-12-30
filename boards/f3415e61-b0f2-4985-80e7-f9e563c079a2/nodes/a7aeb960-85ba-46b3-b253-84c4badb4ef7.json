@@ -1,0 +1,64 @@
+{
+  "id": "a7aeb960-85ba-46b3-b253-84c4badb4ef7",
+  "type": "html_screen",
+  "parentId": "478317dc-e862-431a-bf09-41e79a63eefb",
+  "data": {
+    "title": "Archived Signals"
+  },
+  "meta": {
+    "type": "HTML_SCREEN",
+    "pages": [
+      "<div style=\"min-height:100vh;background:#f4f5f7;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;padding:32px\"><div style=\"max-width:560px;margin:0 auto;background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:28px\"><div style=\"font-size:20px;font-weight:700;color:#111827;margin-bottom:18px\">Archived</div><div style=\"display:flex;gap:12px;align-items:center;border-bottom:1px solid #e5e7eb;padding:12px 0\"><span style=\"background:#4338ca;color:#fff;border-radius:6px;padding:4px 8px;font-size:12px;font-weight:700\">1W</span><div style=\"flex:1\"><div style=\"font-size:14px;font-weight:600;color:#111827\">Steve</div><div style=\"font-size:13px;color:#6b7280\">Review requested on PR #245</div></div><span style=\"font-size:12px;color:#9ca3af\">1 Sep</span></div><div style=\"display:flex;gap:12px;align-items:center;padding:12px 0\"><span style=\"background:#e5e7eb;color:#6b7280;border-radius:6px;padding:4px 8px;font-size:12px;font-weight:700\">2M</span><div style=\"flex:1\"><div style=\"font-size:14px;font-weight:600;color:#111827\">Mike</div><div style=\"font-size:13px;color:#6b7280\">Can you call Mum later, she is not feeling great</div></div><span style=\"font-size:12px;color:#9ca3af\">1 Sep</span></div></div></div>"
+    ],
+    "title": "Archived Signals",
+    "fields": [
+      {
+        "name": "signalId",
+        "type": "UUID",
+        "example": "sig_18f2",
+        "mapping": "ArchivedSignalsView.signalId",
+        "cardinality": "Single"
+      },
+      {
+        "name": "sender",
+        "type": "String",
+        "example": "Mike",
+        "mapping": "ArchivedSignalsView.sender",
+        "cardinality": "Single"
+      },
+      {
+        "name": "body",
+        "type": "String",
+        "example": "Can you call Mum later, she is not feeling great",
+        "mapping": "ArchivedSignalsView.body",
+        "cardinality": "Single"
+      },
+      {
+        "name": "archivedAt",
+        "type": "DateTime",
+        "example": "2026-09-01T10:00:00Z",
+        "mapping": "ArchivedSignalsView.archivedAt",
+        "cardinality": "Single"
+      },
+      {
+        "name": "projectId",
+        "type": "String",
+        "example": "2M",
+        "mapping": "ArchivedSignalsView.projectId",
+        "cardinality": "Single"
+      },
+      {
+        "name": "projectDeleted",
+        "type": "Boolean",
+        "example": "true",
+        "mapping": "ArchivedSignalsView.projectDeleted, shows the code in grey when true",
+        "cardinality": "Single"
+      }
+    ],
+    "linkedTo": null,
+    "backgroundColor": "#ffffff"
+  },
+  "hash": "p2g3z2",
+  "timestamp": 1798659796033,
+  "userId": null
+}

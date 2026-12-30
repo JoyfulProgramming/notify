@@ -1,0 +1,79 @@
+{
+  "id": "8d6a10bd-9b82-4f66-a3b1-7f4ca0b614a9",
+  "type": "sticky_note",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "parentId": "478317dc-e862-431a-bf09-41e79a63eefb",
+  "data": {
+    "title": "ArchivedSignalsView"
+  },
+  "meta": {
+    "type": "READMODEL",
+    "title": "ArchivedSignalsView",
+    "fields": [
+      {
+        "name": "signalId",
+        "type": "UUID",
+        "example": "sig_18f2",
+        "mapping": "SignalsArchived.signalIds, one row per signal",
+        "cardinality": "Single",
+        "idAttribute": true
+      },
+      {
+        "name": "sender",
+        "type": "String",
+        "example": "Mike",
+        "mapping": "Signal Captured.sender",
+        "cardinality": "Single"
+      },
+      {
+        "name": "sourceApp",
+        "type": "String",
+        "example": "WhatsApp",
+        "mapping": "Signal Captured.sourceApp",
+        "cardinality": "Single"
+      },
+      {
+        "name": "body",
+        "type": "String",
+        "example": "Can you call Mum later, she is not feeling great",
+        "mapping": "Signal Captured.body",
+        "cardinality": "Single"
+      },
+      {
+        "name": "receivedAt",
+        "type": "DateTime",
+        "example": "2026-08-29T00:02:00Z",
+        "mapping": "Signal Captured.receivedAt",
+        "cardinality": "Single"
+      },
+      {
+        "name": "archivedAt",
+        "type": "DateTime",
+        "example": "2026-09-01T10:00:00Z",
+        "mapping": "SignalsArchived.archivedAt",
+        "cardinality": "Single"
+      },
+      {
+        "name": "projectId",
+        "type": "String",
+        "example": "2M",
+        "mapping": "projectId from the latest Signal Assigned To Project or Signals Assigned To Project before the signal was archived; never changes afterwards",
+        "cardinality": "Single"
+      },
+      {
+        "name": "projectDeleted",
+        "type": "Boolean",
+        "example": "false",
+        "mapping": "derived:true if ProjectDeleted was recorded for projectId after the signal was archived; stays true even if the code is reused by a new project",
+        "cardinality": "Single"
+      }
+    ],
+    "linkedTo": null
+  },
+  "hash": "1bnvymm",
+  "timestamp": 1798659793389,
+  "userId": null
+}

@@ -1,0 +1,36 @@
+{
+  "id": "becbf1f7-0dc2-483a-b1bd-90bd03558d5e",
+  "type": "sticky_note",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "parentId": "478317dc-e862-431a-bf09-41e79a63eefb",
+  "data": {
+    "title": "UnassignSignals"
+  },
+  "meta": {
+    "type": "COMMAND",
+    "title": "UnassignSignals",
+    "fields": [
+      {
+        "name": "signalIds",
+        "type": "UUID",
+        "example": "[\"sig_mike_1\"]",
+        "mapping": "Signals In Deleted Projects.signalIds",
+        "cardinality": "List"
+      },
+      {
+        "name": "projectId",
+        "type": "String",
+        "example": "unassigned",
+        "mapping": "derived:always 'unassigned'",
+        "cardinality": "Single"
+      }
+    ],
+    "linkedTo": null
+  },
+  "hash": "1ev0a7w",
+  "timestamp": 1798659793198,
+  "userId": null
+}

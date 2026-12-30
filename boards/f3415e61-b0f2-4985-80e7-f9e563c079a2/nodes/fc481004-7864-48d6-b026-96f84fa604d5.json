@@ -1,0 +1,45 @@
+{
+  "id": "fc481004-7864-48d6-b026-96f84fa604d5",
+  "type": "sticky_note",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "parentId": "8d1e7552-7809-428a-beb2-2594fa60d8e7",
+  "data": {
+    "title": "Contact Renamed"
+  },
+  "meta": {
+    "type": "EVENT",
+    "title": "Contact Renamed",
+    "fields": [
+      {
+        "name": "contactId",
+        "type": "UUID",
+        "example": "contact_mike",
+        "mapping": "RenameContact.contactId",
+        "cardinality": "Single",
+        "idAttribute": true
+      },
+      {
+        "name": "name",
+        "type": "String",
+        "example": "Mike Jones",
+        "mapping": "RenameContact.name",
+        "cardinality": "Single"
+      },
+      {
+        "name": "renamedAt",
+        "type": "DateTime",
+        "example": "2026-09-01T12:00:00Z",
+        "mapping": "derived:now()",
+        "generated": true,
+        "cardinality": "Single"
+      }
+    ],
+    "linkedTo": null
+  },
+  "hash": "kpa709",
+  "timestamp": 1798659795177,
+  "userId": null
+}

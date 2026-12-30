@@ -1,0 +1,36 @@
+{
+  "id": "8955000c-719d-495b-8ba9-88c3ee9f4c45",
+  "type": "sticky_note",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "parentId": "8d1e7552-7809-428a-beb2-2594fa60d8e7",
+  "data": {
+    "title": "RenameContact"
+  },
+  "meta": {
+    "type": "COMMAND",
+    "title": "RenameContact",
+    "fields": [
+      {
+        "name": "contactId",
+        "type": "UUID",
+        "example": "contact_mike",
+        "mapping": "ContactsView.contactId",
+        "cardinality": "Single"
+      },
+      {
+        "name": "name",
+        "type": "String",
+        "example": "Mike Jones",
+        "mapping": "user-entered",
+        "cardinality": "Single"
+      }
+    ],
+    "linkedTo": null
+  },
+  "hash": "kgeu8y",
+  "timestamp": 1798659794992,
+  "userId": null
+}
