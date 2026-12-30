@@ -1,0 +1,19 @@
+{
+  "id": "2d85c451-86b5-4405-be16-426a6eed399f",
+  "type": "spec_node",
+  "parentId": "8d1e7552-7809-428a-beb2-2594fa60d8e7",
+  "data": {
+    "title": ""
+  },
+  "meta": {
+    "type": "SCENARIO",
+    "title": "",
+    "linkedTo": null,
+    "givenWhenThenScenario": {
+      "scenarios": []
+    }
+  },
+  "hash": "ghyio1",
+  "timestamp": 1798653288715,
+  "userId": null
+}

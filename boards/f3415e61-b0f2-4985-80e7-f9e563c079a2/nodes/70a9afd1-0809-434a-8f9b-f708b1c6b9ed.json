@@ -1,0 +1,210 @@
+{
+  "id": "70a9afd1-0809-434a-8f9b-f708b1c6b9ed",
+  "type": "spec_node",
+  "parentId": "8d1e7552-7809-428a-beb2-2594fa60d8e7",
+  "data": {
+    "title": ""
+  },
+  "meta": {
+    "type": "SCENARIO",
+    "title": "",
+    "givenWhenThenScenario": {
+      "scenarios": [
+        {
+          "id": "833e200b-5015-440c-889e-b836c888e28e",
+          "then": [
+            {
+              "id": "13416841-2718-406b-b548-010e4174458d",
+              "type": "EVENT",
+              "title": "Contact Created",
+              "fields": [
+                {
+                  "name": "contactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "identifier",
+                  "example": "+447700900111"
+                },
+                {
+                  "name": "identifierType",
+                  "example": "phone"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike"
+                }
+              ]
+            }
+          ],
+          "when": [
+            {
+              "id": "b8a35e43-f691-4d3b-b2d1-c335370f76ba",
+              "type": "COMMAND",
+              "title": "CreateContact",
+              "fields": [
+                {
+                  "name": "identifier",
+                  "example": "+447700900111"
+                },
+                {
+                  "name": "identifierType",
+                  "example": "phone"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike"
+                }
+              ]
+            }
+          ],
+          "given": [
+            {
+              "id": "75b29122-226a-4d66-8c98-65d6cc1c62eb",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "sender",
+                  "example": "Mike"
+                },
+                {
+                  "name": "senderIdentifier",
+                  "example": "+447700900111"
+                },
+                {
+                  "name": "identifierType",
+                  "example": "phone"
+                }
+              ]
+            }
+          ],
+          "title": "Create a contact for an unknown phone number"
+        },
+        {
+          "id": "056042b3-91ae-438e-8061-3e84adfc924c",
+          "then": [
+            {
+              "id": "13416841-2718-406b-b548-010e4174458d",
+              "type": "EVENT",
+              "title": "Contact Created",
+              "fields": [
+                {
+                  "name": "contactId",
+                  "example": "contact_mike_email"
+                },
+                {
+                  "name": "identifier",
+                  "example": "mike@example.com"
+                },
+                {
+                  "name": "identifierType",
+                  "example": "email"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike"
+                }
+              ]
+            }
+          ],
+          "when": [
+            {
+              "id": "b8a35e43-f691-4d3b-b2d1-c335370f76ba",
+              "type": "COMMAND",
+              "title": "CreateContact",
+              "fields": [
+                {
+                  "name": "identifier",
+                  "example": "mike@example.com"
+                },
+                {
+                  "name": "identifierType",
+                  "example": "email"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike"
+                }
+              ]
+            }
+          ],
+          "given": [
+            {
+              "id": "13416841-2718-406b-b548-010e4174458d",
+              "type": "EVENT",
+              "title": "Contact Created",
+              "fields": [
+                {
+                  "name": "contactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "identifier",
+                  "example": "+447700900111"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike"
+                }
+              ]
+            }
+          ],
+          "title": "The same name with a different identifier creates a separate contact"
+        },
+        {
+          "id": "c177da95-3fc9-4ac5-9202-2a79d5c3ee4d",
+          "then": [],
+          "when": [
+            {
+              "id": "b8a35e43-f691-4d3b-b2d1-c335370f76ba",
+              "type": "COMMAND",
+              "title": "CreateContact",
+              "fields": [
+                {
+                  "name": "identifier",
+                  "example": "+447700900111"
+                },
+                {
+                  "name": "identifierType",
+                  "example": "phone"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike"
+                }
+              ]
+            }
+          ],
+          "given": [
+            {
+              "id": "13416841-2718-406b-b548-010e4174458d",
+              "type": "EVENT",
+              "title": "Contact Created",
+              "fields": [
+                {
+                  "name": "contactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "identifier",
+                  "example": "+447700900111"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike"
+                }
+              ]
+            }
+          ],
+          "title": "Reject an identifier that already belongs to a contact",
+          "expectError": true,
+          "errorDescription": "this identifier already belongs to a contact"
+        }
+      ]
+    }
+  },
+  "hash": "1k2dgfq",
+  "timestamp": 1798653287584,
+  "userId": null
+}

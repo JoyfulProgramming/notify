@@ -1,0 +1,228 @@
+{
+  "id": "c91fb308-ea7f-4a12-be52-0eb981c86f0a",
+  "type": "spec_node",
+  "parentId": "8d1e7552-7809-428a-beb2-2594fa60d8e7",
+  "data": {
+    "title": ""
+  },
+  "meta": {
+    "type": "SCENARIO",
+    "title": "",
+    "givenWhenThenScenario": {
+      "scenarios": [
+        {
+          "id": "e7de98e2-cda1-4e31-b334-5fc289173ae7",
+          "then": [
+            {
+              "id": "a55014c5-848e-4d1a-8247-449907c3bafe",
+              "type": "READMODEL",
+              "title": "SimilarContactsView"
+            }
+          ],
+          "when": [],
+          "given": [
+            {
+              "id": "13416841-2718-406b-b548-010e4174458d",
+              "type": "EVENT",
+              "title": "Contact Created",
+              "fields": [
+                {
+                  "name": "contactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "identifier",
+                  "example": "+447700900111"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike"
+                }
+              ]
+            },
+            {
+              "id": "13416841-2718-406b-b548-010e4174458d",
+              "type": "EVENT",
+              "title": "Contact Created",
+              "fields": [
+                {
+                  "name": "contactId",
+                  "example": "contact_mike_email"
+                },
+                {
+                  "name": "identifier",
+                  "example": "mike@example.com"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike Jones"
+                }
+              ]
+            },
+            {
+              "id": "13416841-2718-406b-b548-010e4174458d",
+              "type": "EVENT",
+              "title": "Contact Created",
+              "fields": [
+                {
+                  "name": "contactId",
+                  "example": "contact_judith"
+                },
+                {
+                  "name": "identifier",
+                  "example": "+447700900666"
+                },
+                {
+                  "name": "name",
+                  "example": "Judith"
+                }
+              ]
+            },
+            {
+              "id": "b8d1e5bd-50d4-4edf-941a-a0f34a8091c0",
+              "type": "EVENT",
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mike"
+                },
+                {
+                  "name": "contactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                }
+              ]
+            },
+            {
+              "id": "b8d1e5bd-50d4-4edf-941a-a0f34a8091c0",
+              "type": "EVENT",
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mike_email"
+                },
+                {
+                  "name": "contactId",
+                  "example": "contact_mike_email"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "1W"
+                }
+              ]
+            }
+          ],
+          "title": "Contacts with similar names are shown together with their projects",
+          "examples": [
+            {
+              "name": "Mike",
+              "match_id": "match_mike",
+              "contact_id": "contact_mike",
+              "identifiers": [
+                "+447700900111"
+              ],
+              "rule_project_id": "2M"
+            },
+            {
+              "name": "Mike Jones",
+              "match_id": "match_mike",
+              "contact_id": "contact_mike_email",
+              "identifiers": [
+                "mike@example.com"
+              ],
+              "rule_project_id": "1W"
+            }
+          ]
+        },
+        {
+          "id": "5133aade-795b-4651-807d-8c75b8be360a",
+          "then": [
+            {
+              "id": "a55014c5-848e-4d1a-8247-449907c3bafe",
+              "type": "READMODEL",
+              "title": "SimilarContactsView"
+            }
+          ],
+          "when": [],
+          "given": [
+            {
+              "id": "13416841-2718-406b-b548-010e4174458d",
+              "type": "EVENT",
+              "title": "Contact Created",
+              "fields": [
+                {
+                  "name": "contactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "identifier",
+                  "example": "+447700900111"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike"
+                }
+              ]
+            },
+            {
+              "id": "13416841-2718-406b-b548-010e4174458d",
+              "type": "EVENT",
+              "title": "Contact Created",
+              "fields": [
+                {
+                  "name": "contactId",
+                  "example": "contact_mike_email"
+                },
+                {
+                  "name": "identifier",
+                  "example": "mike@example.com"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike Jones"
+                }
+              ]
+            },
+            {
+              "id": "c757dec4-3a5b-444c-b9a0-5439a9c6038d",
+              "type": "EVENT",
+              "title": "Contacts Merged",
+              "fields": [
+                {
+                  "name": "survivingContactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "mergedContactIds",
+                  "example": "[\"contact_mike_email\"]"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike"
+                }
+              ]
+            }
+          ],
+          "title": "Nothing is suggested once the contacts are merged",
+          "expectEmptyList": true
+        }
+      ]
+    }
+  },
+  "hash": "1octmmi",
+  "timestamp": 1798653288486,
+  "userId": null
+}
