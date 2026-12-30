@@ -2,11 +2,13 @@
   "id": "522ae700-ca95-4552-b837-f7d337050aae",
   "type": "sticky_note",
   "position": {
-    "x": 0,
-    "y": 0
+    "x": 545,
+    "y": 807
   },
   "parentId": "586e58f7-7e7a-4fbd-bef6-fe1b4771028a",
-  "data": {},
+  "data": {
+    "linkedTo": "0243fff4-723e-429a-a4c5-da84e988d637"
+  },
   "meta": {
     "type": "EVENT",
     "title": "ProjectCreated",
@@ -17,6 +19,7 @@
         "example": "2M",
         "mapping": "derived:number+name[0] — the short code, same value as shorthand",
         "generated": true,
+        "subfields": [],
         "cardinality": "Single"
       },
       {
@@ -25,6 +28,7 @@
         "example": "2",
         "mapping": "derived:nextAvailableSlot()",
         "generated": true,
+        "subfields": [],
         "cardinality": "Single"
       },
       {
@@ -33,6 +37,7 @@
         "example": "2M",
         "mapping": "derived:number+name[0]",
         "generated": true,
+        "subfields": [],
         "cardinality": "Single"
       },
       {
@@ -41,6 +46,7 @@
         "example": "Mum",
         "mapping": "CreateProject.name",
         "generated": false,
+        "subfields": [],
         "cardinality": "Single"
       },
       {
@@ -49,6 +55,7 @@
         "example": "Green",
         "mapping": "CreateProject.colourChoice — a ProjectColourPaletteView.colour name (e.g. 'Blue'), not a hex value; look up ProjectColourPaletteView for the hex to render",
         "generated": false,
+        "subfields": [],
         "cardinality": "Single"
       },
       {
@@ -57,6 +64,7 @@
         "example": "lunch",
         "mapping": "CreateProject.scheduleId — a ScheduleOptionsView.scheduleId key; look up ScheduleOptionsView for its name/alwaysActive and ScheduleTimeSlotsView for its exact windows to render",
         "generated": false,
+        "subfields": [],
         "cardinality": "Single"
       },
       {
@@ -65,15 +73,18 @@
         "example": "2026-08-30T09:00:00Z",
         "mapping": "derived:now()",
         "generated": true,
+        "subfields": [],
         "cardinality": "Single"
       }
     ],
+    "context": "INTERNAL",
+    "version": 3,
     "linkedTo": "0243fff4-723e-429a-a4c5-da84e988d637",
-    "changedAttributes": [
-      "meta.fields"
-    ]
+    "listElement": false,
+    "todoListElement": false,
+    "createsAggregate": false
   },
-  "hash": "tboggg",
-  "timestamp": 1798593251405,
-  "userId": null
+  "hash": "1kmyo95",
+  "timestamp": 1798593255352,
+  "userId": "65dd089f-4c31-4a78-bc8c-1d923d44e2bb"
 }

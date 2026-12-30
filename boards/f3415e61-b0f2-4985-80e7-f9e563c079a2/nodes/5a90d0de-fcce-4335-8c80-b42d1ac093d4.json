@@ -2,12 +2,12 @@
   "id": "5a90d0de-fcce-4335-8c80-b42d1ac093d4",
   "type": "sticky_note",
   "position": {
-    "x": 0,
-    "y": 0
+    "x": 95,
+    "y": 1127
   },
   "parentId": "586e58f7-7e7a-4fbd-bef6-fe1b4771028a",
   "data": {
-    "title": "ProjectDeleted"
+    "linkedTo": "fafc2953-273b-41d1-9117-eec6b3a441d8"
   },
   "meta": {
     "type": "EVENT",
@@ -19,6 +19,7 @@
         "example": "2M",
         "mapping": "DeleteProject.projectId",
         "generated": false,
+        "subfields": [],
         "cardinality": "Single"
       },
       {
@@ -27,6 +28,7 @@
         "example": "2M",
         "mapping": "ProjectDetailView.shorthand",
         "generated": false,
+        "subfields": [],
         "cardinality": "Single"
       },
       {
@@ -35,6 +37,7 @@
         "example": "Mum",
         "mapping": "ProjectDetailView.name",
         "generated": false,
+        "subfields": [],
         "cardinality": "Single"
       },
       {
@@ -43,15 +46,18 @@
         "example": "2026-08-30T09:00:00Z",
         "mapping": "derived:now()",
         "generated": true,
+        "subfields": [],
         "cardinality": "Single"
       }
     ],
+    "context": "INTERNAL",
+    "version": 2,
     "linkedTo": "fafc2953-273b-41d1-9117-eec6b3a441d8",
-    "changedAttributes": [
-      "meta.fields"
-    ]
+    "listElement": false,
+    "todoListElement": false,
+    "createsAggregate": false
   },
-  "hash": "1835ahh",
-  "timestamp": 1798593251405,
-  "userId": null
+  "hash": "kmn0vc",
+  "timestamp": 1798593255352,
+  "userId": "65dd089f-4c31-4a78-bc8c-1d923d44e2bb"
 }

@@ -2,8 +2,8 @@
   "id": "e1cf1a29-a225-4978-b3bd-95834e9f21d5",
   "type": "sticky_note",
   "position": {
-    "x": 4145,
-    "y": 1147
+    "x": 12695,
+    "y": 1127
   },
   "parentId": "478317dc-e862-431a-bf09-41e79a63eefb",
   "data": {
@@ -19,6 +19,7 @@
         "example": "2M",
         "mapping": "DeleteProject.projectId",
         "generated": false,
+        "subfields": [],
         "cardinality": "Single"
       },
       {
@@ -27,6 +28,7 @@
         "example": "2M",
         "mapping": "ProjectDetailView.shorthand",
         "generated": false,
+        "subfields": [],
         "cardinality": "Single"
       },
       {
@@ -35,6 +37,7 @@
         "example": "Mum",
         "mapping": "ProjectDetailView.name",
         "generated": false,
+        "subfields": [],
         "cardinality": "Single"
       },
       {
@@ -43,15 +46,18 @@
         "example": "2026-08-30T09:00:00Z",
         "mapping": "derived:now()",
         "generated": true,
+        "subfields": [],
         "cardinality": "Single"
       }
     ],
+    "context": "INTERNAL",
+    "version": 3,
     "linkedTo": "fafc2953-273b-41d1-9117-eec6b3a441d8",
-    "changedAttributes": [
-      "meta.fields"
-    ]
+    "listElement": false,
+    "todoListElement": false,
+    "createsAggregate": false
   },
-  "hash": "1835ahh",
-  "timestamp": 1798593251405,
-  "userId": null
+  "hash": "1vvujyh",
+  "timestamp": 1798593255352,
+  "userId": "65dd089f-4c31-4a78-bc8c-1d923d44e2bb"
 }
