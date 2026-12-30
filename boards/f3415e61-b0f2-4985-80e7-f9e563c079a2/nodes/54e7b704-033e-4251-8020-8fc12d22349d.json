@@ -18,6 +18,7 @@
         "type": "String",
         "example": "[\"sig_18f2\",\"sig_9a01\"]",
         "mapping": "derived:AssignSignalsToProject.signalIds plus every other active signal from the same contacts; archived signals are never included. In a merge: every active signal of the merged contact not already in the chosen project. For a deleted project: UnassignSignals.signalIds",
+        "subfields": [],
         "cardinality": "List"
       },
       {
@@ -25,6 +26,7 @@
         "type": "String",
         "example": "Contact",
         "mapping": "AssignSignalsToProject.assignMode; 'Default' when a deleted project's signals move to 'unassigned'",
+        "subfields": [],
         "cardinality": "Single"
       },
       {
@@ -32,6 +34,7 @@
         "type": "String",
         "example": "2M",
         "mapping": "AssignSignalsToProject.projectId; or UnassignSignals.projectId",
+        "subfields": [],
         "cardinality": "Single"
       },
       {
@@ -39,6 +42,7 @@
         "type": "DateTime",
         "example": "2026-08-29T00:05:00Z",
         "mapping": "derived:server clock at handling time",
+        "subfields": [],
         "cardinality": "Single"
       },
       {
@@ -46,19 +50,18 @@
         "type": "String",
         "example": "user",
         "mapping": "session:currentUserId; 'system' when a deleted project's signals move to 'unassigned'",
+        "subfields": [],
         "cardinality": "Single"
       }
     ],
     "context": "INTERNAL",
+    "version": 3,
     "linkedTo": "08281ae3-97b1-4d8e-966a-eac634d814df",
     "listElement": false,
     "todoListElement": false,
-    "createsAggregate": false,
-    "changedAttributes": [
-      "meta.fields"
-    ]
+    "createsAggregate": false
   },
-  "hash": "1qbfz8u",
-  "timestamp": 1798659845719,
-  "userId": null
+  "hash": "1weirh0",
+  "timestamp": 1798659847790,
+  "userId": "65dd089f-4c31-4a78-bc8c-1d923d44e2bb"
 }
