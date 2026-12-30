@@ -24,7 +24,7 @@
         "name": "sourceApp",
         "type": "String",
         "example": "WhatsApp",
-        "mapping": "latest:Signal Captured.sourceApp for this sender",
+        "mapping": "latest:Signal Captured.sourceApp for this sender, ignoring archived signals",
         "generated": false,
         "subfields": [],
         "cardinality": "Single"
@@ -33,7 +33,7 @@
         "name": "signalCount",
         "type": "Number",
         "example": "3",
-        "mapping": "derived:count(Signal Captured where sender matches)",
+        "mapping": "derived:count(Signal Captured where sender matches and signalId not in SignalsArchived.signalIds)",
         "generated": true,
         "subfields": [],
         "cardinality": "Single"
@@ -42,7 +42,7 @@
         "name": "latestPreview",
         "type": "String",
         "example": "Prescription's sorted...",
-        "mapping": "latest:Signal Captured.body for this sender",
+        "mapping": "latest:Signal Captured.body for this sender, ignoring archived signals",
         "generated": false,
         "subfields": [],
         "cardinality": "Single"
@@ -51,7 +51,7 @@
         "name": "latestReceivedAt",
         "type": "DateTime",
         "example": "2026-08-29T00:02:00Z",
-        "mapping": "latest:Signal Captured.receivedAt for this sender",
+        "mapping": "latest:Signal Captured.receivedAt for this sender, ignoring archived signals",
         "generated": false,
         "subfields": [],
         "cardinality": "Single"
@@ -60,7 +60,7 @@
         "name": "assignedProject",
         "type": "String",
         "example": "unassigned",
-        "mapping": "latest:Signal Assigned To Project.projectId for this sender's most recent signal",
+        "mapping": "latest:Signal Assigned To Project.projectId for this sender's most recent unarchived signal",
         "generated": false,
         "subfields": [],
         "cardinality": "Single"
@@ -69,7 +69,12 @@
     "version": 5,
     "linkedTo": null,
     "description": "A signal is hidden once its signalId appears in any SignalsArchived.signalIds, same rule as SignalsListView — a contact row's count/preview reflect only its still-unarchived signals; the row itself disappears once all its signals are archived. A row's badge shows a grey '?' instead of a project number/colour when that contact's remaining signals span more than one assigned project.",
-    "listElement": true
+    "listElement": true,
+    "changedAttributes": [
+      "meta.fields"
+    ]
   },
-  "hash": "ivxmrx"
+  "hash": "1ev0hhu",
+  "timestamp": 1798593058629,
+  "userId": null
 }

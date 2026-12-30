@@ -114,9 +114,142 @@
             }
           ],
           "title": "Signals with no group roll up into the permanent 'None' row"
+        },
+        {
+          "id": "8a67e67b-aff7-423a-987d-826a40ca72d0",
+          "then": [
+            {
+              "id": "eb4d5c42-a8e6-4825-bae3-2caa0d398490",
+              "type": "READMODEL",
+              "title": "SignalsByGroupView"
+            }
+          ],
+          "when": [],
+          "given": [
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_mike_1"
+                },
+                {
+                  "name": "groupId",
+                  "example": "grp_8821"
+                },
+                {
+                  "name": "body",
+                  "example": "Can you call Mum later..."
+                }
+              ]
+            },
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_mike_2"
+                },
+                {
+                  "name": "groupId",
+                  "example": "grp_8821"
+                },
+                {
+                  "name": "body",
+                  "example": "Might pop round to see..."
+                }
+              ]
+            },
+            {
+              "id": "b8dee745-ef30-422a-9348-a93b730673bf",
+              "type": "EVENT",
+              "title": "SignalsArchived",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_mike_2\"]"
+                }
+              ]
+            }
+          ],
+          "title": "Archiving a group's latest signal lowers the count and shows the previous message",
+          "examples": [
+            {
+              "group_id": "grp_8821",
+              "signal_count": "1",
+              "latest_preview": "Can you call Mum later..."
+            }
+          ]
+        },
+        {
+          "id": "4bb77867-8632-46c6-a329-f733befb1478",
+          "then": [
+            {
+              "id": "eb4d5c42-a8e6-4825-bae3-2caa0d398490",
+              "type": "READMODEL",
+              "title": "SignalsByGroupView"
+            }
+          ],
+          "when": [],
+          "given": [
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_mike_1"
+                },
+                {
+                  "name": "groupId",
+                  "example": "grp_8821"
+                }
+              ]
+            },
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_bobby_1"
+                },
+                {
+                  "name": "groupId",
+                  "example": "grp_4410"
+                }
+              ]
+            },
+            {
+              "id": "b8dee745-ef30-422a-9348-a93b730673bf",
+              "type": "EVENT",
+              "title": "SignalsArchived",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_mike_1\"]"
+                }
+              ]
+            }
+          ],
+          "title": "A group disappears once all its signals are archived",
+          "examples": [
+            {
+              "group_id": "grp_4410",
+              "signal_count": "1"
+            }
+          ]
         }
       ]
     }
   },
-  "hash": "1abysoc"
+  "hash": "bhzlz9",
+  "timestamp": 1798593058319,
+  "userId": null
 }

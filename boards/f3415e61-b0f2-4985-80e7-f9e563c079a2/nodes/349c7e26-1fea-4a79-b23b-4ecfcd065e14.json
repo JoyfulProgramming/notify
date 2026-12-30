@@ -10,6 +10,7 @@
   "meta": {
     "type": "SCENARIO",
     "title": "",
+    "linkedTo": null,
     "storylines": [
       {
         "id": "5e1a2000-0000-4000-8000-000000000002",
@@ -62,6 +63,9 @@
         "description": "The screen row for a signal has no assignedProject until the automation finds a matching rule."
       }
     ],
+    "changedAttributes": [
+      "meta.givenWhenThenScenario"
+    ],
     "givenWhenThenScenario": {
       "scenarios": [
         {
@@ -105,17 +109,7 @@
             {
               "id": "80ea221d-95fc-432d-b04c-e32a7bd6c37c",
               "type": "READMODEL",
-              "title": "SignalsListView",
-              "fields": [
-                {
-                  "name": "signalId",
-                  "example": "sig_mike_1"
-                },
-                {
-                  "name": "signalId",
-                  "example": "sig_kathleen_1"
-                }
-              ]
+              "title": "SignalsListView"
             }
           ],
           "when": [
@@ -133,7 +127,67 @@
           ],
           "given": [
             {
-              "id": "c8aca613-70c8-408a-949c-d34a0b9f508c",
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_mike_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Mike"
+                }
+              ]
+            },
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_kathleen_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Kathleen"
+                }
+              ]
+            },
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_pete_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Pete"
+                }
+              ]
+            },
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_rich_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Rich"
+                }
+              ]
+            },
+            {
+              "id": "b8dee745-ef30-422a-9348-a93b730673bf",
               "type": "EVENT",
               "title": "SignalsArchived",
               "fields": [
@@ -144,7 +198,17 @@
               ]
             }
           ],
-          "title": "Archived signals disappear from the Signals List, like an inbox"
+          "title": "Archived signals disappear from the Signals List, like an inbox",
+          "examples": [
+            {
+              "sender": "Mike",
+              "signal_id": "sig_mike_1"
+            },
+            {
+              "sender": "Kathleen",
+              "signal_id": "sig_kathleen_1"
+            }
+          ]
         },
         {
           "id": "3434000f-0000-4000-8000-000000000003",
@@ -171,13 +235,43 @@
           ],
           "given": [
             {
-              "id": "c8aca613-70c8-408a-949c-d34a0b9f508c",
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_mike_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Mike"
+                }
+              ]
+            },
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_kathleen_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Kathleen"
+                }
+              ]
+            },
+            {
+              "id": "b8dee745-ef30-422a-9348-a93b730673bf",
               "type": "EVENT",
               "title": "SignalsArchived",
               "fields": [
                 {
                   "name": "signalIds",
-                  "example": "[\"sig_mike_1\",\"sig_kathleen_1\",\"sig_pete_1\",\"sig_rich_1\"]"
+                  "example": "[\"sig_mike_1\",\"sig_kathleen_1\"]"
                 }
               ]
             }
@@ -188,5 +282,7 @@
       ]
     }
   },
-  "hash": "ipa084"
+  "hash": "ki7e37",
+  "timestamp": 1798593058629,
+  "userId": null
 }

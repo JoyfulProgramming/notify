@@ -8,6 +8,10 @@
   "meta": {
     "type": "SCENARIO",
     "title": "",
+    "linkedTo": null,
+    "changedAttributes": [
+      "meta.givenWhenThenScenario"
+    ],
     "givenWhenThenScenario": {
       "scenarios": [
         {
@@ -34,20 +38,50 @@
           ],
           "given": [
             {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_mike_1"
+                }
+              ]
+            },
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_pete_1"
+                }
+              ]
+            },
+            {
               "id": "c8aca613-70c8-408a-949c-d34a0b9f508c",
               "type": "EVENT",
-              "title": "SignalsArchived"
+              "title": "SignalsArchived",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_pete_1\"]"
+                }
+              ]
             }
           ],
-          "title": "View empty signals list after archiving everything",
+          "title": "View the remaining signals after archiving some of them",
           "examples": [
             {
-              "remaining_signals": []
+              "signal_id": "sig_mike_1"
             }
           ]
         }
       ]
     }
   },
-  "hash": "1pe3vps"
+  "hash": "gjnk4b",
+  "timestamp": 1798593058629,
+  "userId": null
 }

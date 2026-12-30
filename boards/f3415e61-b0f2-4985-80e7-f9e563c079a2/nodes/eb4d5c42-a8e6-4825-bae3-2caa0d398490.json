@@ -31,7 +31,7 @@
         "name": "signalCount",
         "type": "Number",
         "example": "2",
-        "mapping": "derived:count(Signal Captured where groupId matches)",
+        "mapping": "derived:count(Signal Captured where groupId matches and signalId not in SignalsArchived.signalIds)",
         "generated": true,
         "cardinality": "Single"
       },
@@ -39,7 +39,7 @@
         "name": "latestPreview",
         "type": "String",
         "example": "Might pop round to see...",
-        "mapping": "latest:Signal Captured.body for this groupId",
+        "mapping": "latest:Signal Captured.body for this groupId, ignoring archived signals",
         "generated": false,
         "cardinality": "Single"
       },
@@ -47,7 +47,7 @@
         "name": "latestReceivedAt",
         "type": "DateTime",
         "example": "2026-08-29T00:02:00Z",
-        "mapping": "latest:Signal Captured.receivedAt for this groupId",
+        "mapping": "latest:Signal Captured.receivedAt for this groupId, ignoring archived signals",
         "generated": false,
         "cardinality": "Single"
       },
@@ -55,14 +55,19 @@
         "name": "assignedProject",
         "type": "String",
         "example": "unassigned",
-        "mapping": "latest:Signal Assigned To Project.projectId for this groupId's most recent signal",
+        "mapping": "latest:Signal Assigned To Project.projectId for this groupId's most recent unarchived signal",
         "generated": false,
         "cardinality": "Single"
       }
     ],
     "linkedTo": null,
     "description": "A signal is hidden once its signalId appears in any SignalsArchived.signalIds, same rule as SignalsListView — a group row's count/preview reflect only its still-unarchived signals; the row itself disappears once all its signals are archived. The 'None' row (signals with no WhatsApp group, i.e. direct messages) is always sorted first regardless of recency; remaining rows sort by latestReceivedAt descending. A row's badge shows a grey '?' instead of a project number/colour when its remaining signals span more than one assigned project.",
-    "listElement": true
+    "listElement": true,
+    "changedAttributes": [
+      "meta.fields"
+    ]
   },
-  "hash": "109l7ug"
+  "hash": "1o7h5vh",
+  "timestamp": 1798593058629,
+  "userId": null
 }

@@ -188,9 +188,142 @@
             }
           ],
           "title": "A contact with no assignment yet shows as unassigned"
+        },
+        {
+          "id": "a38a45fe-0459-470d-b7ef-ef7e9021da27",
+          "then": [
+            {
+              "id": "18840ff5-d6d5-4969-b928-c523318c0ff9",
+              "type": "READMODEL",
+              "title": "SignalsByContactView"
+            }
+          ],
+          "when": [],
+          "given": [
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_mike_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Mike"
+                },
+                {
+                  "name": "body",
+                  "example": "Can you call Mum later..."
+                }
+              ]
+            },
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_mike_2"
+                },
+                {
+                  "name": "sender",
+                  "example": "Mike"
+                },
+                {
+                  "name": "body",
+                  "example": "Might pop round to see..."
+                }
+              ]
+            },
+            {
+              "id": "b8dee745-ef30-422a-9348-a93b730673bf",
+              "type": "EVENT",
+              "title": "SignalsArchived",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_mike_2\"]"
+                }
+              ]
+            }
+          ],
+          "title": "Archiving a contact's latest signal lowers the count and shows the previous message",
+          "examples": [
+            {
+              "sender": "Mike",
+              "signal_count": "1",
+              "latest_preview": "Can you call Mum later..."
+            }
+          ]
+        },
+        {
+          "id": "1aac2434-5fc6-4fbb-be4a-87f548755f0e",
+          "then": [
+            {
+              "id": "18840ff5-d6d5-4969-b928-c523318c0ff9",
+              "type": "READMODEL",
+              "title": "SignalsByContactView"
+            }
+          ],
+          "when": [],
+          "given": [
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_mike_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Mike"
+                }
+              ]
+            },
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_kathleen_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Kathleen"
+                }
+              ]
+            },
+            {
+              "id": "b8dee745-ef30-422a-9348-a93b730673bf",
+              "type": "EVENT",
+              "title": "SignalsArchived",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_mike_1\"]"
+                }
+              ]
+            }
+          ],
+          "title": "A contact disappears once all their signals are archived",
+          "examples": [
+            {
+              "sender": "Kathleen",
+              "signal_count": "1"
+            }
+          ]
         }
       ]
     }
   },
-  "hash": "mck9q9"
+  "hash": "s43r8u",
+  "timestamp": 1798593057915,
+  "userId": null
 }
