@@ -246,13 +246,6 @@
           "nodeType": "MARKDOWN"
         },
         {
-          "id": "a9c61482-67bf-462e-b9be-6b79dbde6f6f-de4f53e4-40eb-4615-9e56-7f97efe65db4",
-          "colId": "de4f53e4-40eb-4615-9e56-7f97efe65db4",
-          "rowId": "a9c61482-67bf-462e-b9be-6b79dbde6f6f",
-          "nodeId": "2c1fd429-3f1f-43e4-88f6-59169a7f4cf9",
-          "nodeType": "SCENARIO"
-        },
-        {
           "id": "a9c61482-67bf-462e-b9be-6b79dbde6f6f-39b1dff0-0142-48cf-8472-7724eb7c1ed5",
           "colId": "39b1dff0-0142-48cf-8472-7724eb7c1ed5",
           "rowId": "a9c61482-67bf-462e-b9be-6b79dbde6f6f",
@@ -751,5 +744,7 @@
       ]
     }
   },
-  "hash": "16miea3"
+  "hash": null,
+  "timestamp": 1798592464736,
+  "userId": null
 }
