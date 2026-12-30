@@ -23,10 +23,10 @@
         "cardinality": "Single"
       },
       {
-        "name": "senderId",
+        "name": "contactId",
         "type": "String",
-        "example": "Mike",
-        "mapping": "CreateSenderRule.senderId — Contact rules only; empty for a Group rule",
+        "example": "contact_mike",
+        "mapping": "CreateSenderRule.contactId — Contact rules only; empty for a Group rule; in a merge, MergeContacts.survivingContactId",
         "optional": true,
         "generated": false,
         "subfields": [],
@@ -55,7 +55,7 @@
         "name": "projectId",
         "type": "String",
         "example": "2M",
-        "mapping": "CreateSenderRule.projectId",
+        "mapping": "CreateSenderRule.projectId; in a merge, MergeContacts.projectId",
         "generated": false,
         "subfields": [],
         "cardinality": "Single"
@@ -77,7 +77,7 @@
     "todoListElement": false,
     "createsAggregate": false
   },
-  "hash": "1ipgqh6",
-  "timestamp": 1798593674415,
+  "hash": "1q1jn5p",
+  "timestamp": 1798653305814,
   "userId": "65dd089f-4c31-4a78-bc8c-1d923d44e2bb"
 }

@@ -2,12 +2,12 @@
   "id": "1606f852-b2c9-46d4-a47e-0e4a20db0bdd",
   "type": "sticky_note",
   "position": {
-    "x": 0,
-    "y": 0
+    "x": 12245,
+    "y": 1447
   },
   "parentId": "478317dc-e862-431a-bf09-41e79a63eefb",
   "data": {
-    "title": "Sender Rule Deleted"
+    "linkedTo": "7dc6497e-e611-4781-9cc0-e2ca27bff43b"
   },
   "meta": {
     "type": "EVENT",
@@ -19,15 +19,17 @@
         "example": "rule_9",
         "mapping": "DeleteSenderRule.ruleId; when replaced, the old rule's ruleId",
         "generated": false,
+        "subfields": [],
         "cardinality": "Single"
       },
       {
-        "name": "senderId",
+        "name": "contactId",
         "type": "String",
-        "example": "Mike",
-        "mapping": "DeleteSenderRule.senderId — Contact rules only; empty for a Group rule; when replaced, the old rule's senderId",
+        "example": "contact_mike",
+        "mapping": "DeleteSenderRule.contactId — Contact rules only; empty for a Group rule; when replaced, the old rule's contactId",
         "optional": true,
         "generated": false,
+        "subfields": [],
         "cardinality": "Single"
       },
       {
@@ -37,6 +39,7 @@
         "mapping": "DeleteSenderRule.groupId — Group rules only; empty for a Contact rule; when replaced, the old rule's groupId",
         "optional": true,
         "generated": false,
+        "subfields": [],
         "cardinality": "Single"
       },
       {
@@ -45,14 +48,16 @@
         "example": "2M",
         "mapping": "DeleteSenderRule.projectId; when replaced, the old rule's projectId",
         "generated": false,
+        "subfields": [],
         "cardinality": "Single"
       },
       {
         "name": "reason",
         "type": "String",
         "example": "replaced",
-        "mapping": "derived:'project_deleted' when its project was deleted, 'replaced' when a new rule took over",
+        "mapping": "derived:'project_deleted' when its project was deleted, 'replaced' when a new rule took over, 'merged' when its contact was merged and another project was chosen",
         "generated": true,
+        "subfields": [],
         "cardinality": "Single"
       },
       {
@@ -61,15 +66,17 @@
         "example": "2026-08-30T09:10:00Z",
         "mapping": "derived:now()",
         "generated": true,
+        "subfields": [],
         "cardinality": "Single"
       }
     ],
+    "context": "INTERNAL",
     "linkedTo": "7dc6497e-e611-4781-9cc0-e2ca27bff43b",
-    "changedAttributes": [
-      "meta.fields"
-    ]
+    "listElement": false,
+    "todoListElement": false,
+    "createsAggregate": false
   },
-  "hash": "1hbtnqp",
-  "timestamp": 1798648303675,
-  "userId": null
+  "hash": "1ucvvjt",
+  "timestamp": 1798653305814,
+  "userId": "65dd089f-4c31-4a78-bc8c-1d923d44e2bb"
 }
