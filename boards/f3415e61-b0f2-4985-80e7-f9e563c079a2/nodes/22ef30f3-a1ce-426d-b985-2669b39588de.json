@@ -14,12 +14,12 @@
     "title": "Create Sender Rule",
     "version": 0,
     "linkedTo": null,
-    "description": "Creates one rule per item in Signals Awaiting Rule Creation. Contact mode creates a rule with senderId; Group mode creates a rule with groupId. A contact rule and a group rule can exist side by side.",
+    "description": "Creates one rule per item in Signals Awaiting Rule Creation. Contact mode creates a rule with senderId; Group mode creates a rule with groupId. A contact rule and a group rule can exist side by side. If that contact or group already has a rule for a different project, the new rule replaces it: the old rule is recorded as deleted (reason: replaced) and the new one is created.",
     "changedAttributes": [
       "meta.description"
     ]
   },
-  "hash": "ftxvbo",
-  "timestamp": 1798593670450,
+  "hash": "15f5uqe",
+  "timestamp": 1798648303675,
   "userId": null
 }

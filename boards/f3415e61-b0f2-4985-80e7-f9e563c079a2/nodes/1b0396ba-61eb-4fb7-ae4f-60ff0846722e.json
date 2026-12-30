@@ -65,8 +65,7 @@
       }
     ],
     "changedAttributes": [
-      "meta.givenWhenThenScenario",
-      "meta.storylines"
+      "meta.givenWhenThenScenario"
     ],
     "givenWhenThenScenario": {
       "scenarios": [
@@ -357,11 +356,294 @@
           "title": "Nothing is waiting once the group rule exists",
           "examples": [],
           "expectEmptyList": true
+        },
+        {
+          "id": "f77213af-d8aa-478a-b851-63ec5522ca3a",
+          "then": [
+            {
+              "id": "a299a501-e660-49c4-9a8d-062c7ba91ae9",
+              "type": "READMODEL",
+              "title": "Signals Awaiting Rule Creation"
+            }
+          ],
+          "when": [],
+          "given": [
+            {
+              "id": "49affe6d-66d2-4b4e-b95d-30bae3ebcd20",
+              "type": "EVENT",
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mike"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                },
+                {
+                  "name": "senderId",
+                  "example": "Mike"
+                }
+              ]
+            },
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_mike_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Mike"
+                }
+              ]
+            },
+            {
+              "id": "08281ae3-97b1-4d8e-966a-eac634d814df",
+              "type": "EVENT",
+              "title": "Signals Assigned To Project",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_mike_1\"]"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "1W"
+                },
+                {
+                  "name": "assignedBy",
+                  "example": "user"
+                }
+              ]
+            }
+          ],
+          "title": "Reassigning a contact to a different project asks for a replacement rule",
+          "examples": [
+            {
+              "sender_id": "Mike",
+              "signal_id": "sig_mike_1",
+              "project_id": "1W",
+              "assign_mode": "Contact"
+            }
+          ]
+        },
+        {
+          "id": "72fbac8b-140d-41ad-95b6-8023aa1c6601",
+          "then": [
+            {
+              "id": "a299a501-e660-49c4-9a8d-062c7ba91ae9",
+              "type": "READMODEL",
+              "title": "Signals Awaiting Rule Creation"
+            }
+          ],
+          "when": [],
+          "given": [
+            {
+              "id": "49affe6d-66d2-4b4e-b95d-30bae3ebcd20",
+              "type": "EVENT",
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mike"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                },
+                {
+                  "name": "senderId",
+                  "example": "Mike"
+                }
+              ]
+            },
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_mike_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Mike"
+                }
+              ]
+            },
+            {
+              "id": "08281ae3-97b1-4d8e-966a-eac634d814df",
+              "type": "EVENT",
+              "title": "Signals Assigned To Project",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_mike_1\"]"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "1W"
+                },
+                {
+                  "name": "assignedBy",
+                  "example": "user"
+                }
+              ]
+            },
+            {
+              "id": "1606f852-b2c9-46d4-a47e-0e4a20db0bdd",
+              "type": "EVENT",
+              "title": "Sender Rule Deleted",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mike"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                },
+                {
+                  "name": "reason",
+                  "example": "replaced"
+                },
+                {
+                  "name": "senderId",
+                  "example": "Mike"
+                }
+              ]
+            },
+            {
+              "id": "49affe6d-66d2-4b4e-b95d-30bae3ebcd20",
+              "type": "EVENT",
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mike_new"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "1W"
+                },
+                {
+                  "name": "senderId",
+                  "example": "Mike"
+                }
+              ]
+            }
+          ],
+          "title": "Nothing is waiting once the rule has been replaced",
+          "examples": [],
+          "expectEmptyList": true
+        },
+        {
+          "id": "499bb511-ec43-4ea3-a5ba-efa297d9b3ec",
+          "then": [
+            {
+              "id": "a299a501-e660-49c4-9a8d-062c7ba91ae9",
+              "type": "READMODEL",
+              "title": "Signals Awaiting Rule Creation"
+            }
+          ],
+          "when": [],
+          "given": [
+            {
+              "id": "49affe6d-66d2-4b4e-b95d-30bae3ebcd20",
+              "type": "EVENT",
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mike"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                },
+                {
+                  "name": "senderId",
+                  "example": "Mike"
+                }
+              ]
+            },
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_mike_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Mike"
+                }
+              ]
+            },
+            {
+              "id": "08281ae3-97b1-4d8e-966a-eac634d814df",
+              "type": "EVENT",
+              "title": "Signals Assigned To Project",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_mike_1\"]"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                },
+                {
+                  "name": "assignedBy",
+                  "example": "user"
+                }
+              ]
+            }
+          ],
+          "title": "Nothing is waiting when the existing rule already points to that project",
+          "examples": [],
+          "expectEmptyList": true
         }
       ]
     }
   },
-  "hash": "repnjf",
-  "timestamp": 1798593670450,
+  "hash": "965xt5",
+  "timestamp": 1798648303675,
   "userId": null
 }

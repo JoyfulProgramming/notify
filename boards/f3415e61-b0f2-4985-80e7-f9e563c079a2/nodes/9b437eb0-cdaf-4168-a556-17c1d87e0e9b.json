@@ -318,6 +318,282 @@
           "title": "A group rule can be created even if someone in the group has a contact rule"
         },
         {
+          "id": "d00fb9d7-233e-4702-b99f-eaffc0e5d739",
+          "then": [
+            {
+              "id": "1606f852-b2c9-46d4-a47e-0e4a20db0bdd",
+              "type": "EVENT",
+              "title": "Sender Rule Deleted",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mike"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                },
+                {
+                  "name": "reason",
+                  "example": "replaced"
+                },
+                {
+                  "name": "senderId",
+                  "example": "Mike"
+                }
+              ]
+            },
+            {
+              "id": "49affe6d-66d2-4b4e-b95d-30bae3ebcd20",
+              "type": "EVENT",
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mike_new"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "1W"
+                },
+                {
+                  "name": "senderId",
+                  "example": "Mike"
+                }
+              ]
+            }
+          ],
+          "when": [
+            {
+              "id": "678e9fcb-86e2-418e-864e-8c5f44dad78e",
+              "type": "COMMAND",
+              "title": "CreateSenderRule",
+              "fields": [
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "1W"
+                },
+                {
+                  "name": "senderId",
+                  "example": "Mike"
+                }
+              ]
+            }
+          ],
+          "given": [
+            {
+              "id": "49affe6d-66d2-4b4e-b95d-30bae3ebcd20",
+              "type": "EVENT",
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mike"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                },
+                {
+                  "name": "senderId",
+                  "example": "Mike"
+                }
+              ]
+            },
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_mike_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Mike"
+                }
+              ]
+            },
+            {
+              "id": "08281ae3-97b1-4d8e-966a-eac634d814df",
+              "type": "EVENT",
+              "title": "Signals Assigned To Project",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_mike_1\"]"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "1W"
+                },
+                {
+                  "name": "assignedBy",
+                  "example": "user"
+                }
+              ]
+            }
+          ],
+          "title": "Reassigning a contact replaces their existing rule"
+        },
+        {
+          "id": "60b0854f-81c3-4c0b-b98c-9e48e43e71ad",
+          "then": [
+            {
+              "id": "1606f852-b2c9-46d4-a47e-0e4a20db0bdd",
+              "type": "EVENT",
+              "title": "Sender Rule Deleted",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mums_chat"
+                },
+                {
+                  "name": "projectId",
+                  "example": "3F"
+                },
+                {
+                  "name": "reason",
+                  "example": "replaced"
+                },
+                {
+                  "name": "groupId",
+                  "example": "grp_8821"
+                }
+              ]
+            },
+            {
+              "id": "49affe6d-66d2-4b4e-b95d-30bae3ebcd20",
+              "type": "EVENT",
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mums_chat_new"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Group"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                },
+                {
+                  "name": "groupId",
+                  "example": "grp_8821"
+                }
+              ]
+            }
+          ],
+          "when": [
+            {
+              "id": "678e9fcb-86e2-418e-864e-8c5f44dad78e",
+              "type": "COMMAND",
+              "title": "CreateSenderRule",
+              "fields": [
+                {
+                  "name": "assignMode",
+                  "example": "Group"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                },
+                {
+                  "name": "groupId",
+                  "example": "grp_8821"
+                }
+              ]
+            }
+          ],
+          "given": [
+            {
+              "id": "49affe6d-66d2-4b4e-b95d-30bae3ebcd20",
+              "type": "EVENT",
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mums_chat"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Group"
+                },
+                {
+                  "name": "projectId",
+                  "example": "3F"
+                },
+                {
+                  "name": "groupId",
+                  "example": "grp_8821"
+                }
+              ]
+            },
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_bobby_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Bobby Willis"
+                },
+                {
+                  "name": "groupId",
+                  "example": "grp_8821"
+                }
+              ]
+            },
+            {
+              "id": "dffaa071-c863-4469-bcb7-b6b2fffd84c5",
+              "type": "EVENT",
+              "title": "Signals Assigned To Project",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_bobby_1\"]"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Group"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                },
+                {
+                  "name": "assignedBy",
+                  "example": "user"
+                }
+              ]
+            }
+          ],
+          "title": "Reassigning a group replaces its existing rule"
+        },
+        {
           "id": "5e1a1000-0000-4000-8000-000000000012",
           "then": [],
           "when": [
@@ -404,10 +680,10 @@
               ]
             }
           ],
-          "title": "Reject creating a duplicate rule for a sender that already has one",
+          "title": "Reject creating a rule for a sender that already points to the same project",
           "examples": [],
           "expectError": true,
-          "errorDescription": "a rule already exists for this sender"
+          "errorDescription": "this sender already has a rule for this project"
         },
         {
           "id": "317fdf2c-49a5-4f3a-aee5-d15ef3beae9a",
@@ -500,10 +776,10 @@
               ]
             }
           ],
-          "title": "Reject creating a duplicate rule for a group that already has one",
+          "title": "Reject creating a rule for a group that already points to the same project",
           "examples": [],
           "expectError": true,
-          "errorDescription": "a rule already exists for this group"
+          "errorDescription": "this group already has a rule for this project"
         },
         {
           "id": "5e1a1000-0000-4000-8000-000000000013",
@@ -523,7 +799,7 @@
       ]
     }
   },
-  "hash": "j3jb7u",
-  "timestamp": 1798593670450,
+  "hash": "oet3a2",
+  "timestamp": 1798648303675,
   "userId": null
 }

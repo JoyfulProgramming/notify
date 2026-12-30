@@ -58,14 +58,13 @@
     ],
     "version": 0,
     "linkedTo": null,
-    "description": "Opened only by an assignment made by hand (Signals Assigned To Project, by Contact or by Group). Signal Captured is used only to look up the sender or group of the assigned signals. There is one item per contact (Contact mode) or per group (Group mode), however many signals were selected. The item closes as soon as a rule exists for that contact or group.",
+    "description": "Opened only by an assignment made by hand (Signals Assigned To Project, by Contact or by Group). Signal Captured is used only to look up the sender or group of the assigned signals. There is one item per contact (Contact mode) or per group (Group mode), however many signals were selected. No item opens if that contact or group already has a rule for the same project; a rule for a different project does open one, so it can be replaced. The item closes when a rule for the chosen project is created, and deleting that rule later does not reopen it.",
     "listElement": true,
     "changedAttributes": [
-      "meta.fields",
       "meta.description"
     ]
   },
-  "hash": "rp677z",
-  "timestamp": 1798593670450,
+  "hash": "9rg8p",
+  "timestamp": 1798648303675,
   "userId": null
 }

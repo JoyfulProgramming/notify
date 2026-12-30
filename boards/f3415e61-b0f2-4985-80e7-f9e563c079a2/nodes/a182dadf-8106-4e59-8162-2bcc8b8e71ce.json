@@ -317,23 +317,301 @@
         },
         {
           "id": "5e1a1000-0000-4000-8000-000000000031",
-          "then": [],
-          "when": [],
+          "then": [
+            {
+              "id": "29fcbf5a-2f3c-492e-abe6-2417445bb1e3",
+              "type": "EVENT",
+              "title": "Signal Assigned To Project",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_judith_1"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Default"
+                },
+                {
+                  "name": "projectId",
+                  "example": "unassigned"
+                },
+                {
+                  "name": "assignedBy",
+                  "example": "default"
+                }
+              ]
+            }
+          ],
+          "when": [
+            {
+              "id": "7ffebbad-718e-4d1b-b474-ae63ae2ea1f1",
+              "type": "COMMAND",
+              "title": "AssignSignalToProject",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_judith_1"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Default"
+                },
+                {
+                  "name": "projectId",
+                  "example": "unassigned"
+                }
+              ]
+            }
+          ],
           "given": [
             {
               "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
               "type": "EVENT",
-              "title": "Signal Captured"
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_judith_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Judith"
+                }
+              ]
             }
           ],
-          "title": "Auto-assign does not fire when no rule matches the sender yet",
-          "examples": [],
-          "expectEmptyList": false
+          "title": "A message that matches no rule goes to Unassigned"
+        },
+        {
+          "id": "94c6d069-c446-4dd1-8cc4-fe990d1c603c",
+          "then": [
+            {
+              "id": "29fcbf5a-2f3c-492e-abe6-2417445bb1e3",
+              "type": "EVENT",
+              "title": "Signal Assigned To Project",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_bobby_3"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Default"
+                },
+                {
+                  "name": "projectId",
+                  "example": "unassigned"
+                },
+                {
+                  "name": "assignedBy",
+                  "example": "default"
+                }
+              ]
+            }
+          ],
+          "when": [
+            {
+              "id": "7ffebbad-718e-4d1b-b474-ae63ae2ea1f1",
+              "type": "COMMAND",
+              "title": "AssignSignalToProject",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_bobby_3"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Default"
+                },
+                {
+                  "name": "projectId",
+                  "example": "unassigned"
+                }
+              ]
+            }
+          ],
+          "given": [
+            {
+              "id": "49affe6d-66d2-4b4e-b95d-30bae3ebcd20",
+              "type": "EVENT",
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mums_chat"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Group"
+                },
+                {
+                  "name": "projectId",
+                  "example": "3F"
+                },
+                {
+                  "name": "groupId",
+                  "example": "grp_8821"
+                }
+              ]
+            },
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_bobby_3"
+                },
+                {
+                  "name": "sender",
+                  "example": "Bobby Willis"
+                }
+              ]
+            }
+          ],
+          "title": "A group rule does not apply to a direct message, so it goes to Unassigned"
+        },
+        {
+          "id": "12a0d426-41fd-47ec-86f3-10f775171d3b",
+          "then": [
+            {
+              "id": "29fcbf5a-2f3c-492e-abe6-2417445bb1e3",
+              "type": "EVENT",
+              "title": "Signal Assigned To Project",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_mike_6"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "1W"
+                },
+                {
+                  "name": "assignedBy",
+                  "example": "rule"
+                }
+              ]
+            }
+          ],
+          "when": [
+            {
+              "id": "7ffebbad-718e-4d1b-b474-ae63ae2ea1f1",
+              "type": "COMMAND",
+              "title": "AssignSignalToProject",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_mike_6"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "1W"
+                }
+              ]
+            }
+          ],
+          "given": [
+            {
+              "id": "49affe6d-66d2-4b4e-b95d-30bae3ebcd20",
+              "type": "EVENT",
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mike"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                },
+                {
+                  "name": "senderId",
+                  "example": "Mike"
+                }
+              ]
+            },
+            {
+              "id": "1606f852-b2c9-46d4-a47e-0e4a20db0bdd",
+              "type": "EVENT",
+              "title": "Sender Rule Deleted",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mike"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                },
+                {
+                  "name": "reason",
+                  "example": "replaced"
+                },
+                {
+                  "name": "senderId",
+                  "example": "Mike"
+                }
+              ]
+            },
+            {
+              "id": "49affe6d-66d2-4b4e-b95d-30bae3ebcd20",
+              "type": "EVENT",
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mike_new"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "1W"
+                },
+                {
+                  "name": "senderId",
+                  "example": "Mike"
+                }
+              ]
+            },
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_mike_6"
+                },
+                {
+                  "name": "sender",
+                  "example": "Mike"
+                }
+              ]
+            }
+          ],
+          "title": "New messages follow the replacement rule"
         }
       ]
     }
   },
-  "hash": "o2pohi",
-  "timestamp": 1798593670450,
+  "hash": "1m5v8mq",
+  "timestamp": 1798648303675,
   "userId": null
 }

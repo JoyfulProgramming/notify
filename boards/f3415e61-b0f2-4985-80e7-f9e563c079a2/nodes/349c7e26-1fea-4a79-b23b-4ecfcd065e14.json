@@ -60,11 +60,11 @@
         ],
         "title": "SignalsListView: a signal starts unassigned, then gets its project",
         "layout": "horizontal",
-        "description": "The screen row for a signal has no assignedProject until the automation finds a matching rule."
+        "description": "The screen row for a signal has no assignedProject until auto-assign has run. It then shows the matching rule's project, or 'unassigned' if no rule matches."
       }
     ],
     "changedAttributes": [
-      "meta.givenWhenThenScenario"
+      "meta.storylines"
     ],
     "givenWhenThenScenario": {
       "scenarios": [
@@ -282,7 +282,7 @@
       ]
     }
   },
-  "hash": "ki7e37",
-  "timestamp": 1798593058629,
+  "hash": "1v0wcy9",
+  "timestamp": 1798648303675,
   "userId": null
 }

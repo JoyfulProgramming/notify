@@ -181,11 +181,102 @@
               "assign_mode": "Contact"
             }
           ]
+        },
+        {
+          "id": "a9e900ec-b88f-4773-a169-93552aab948c",
+          "then": [
+            {
+              "id": "0d397ca4-2c7e-4cef-8d27-8de66f0b0b08",
+              "type": "READMODEL",
+              "title": "Sender Rules View"
+            }
+          ],
+          "when": [],
+          "given": [
+            {
+              "id": "49affe6d-66d2-4b4e-b95d-30bae3ebcd20",
+              "type": "EVENT",
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mike"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                },
+                {
+                  "name": "senderId",
+                  "example": "Mike"
+                }
+              ]
+            },
+            {
+              "id": "1606f852-b2c9-46d4-a47e-0e4a20db0bdd",
+              "type": "EVENT",
+              "title": "Sender Rule Deleted",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mike"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                },
+                {
+                  "name": "reason",
+                  "example": "replaced"
+                },
+                {
+                  "name": "senderId",
+                  "example": "Mike"
+                }
+              ]
+            },
+            {
+              "id": "49affe6d-66d2-4b4e-b95d-30bae3ebcd20",
+              "type": "EVENT",
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mike_new"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "1W"
+                },
+                {
+                  "name": "senderId",
+                  "example": "Mike"
+                }
+              ]
+            }
+          ],
+          "title": "A replaced rule leaves only the new one",
+          "examples": [
+            {
+              "rule_id": "rule_mike_new",
+              "sender_id": "Mike",
+              "project_id": "1W",
+              "assign_mode": "Contact"
+            }
+          ]
         }
       ]
     }
   },
-  "hash": "7sso04",
-  "timestamp": 1798593670450,
+  "hash": "p3esm8",
+  "timestamp": 1798648303675,
   "userId": null
 }

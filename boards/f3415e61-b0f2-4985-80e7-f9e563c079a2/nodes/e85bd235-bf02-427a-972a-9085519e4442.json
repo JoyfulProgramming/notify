@@ -59,11 +59,11 @@
         ],
         "title": "Unmatched Signals: opened by capture, closed by assignment",
         "layout": "horizontal",
-        "description": "A signal opens a pending item as soon as it's captured, and the item disappears once it's assigned - by auto-assign if a rule already matches, or manually otherwise."
+        "description": "A signal opens a pending item as soon as it's captured, and the item disappears once auto-assign has run: to the matching rule's project, or to 'unassigned' if no rule matches."
       }
     ],
     "changedAttributes": [
-      "meta.givenWhenThenScenario"
+      "meta.storylines"
     ],
     "givenWhenThenScenario": {
       "scenarios": [
@@ -146,7 +146,7 @@
       ]
     }
   },
-  "hash": "utwbgx",
-  "timestamp": 1798593670450,
+  "hash": "lictlo",
+  "timestamp": 1798648303675,
   "userId": null
 }
