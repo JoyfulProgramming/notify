@@ -1,0 +1,96 @@
+{
+  "id": "8d1e7552-7809-428a-beb2-2594fa60d8e7",
+  "type": "timeline",
+  "position": {
+    "x": 362,
+    "y": 9800
+  },
+  "meta": {
+    "type": "CHAPTER",
+    "title": "Manage Contacts",
+    "timelineData": {
+      "rows": [
+        {
+          "id": "4ce8c1e0-62c4-4ad1-bb5d-2acbb409951a",
+          "type": "actor",
+          "label": "Actor",
+          "height": 320
+        },
+        {
+          "id": "23cab184-fac6-42d3-8137-2ad0c21d2425",
+          "type": "interaction",
+          "label": "Interaction",
+          "height": 320
+        },
+        {
+          "id": "28ccb879-d2f0-4d3a-9c1f-a97b9ce6c433",
+          "type": "swimlane",
+          "label": "Contacts",
+          "height": 320
+        },
+        {
+          "id": "b812702e-114a-489d-9199-2bd5684bc6ec",
+          "type": "swimlane",
+          "label": "Rules created",
+          "height": 320
+        },
+        {
+          "id": "bfc9f59f-eb9b-476e-8604-c45367d29be7",
+          "type": "swimlane",
+          "label": "Rules deleted",
+          "height": 320
+        },
+        {
+          "id": "0f332cac-33fb-4270-a9f6-87d59d08ed66",
+          "type": "swimlane",
+          "label": "Signals",
+          "height": 320
+        },
+        {
+          "id": "f55b35ee-5686-4b3b-8ce2-b5aa2ab439f3",
+          "type": "spec",
+          "label": "Spec Lane",
+          "height": 320
+        }
+      ],
+      "cells": [],
+      "columns": [
+        {
+          "id": "eceb9252-8d65-453b-8d16-5c601edc2631",
+          "width": 450
+        },
+        {
+          "id": "d20c5c78-d571-4afd-ac6f-e41bfdd3bbea",
+          "width": 450
+        },
+        {
+          "id": "405b7db0-3cc1-448c-9986-15a0a25b9bf7",
+          "width": 450
+        },
+        {
+          "id": "77dd5742-d24a-4d51-9fee-653b4d99273a",
+          "width": 450
+        },
+        {
+          "id": "70cfa3eb-3afe-4818-8458-7851cca04b61",
+          "width": 450
+        },
+        {
+          "id": "2d91f46f-1f81-48b4-bda0-985c06c9258c",
+          "width": 450
+        },
+        {
+          "id": "860e1c66-13ba-4e0b-af62-ffb76341bd57",
+          "width": 450
+        },
+        {
+          "id": "44be920e-2d5c-4dfb-965c-0f0a0839ee3b",
+          "width": 450
+        }
+      ]
+    }
+  },
+  "hash": "19jv04x",
+  "timestamp": 1798653047395,
+  "userId": null
+}
