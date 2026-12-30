@@ -34,15 +34,25 @@
         "example": "[\"+447700900111\",\"mike@example.com\"]",
         "mapping": "derived:Contact Created.identifier, plus Contacts Merged.identifiers, minus Contact Split.identifiers moved to another contact",
         "cardinality": "List"
+      },
+      {
+        "name": "ruleProjectId",
+        "type": "String",
+        "example": "2M",
+        "mapping": "Sender Rule Created.projectId for this contact's current rule, removed by Sender Rule Deleted; empty if there is no rule",
+        "optional": true,
+        "generated": false,
+        "cardinality": "Single"
       }
     ],
     "linkedTo": null,
-    "description": "One row per contact, listing all its identifiers. Each identifier belongs to exactly one contact. A merged contact disappears and its identifiers move to the contact that was kept.",
+    "description": "One row per contact, listing all its identifiers. Each identifier belongs to exactly one contact. A merged contact disappears and its identifiers move to the contact that was kept. Sorted alphabetically by name, ignoring capitals, so similar names sit next to each other.",
     "changedAttributes": [
+      "meta.fields",
       "meta.description"
     ]
   },
-  "hash": "zs81jw",
-  "timestamp": 1798653301310,
+  "hash": "qn37e3",
+  "timestamp": 1798654792316,
   "userId": null
 }

@@ -17,14 +17,14 @@
         "name": "survivingContactId",
         "type": "UUID",
         "example": "contact_mike",
-        "mapping": "SimilarContactsView.contactId, the contact to keep",
+        "mapping": "ContactsView or SimilarContactsView.contactId, the contact to keep",
         "cardinality": "Single"
       },
       {
         "name": "mergedContactIds",
         "type": "UUID",
-        "example": "[\"contact_mike_email\"]",
-        "mapping": "SimilarContactsView.contactId for every other ticked contact",
+        "example": "[\"contact_mike_jones\",\"contact_mike_smith\"]",
+        "mapping": "ContactsView or SimilarContactsView.contactId for every other ticked contact",
         "cardinality": "List"
       },
       {
@@ -38,18 +38,19 @@
         "name": "projectId",
         "type": "String",
         "example": "2M",
-        "mapping": "user-selected from SimilarContactsView.ruleProjectId; required when the contacts have rules for different projects",
+        "mapping": "user-selected from ContactsView or SimilarContactsView.ruleProjectId; required when the contacts have rules for different projects",
         "optional": true,
         "cardinality": "Single"
       }
     ],
     "linkedTo": null,
-    "description": "Merges the ticked contacts into the one being kept. If their rules point to different projects the user must choose one. If only one project is involved, that project is used. The merged contact ends with one rule: other rules are deleted (reason: merged), and a rule is created for the kept contact if it does not already have the right one. Active signals move to that project; archived signals keep theirs. If no contact has a rule, no rule or assignment changes.",
+    "description": "Merges the ticked contacts into the one being kept. If their rules point to different projects the user must choose one. If only one project is involved, that project is used. The merged contact ends with one rule: other rules are deleted (reason: merged), and a rule is created for the kept contact if it does not already have the right one. Active signals move to that project; archived signals keep theirs. If no contact has a rule, no rule or assignment changes. Works for any two or more contacts, ticked on either Contacts or Similar Contacts.",
     "changedAttributes": [
+      "meta.fields",
       "meta.description"
     ]
   },
-  "hash": "14nt7x4",
-  "timestamp": 1798653301310,
+  "hash": "i9tzvn",
+  "timestamp": 1798654792316,
   "userId": null
 }

@@ -8,6 +8,10 @@
   "meta": {
     "type": "SCENARIO",
     "title": "",
+    "linkedTo": null,
+    "changedAttributes": [
+      "meta.givenWhenThenScenario"
+    ],
     "givenWhenThenScenario": {
       "scenarios": [
         {
@@ -208,11 +212,131 @@
               ]
             }
           ]
+        },
+        {
+          "id": "730e99c0-9cb3-4a01-ac39-0a7e3f35a08f",
+          "then": [
+            {
+              "id": "d2471e70-0751-43f6-83f3-0552124ca0e8",
+              "type": "READMODEL",
+              "title": "ContactsView"
+            }
+          ],
+          "when": [],
+          "given": [
+            {
+              "id": "13416841-2718-406b-b548-010e4174458d",
+              "type": "EVENT",
+              "title": "Contact Created",
+              "fields": [
+                {
+                  "name": "contactId",
+                  "example": "contact_mike_smith"
+                },
+                {
+                  "name": "identifier",
+                  "example": "+447700900777"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike Smith"
+                }
+              ]
+            },
+            {
+              "id": "13416841-2718-406b-b548-010e4174458d",
+              "type": "EVENT",
+              "title": "Contact Created",
+              "fields": [
+                {
+                  "name": "contactId",
+                  "example": "contact_bobby"
+                },
+                {
+                  "name": "identifier",
+                  "example": "+447700900333"
+                },
+                {
+                  "name": "name",
+                  "example": "Bobby Willis"
+                }
+              ]
+            },
+            {
+              "id": "13416841-2718-406b-b548-010e4174458d",
+              "type": "EVENT",
+              "title": "Contact Created",
+              "fields": [
+                {
+                  "name": "contactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "identifier",
+                  "example": "+447700900111"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike"
+                }
+              ]
+            },
+            {
+              "id": "13416841-2718-406b-b548-010e4174458d",
+              "type": "EVENT",
+              "title": "Contact Created",
+              "fields": [
+                {
+                  "name": "contactId",
+                  "example": "contact_mike_jones"
+                },
+                {
+                  "name": "identifier",
+                  "example": "mike.jones@example.com"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike Jones"
+                }
+              ]
+            }
+          ],
+          "title": "Contacts are listed alphabetically by name",
+          "examples": [
+            {
+              "name": "Bobby Willis",
+              "contact_id": "contact_bobby",
+              "identifiers": [
+                "+447700900333"
+              ]
+            },
+            {
+              "name": "Mike",
+              "contact_id": "contact_mike",
+              "identifiers": [
+                "+447700900111"
+              ]
+            },
+            {
+              "name": "Mike Jones",
+              "contact_id": "contact_mike_jones",
+              "identifiers": [
+                "mike.jones@example.com"
+              ]
+            },
+            {
+              "name": "Mike Smith",
+              "contact_id": "contact_mike_smith",
+              "identifiers": [
+                "+447700900777"
+              ]
+            }
+          ]
         }
       ]
     }
   },
-  "hash": "1bqgud5",
-  "timestamp": 1798653288037,
+  "hash": "6mlqvr",
+  "timestamp": 1798654792316,
   "userId": null
 }

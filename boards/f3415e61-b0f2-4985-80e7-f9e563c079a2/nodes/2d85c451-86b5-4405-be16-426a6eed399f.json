@@ -8,6 +8,10 @@
   "meta": {
     "type": "SCENARIO",
     "title": "",
+    "linkedTo": null,
+    "changedAttributes": [
+      "meta.givenWhenThenScenario"
+    ],
     "givenWhenThenScenario": {
       "scenarios": [
         {
@@ -589,11 +593,196 @@
           "title": "Reject a merge when the projects differ and none was chosen",
           "expectError": true,
           "errorDescription": "choose which project the merged contact should use"
+        },
+        {
+          "id": "ebed951c-552d-427a-adde-e43c7dbb9af0",
+          "then": [
+            {
+              "id": "b2da2a56-aa74-47fe-a89e-735ba8602fe4",
+              "type": "EVENT",
+              "title": "Contacts Merged",
+              "fields": [
+                {
+                  "name": "survivingContactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "mergedContactIds",
+                  "example": "[\"contact_mike_jones\", \"contact_mike_smith\"]"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike"
+                },
+                {
+                  "name": "identifiers",
+                  "example": "[\"+447700900111\", \"mike.jones@example.com\", \"+447700900777\"]"
+                }
+              ]
+            }
+          ],
+          "when": [
+            {
+              "id": "60c8dae3-8dd8-4f95-894b-12614a5eb31c",
+              "type": "COMMAND",
+              "title": "MergeContacts",
+              "fields": [
+                {
+                  "name": "survivingContactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "mergedContactIds",
+                  "example": "[\"contact_mike_jones\", \"contact_mike_smith\"]"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                }
+              ]
+            }
+          ],
+          "given": [
+            {
+              "id": "13416841-2718-406b-b548-010e4174458d",
+              "type": "EVENT",
+              "title": "Contact Created",
+              "fields": [
+                {
+                  "name": "contactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "identifier",
+                  "example": "+447700900111"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike"
+                }
+              ]
+            },
+            {
+              "id": "13416841-2718-406b-b548-010e4174458d",
+              "type": "EVENT",
+              "title": "Contact Created",
+              "fields": [
+                {
+                  "name": "contactId",
+                  "example": "contact_mike_jones"
+                },
+                {
+                  "name": "identifier",
+                  "example": "mike.jones@example.com"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike Jones"
+                }
+              ]
+            },
+            {
+              "id": "13416841-2718-406b-b548-010e4174458d",
+              "type": "EVENT",
+              "title": "Contact Created",
+              "fields": [
+                {
+                  "name": "contactId",
+                  "example": "contact_mike_smith"
+                },
+                {
+                  "name": "identifier",
+                  "example": "+447700900777"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike Smith"
+                }
+              ]
+            },
+            {
+              "id": "b8d1e5bd-50d4-4edf-941a-a0f34a8091c0",
+              "type": "EVENT",
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mike"
+                },
+                {
+                  "name": "contactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                }
+              ]
+            }
+          ],
+          "title": "Merge three contacts at once"
+        },
+        {
+          "id": "c53690a2-533e-4306-bb51-62f55d853509",
+          "then": [],
+          "when": [
+            {
+              "id": "60c8dae3-8dd8-4f95-894b-12614a5eb31c",
+              "type": "COMMAND",
+              "title": "MergeContacts",
+              "fields": [
+                {
+                  "name": "survivingContactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "mergedContactIds",
+                  "example": "[]"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike"
+                }
+              ]
+            }
+          ],
+          "given": [
+            {
+              "id": "13416841-2718-406b-b548-010e4174458d",
+              "type": "EVENT",
+              "title": "Contact Created",
+              "fields": [
+                {
+                  "name": "contactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "identifier",
+                  "example": "+447700900111"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike"
+                }
+              ]
+            }
+          ],
+          "title": "Reject a merge with only one contact",
+          "expectError": true,
+          "errorDescription": "select at least two contacts to merge"
         }
       ]
     }
   },
-  "hash": "r8cr4h",
-  "timestamp": 1798653288926,
+  "hash": "1y6mdjo",
+  "timestamp": 1798654792316,
   "userId": null
 }
