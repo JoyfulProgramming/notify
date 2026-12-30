@@ -34,8 +34,8 @@
             "title": "Signals Awaiting Rule Creation",
             "examples": [
               {
-                "sender_id": "Mike",
                 "signal_id": "sig-mike-1",
+                "contact_id": "contact_mike",
                 "project_id": "2M",
                 "assign_mode": "Contact"
               }
@@ -65,7 +65,7 @@
       }
     ],
     "changedAttributes": [
-      "meta.givenWhenThenScenario"
+      "meta.storylines"
     ],
     "givenWhenThenScenario": {
       "scenarios": [
@@ -859,7 +859,7 @@
       ]
     }
   },
-  "hash": "nouwk9",
-  "timestamp": 1798653318316,
+  "hash": "2l9cwd",
+  "timestamp": 1798653339636,
   "userId": null
 }
