@@ -23,11 +23,17 @@
       {
         "name": "assignMode",
         "type": "String",
-        "example": "Contact",
+        "example": "Group",
         "mapping": "SelectAndAssign.defaultAssignMode",
         "cardinality": "Single"
       }
+    ],
+    "linkedTo": null,
+    "changedAttributes": [
+      "meta.fields"
     ]
   },
-  "hash": "lpcxg2"
+  "hash": "1ixm5oa",
+  "timestamp": 1798657101503,
+  "userId": null
 }

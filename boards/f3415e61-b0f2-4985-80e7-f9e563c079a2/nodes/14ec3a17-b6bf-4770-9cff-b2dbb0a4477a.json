@@ -48,7 +48,7 @@
             {
               "id": "ba97506b-2432-4977-a0eb-28ed0cf7cb07",
               "type": "EVENT",
-              "title": "AssignModeSwitchedToGroup"
+              "title": "AssignModeSwitched"
             }
           ],
           "title": "Confirm assignment by Group",
@@ -312,7 +312,7 @@
       ]
     }
   },
-  "hash": "x50vht",
-  "timestamp": 1798653301310,
+  "hash": "1urlyfp",
+  "timestamp": 1798657101503,
   "userId": null
 }

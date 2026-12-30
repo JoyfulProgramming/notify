@@ -24,12 +24,18 @@
         "name": "defaultAssignMode",
         "type": "String",
         "example": "Contact",
-        "mapping": "derived:'Contact'",
+        "mapping": "derived:'Group' if every selected signal was sent in a group; otherwise 'Contact'",
         "cardinality": "Single"
       }
     ],
     "linkedTo": null,
-    "description": "Fired by pressing 'Assign' on the None-grouping Signals List once one or more individual signals are ticked. Defaults the resulting Assign screen to 'By Contact' since a None-grouping selection can span multiple unrelated contacts."
+    "description": "Fired by pressing 'Assign' on the None-grouping Signals List once one or more individual signals are ticked. The Assign screen starts on 'By Group' if every selected signal was sent in a group, and on 'By Contact' if any was a direct message. The user can switch either way.",
+    "changedAttributes": [
+      "meta.fields",
+      "meta.description"
+    ]
   },
-  "hash": "zym1hz"
+  "hash": "1rwy72q",
+  "timestamp": 1798657101503,
+  "userId": null
 }

@@ -11,23 +11,30 @@
   },
   "meta": {
     "type": "EVENT",
-    "title": "AssignModeSwitchedToGroup",
+    "title": "AssignModeSwitched",
     "fields": [
       {
         "name": "signalIds",
         "type": "String",
         "example": "[\"sig_2\",\"sig_3\",\"sig_4\"]",
-        "mapping": "SwitchAssignByGroup.signalIds",
+        "mapping": "SwitchAssignBy.signalIds",
         "cardinality": "List"
       },
       {
         "name": "assignMode",
         "type": "String",
-        "example": "Group",
-        "mapping": "derived:'Group'",
+        "example": "Contact",
+        "mapping": "SwitchAssignBy.assignMode",
         "cardinality": "Single"
       }
+    ],
+    "linkedTo": null,
+    "changedAttributes": [
+      "meta.title",
+      "meta.fields"
     ]
   },
-  "hash": "194ta92"
+  "hash": "l9pu3d",
+  "timestamp": 1798657101503,
+  "userId": null
 }

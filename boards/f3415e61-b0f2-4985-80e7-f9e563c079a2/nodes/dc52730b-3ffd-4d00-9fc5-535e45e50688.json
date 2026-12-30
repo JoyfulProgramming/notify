@@ -11,7 +11,7 @@
   },
   "meta": {
     "type": "COMMAND",
-    "title": "SwitchAssignByGroup",
+    "title": "SwitchAssignBy",
     "fields": [
       {
         "name": "signalIds",
@@ -19,9 +19,25 @@
         "example": "[\"sig_2\",\"sig_3\",\"sig_4\"]",
         "mapping": "session:selectedSignalIds — unchanged from AssignFlowOpened",
         "cardinality": "List"
+      },
+      {
+        "name": "assignMode",
+        "type": "String",
+        "example": "Contact",
+        "mapping": "user-selected: Contact or Group",
+        "generated": false,
+        "cardinality": "Single"
       }
     ],
-    "description": "Fired by tapping the 'By Group' radio on the Assign screen while it's showing 'By Contact'. Doesn't change the underlying selection (session:selectedSignalIds is untouched) — it only flips how that selection is summarized: the CONTACTS chip row (all senders) is replaced by a GROUPS chip row (distinct groups among the selection, excluding any signal with no group)."
+    "linkedTo": null,
+    "description": "Fired by tapping the 'By Contact' or 'By Group' radio that isn't currently chosen on the Assign screen. Doesn't change the selection (session:selectedSignalIds is untouched), only how it is summarized: By Contact shows the distinct contacts, By Group shows the distinct groups, leaving out any signal with no group. By Group is unavailable when no selected signal was sent in a group.",
+    "changedAttributes": [
+      "meta.title",
+      "meta.fields",
+      "meta.description"
+    ]
   },
-  "hash": "1cxgjx5"
+  "hash": "1h9hmpv",
+  "timestamp": 1798657101503,
+  "userId": null
 }

@@ -8,6 +8,10 @@
   "meta": {
     "type": "SCENARIO",
     "title": "",
+    "linkedTo": null,
+    "changedAttributes": [
+      "meta.givenWhenThenScenario"
+    ],
     "givenWhenThenScenario": {
       "scenarios": [
         {
@@ -16,7 +20,17 @@
             {
               "id": "5379bc58-5c30-4e35-b35e-e81beaf1245d",
               "type": "EVENT",
-              "title": "AssignFlowOpened"
+              "title": "AssignFlowOpened",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_bobby_1\"]"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Group"
+                }
+              ]
             }
           ],
           "when": [
@@ -28,6 +42,10 @@
                 {
                   "name": "signalIds",
                   "example": "[\"sig_bobby_1\"]"
+                },
+                {
+                  "name": "defaultAssignMode",
+                  "example": "Group"
                 }
               ]
             }
@@ -36,20 +54,33 @@
             {
               "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
               "type": "EVENT",
-              "title": "Signal Captured"
-            }
-          ],
-          "title": "Open Assign flow with only a grouped signal selected",
-          "examples": [
-            {
-              "signal_ids": [
-                "sig_bobby_1"
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_bobby_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Bobby Willis"
+                },
+                {
+                  "name": "senderIdentifier",
+                  "example": "+447700900333"
+                },
+                {
+                  "name": "groupId",
+                  "example": "grp_4410"
+                }
               ]
             }
-          ]
+          ],
+          "title": "A message sent in a group opens the Assign screen on By Group"
         }
       ]
     }
   },
-  "hash": "yl69ih"
+  "hash": "173i4k4",
+  "timestamp": 1798657101503,
+  "userId": null
 }

@@ -15,12 +15,90 @@
     "givenWhenThenScenario": {
       "scenarios": [
         {
-          "id": "277c11d8-2356-43e5-935b-95d4f2cf032e",
+          "id": "312b909a-9d2d-46c2-abaf-a8e334baaa30",
           "then": [
             {
               "id": "ba97506b-2432-4977-a0eb-28ed0cf7cb07",
               "type": "EVENT",
-              "title": "AssignModeSwitchedToGroup",
+              "title": "AssignModeSwitched",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_bobby_1\"]"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                }
+              ]
+            }
+          ],
+          "when": [
+            {
+              "id": "dc52730b-3ffd-4d00-9fc5-535e45e50688",
+              "type": "COMMAND",
+              "title": "SwitchAssignBy",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_bobby_1\"]"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                }
+              ]
+            }
+          ],
+          "given": [
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_bobby_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Bobby Willis"
+                },
+                {
+                  "name": "senderIdentifier",
+                  "example": "+447700900333"
+                },
+                {
+                  "name": "groupId",
+                  "example": "grp_4410"
+                }
+              ]
+            },
+            {
+              "id": "5379bc58-5c30-4e35-b35e-e81beaf1245d",
+              "type": "EVENT",
+              "title": "AssignFlowOpened",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_bobby_1\"]"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Group"
+                }
+              ]
+            }
+          ],
+          "title": "Switching to By Contact keeps the same signals selected"
+        },
+        {
+          "id": "587f07f7-6fd5-40fb-ba62-e4f1c53300b8",
+          "then": [
+            {
+              "id": "ba97506b-2432-4977-a0eb-28ed0cf7cb07",
+              "type": "EVENT",
+              "title": "AssignModeSwitched",
               "fields": [
                 {
                   "name": "signalIds",
@@ -37,11 +115,15 @@
             {
               "id": "dc52730b-3ffd-4d00-9fc5-535e45e50688",
               "type": "COMMAND",
-              "title": "SwitchAssignByGroup",
+              "title": "SwitchAssignBy",
               "fields": [
                 {
                   "name": "signalIds",
                   "example": "[\"sig_bobby_1\"]"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Group"
                 }
               ]
             }
@@ -91,7 +173,7 @@
       ]
     }
   },
-  "hash": "12z2tgq",
-  "timestamp": 1798653301310,
+  "hash": "11gxksc",
+  "timestamp": 1798657101503,
   "userId": null
 }

@@ -9,6 +9,9 @@
     "type": "SCENARIO",
     "title": "",
     "linkedTo": null,
+    "changedAttributes": [
+      "meta.givenWhenThenScenario"
+    ],
     "givenWhenThenScenario": {
       "scenarios": [
         {
@@ -77,9 +80,215 @@
           "examples": [],
           "expectError": true,
           "errorDescription": "signalIds must not be empty"
+        },
+        {
+          "id": "a1d72914-fa01-4b16-a25d-e8e60c769c66",
+          "then": [
+            {
+              "id": "8bf66359-99f6-4f4f-9d42-cadd4080c835",
+              "type": "EVENT",
+              "title": "AssignFlowOpened (from None-grouping list)",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_bobby_1\"]"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Group"
+                }
+              ]
+            }
+          ],
+          "when": [
+            {
+              "id": "79f2beec-3702-4ad1-9050-892fceb4d385",
+              "type": "COMMAND",
+              "title": "SelectAndAssign (from None-grouping list)",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_bobby_1\"]"
+                },
+                {
+                  "name": "defaultAssignMode",
+                  "example": "Group"
+                }
+              ]
+            }
+          ],
+          "given": [
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_bobby_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Bobby Willis"
+                },
+                {
+                  "name": "senderIdentifier",
+                  "example": "+447700900333"
+                },
+                {
+                  "name": "groupId",
+                  "example": "grp_4410"
+                }
+              ]
+            }
+          ],
+          "title": "A message sent in a group starts on By Group"
+        },
+        {
+          "id": "cdd06ed8-3e5e-4750-a6bf-641e4c8de345",
+          "then": [
+            {
+              "id": "8bf66359-99f6-4f4f-9d42-cadd4080c835",
+              "type": "EVENT",
+              "title": "AssignFlowOpened (from None-grouping list)",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_mike_1\"]"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                }
+              ]
+            }
+          ],
+          "when": [
+            {
+              "id": "79f2beec-3702-4ad1-9050-892fceb4d385",
+              "type": "COMMAND",
+              "title": "SelectAndAssign (from None-grouping list)",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_mike_1\"]"
+                },
+                {
+                  "name": "defaultAssignMode",
+                  "example": "Contact"
+                }
+              ]
+            }
+          ],
+          "given": [
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_mike_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Mike"
+                },
+                {
+                  "name": "senderIdentifier",
+                  "example": "+447700900111"
+                }
+              ]
+            }
+          ],
+          "title": "A direct message starts on By Contact"
+        },
+        {
+          "id": "41a102e7-a25a-4c44-abf5-e29cf0c8bb9e",
+          "then": [
+            {
+              "id": "8bf66359-99f6-4f4f-9d42-cadd4080c835",
+              "type": "EVENT",
+              "title": "AssignFlowOpened (from None-grouping list)",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_bobby_1\",\"sig_mike_1\"]"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                }
+              ]
+            }
+          ],
+          "when": [
+            {
+              "id": "79f2beec-3702-4ad1-9050-892fceb4d385",
+              "type": "COMMAND",
+              "title": "SelectAndAssign (from None-grouping list)",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_bobby_1\",\"sig_mike_1\"]"
+                },
+                {
+                  "name": "defaultAssignMode",
+                  "example": "Contact"
+                }
+              ]
+            }
+          ],
+          "given": [
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_bobby_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Bobby Willis"
+                },
+                {
+                  "name": "senderIdentifier",
+                  "example": "+447700900333"
+                },
+                {
+                  "name": "groupId",
+                  "example": "grp_4410"
+                }
+              ]
+            },
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_mike_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Mike"
+                },
+                {
+                  "name": "senderIdentifier",
+                  "example": "+447700900111"
+                }
+              ]
+            }
+          ],
+          "title": "A mix of group and direct messages starts on By Contact"
         }
       ]
     }
   },
-  "hash": "s3fvmn"
+  "hash": "1nar0fk",
+  "timestamp": 1798657101503,
+  "userId": null
 }

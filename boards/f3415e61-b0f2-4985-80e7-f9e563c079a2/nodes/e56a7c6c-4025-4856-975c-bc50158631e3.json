@@ -23,12 +23,33 @@
       {
         "name": "assignMode",
         "type": "String",
-        "example": "Contact",
-        "mapping": "AssignFlowOpened.assignMode, then overwritten by any later AssignModeSwitchedToGroup/Contact event",
+        "example": "Group",
+        "mapping": "AssignFlowOpened.assignMode, then overwritten by any later AssignModeSwitched event",
         "cardinality": "Single"
+      },
+      {
+        "name": "affectedGroups",
+        "type": "String",
+        "example": "[\"Wed/Sat Play\"]",
+        "mapping": "derived:distinct(groupId) across signalIds, excluding empty groupId, shown when assignMode is Group",
+        "cardinality": "List"
+      },
+      {
+        "name": "affectedContacts",
+        "type": "String",
+        "example": "[\"Bobby Willis\"]",
+        "mapping": "derived:distinct contacts (by contactId) across signalIds, shown by name when assignMode is Contact",
+        "cardinality": "List"
       }
     ],
-    "description": "Drives the in-progress Assign screen: which signals are being assigned and which Assign-By mode is currently selected (starts at the default from AssignFlowOpened, then updates in place when AssignModeSwitchedToGroup/Contact occurs — no navigation, same screen re-renders)."
+    "linkedTo": null,
+    "description": "Drives the in-progress Assign screen: which signals are being assigned and which Assign-By mode is currently selected (starts at the default from AssignFlowOpened, then updates in place when AssignModeSwitched occurs — no navigation, same screen re-renders).",
+    "changedAttributes": [
+      "meta.fields",
+      "meta.description"
+    ]
   },
-  "hash": "1x7ljkg"
+  "hash": "7bg5bk",
+  "timestamp": 1798657101503,
+  "userId": null
 }
