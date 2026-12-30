@@ -2,12 +2,12 @@
   "id": "79a5a2c0-f50a-4d2c-9a8d-8f4e99c34c1f",
   "type": "sticky_note",
   "position": {
-    "x": 0,
-    "y": 0
+    "x": 2345,
+    "y": 1447
   },
   "parentId": "8d1e7552-7809-428a-beb2-2594fa60d8e7",
   "data": {
-    "title": "Sender Rule Deleted"
+    "linkedTo": "7dc6497e-e611-4781-9cc0-e2ca27bff43b"
   },
   "meta": {
     "type": "EVENT",
@@ -19,6 +19,7 @@
         "example": "rule_9",
         "mapping": "DeleteSenderRule.ruleId; when replaced, the old rule's ruleId",
         "generated": false,
+        "subfields": [],
         "cardinality": "Single"
       },
       {
@@ -28,6 +29,7 @@
         "mapping": "DeleteSenderRule.contactId — Contact rules only; empty for a Group rule; when replaced, the old rule's contactId",
         "optional": true,
         "generated": false,
+        "subfields": [],
         "cardinality": "Single"
       },
       {
@@ -37,6 +39,7 @@
         "mapping": "DeleteSenderRule.groupId — Group rules only; empty for a Contact rule; when replaced, the old rule's groupId",
         "optional": true,
         "generated": false,
+        "subfields": [],
         "cardinality": "Single"
       },
       {
@@ -45,14 +48,16 @@
         "example": "2M",
         "mapping": "DeleteSenderRule.projectId; when replaced, the old rule's projectId",
         "generated": false,
+        "subfields": [],
         "cardinality": "Single"
       },
       {
         "name": "reason",
         "type": "String",
         "example": "merged",
-        "mapping": "derived:'project_deleted' when its project was deleted, 'replaced' when a new rule took over, 'merged' when its contact was merged and another project was chosen",
+        "mapping": "DeleteSenderRule.reason: 'project_deleted' when its project was deleted, 'none_chosen' when the user assigned its contact or group to None; 'replaced' when a new rule took over; 'merged' when its contact was merged and another project was chosen",
         "generated": true,
+        "subfields": [],
         "cardinality": "Single"
       },
       {
@@ -61,15 +66,18 @@
         "example": "2026-08-30T09:10:00Z",
         "mapping": "derived:now()",
         "generated": true,
+        "subfields": [],
         "cardinality": "Single"
       }
     ],
+    "context": "INTERNAL",
+    "version": 2,
     "linkedTo": "7dc6497e-e611-4781-9cc0-e2ca27bff43b",
-    "changedAttributes": [
-      "meta.fields"
-    ]
+    "listElement": false,
+    "todoListElement": false,
+    "createsAggregate": false
   },
-  "hash": "1rspfke",
-  "timestamp": 1798653318316,
-  "userId": null
+  "hash": "13yx8jw",
+  "timestamp": 1798674779792,
+  "userId": "65dd089f-4c31-4a78-bc8c-1d923d44e2bb"
 }

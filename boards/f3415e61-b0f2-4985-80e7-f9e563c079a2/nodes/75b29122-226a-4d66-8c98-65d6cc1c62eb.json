@@ -19,7 +19,6 @@
         "example": "sig_18f2",
         "mapping": "derived:uuid4()",
         "generated": true,
-        "subfields": [],
         "cardinality": "Single"
       },
       {
@@ -28,7 +27,6 @@
         "example": "Mike",
         "mapping": "webhook:sender_name — display name only, not unique; never used to match rules",
         "generated": false,
-        "subfields": [],
         "cardinality": "Single"
       },
       {
@@ -37,7 +35,6 @@
         "example": "+447700900111",
         "mapping": "webhook:sender_identifier — what uniquely identifies the sender in the source app: a phone number, email address or username. Usernames include their workspace, because they are only unique within it. If the app gives none of these, the source app plus the display name is used, e.g. 'WhatsApp:Mike'",
         "generated": false,
-        "subfields": [],
         "cardinality": "Single"
       },
       {
@@ -46,7 +43,6 @@
         "example": "phone",
         "mapping": "webhook:sender_identifier_type — 'phone', 'email', 'username', or 'name' when only a display name was available",
         "generated": false,
-        "subfields": [],
         "cardinality": "Single"
       },
       {
@@ -55,7 +51,6 @@
         "example": "WhatsApp",
         "mapping": "webhook:source_app",
         "generated": false,
-        "subfields": [],
         "cardinality": "Single"
       },
       {
@@ -64,7 +59,6 @@
         "example": "grp_8821",
         "mapping": "webhook:group_id — the stable, unique identifier for this group; empty/absent for a direct message with no group. Two distinct groups can share the same display name, so this id — never the name — is what everything else keys on",
         "generated": false,
-        "subfields": [],
         "cardinality": "Single"
       },
       {
@@ -73,7 +67,6 @@
         "example": "Mum's Chat",
         "mapping": "webhook:group_name — the display name for groupId at the time of capture; not unique, and may drift over time. GroupsView tracks the latest name per groupId",
         "generated": false,
-        "subfields": [],
         "cardinality": "Single"
       },
       {
@@ -82,7 +75,6 @@
         "example": "Can you call Mum later, she is not feeling great",
         "mapping": "webhook:message_body",
         "generated": false,
-        "subfields": [],
         "cardinality": "Single"
       },
       {
@@ -91,7 +83,6 @@
         "example": "2026-08-29T00:02:00Z",
         "mapping": "derived:now()",
         "generated": true,
-        "subfields": [],
         "cardinality": "Single"
       }
     ],
@@ -100,9 +91,12 @@
     "linkedTo": "bafd390d-44b7-4754-8fdf-957c641774cd",
     "listElement": false,
     "todoListElement": false,
-    "createsAggregate": false
+    "createsAggregate": false,
+    "changedAttributes": [
+      "meta.fields"
+    ]
   },
-  "hash": "v4g7y0",
-  "timestamp": 1798659847790,
-  "userId": "65dd089f-4c31-4a78-bc8c-1d923d44e2bb"
+  "hash": "oz068t",
+  "timestamp": 1798674778389,
+  "userId": null
 }

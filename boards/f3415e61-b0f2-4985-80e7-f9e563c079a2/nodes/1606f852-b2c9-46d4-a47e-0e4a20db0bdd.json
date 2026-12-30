@@ -19,6 +19,7 @@
         "example": "rule_9",
         "mapping": "DeleteSenderRule.ruleId; when replaced, the old rule's ruleId",
         "generated": false,
+        "subfields": [],
         "cardinality": "Single"
       },
       {
@@ -28,6 +29,7 @@
         "mapping": "DeleteSenderRule.contactId — Contact rules only; empty for a Group rule; when replaced, the old rule's contactId",
         "optional": true,
         "generated": false,
+        "subfields": [],
         "cardinality": "Single"
       },
       {
@@ -37,6 +39,7 @@
         "mapping": "DeleteSenderRule.groupId — Group rules only; empty for a Contact rule; when replaced, the old rule's groupId",
         "optional": true,
         "generated": false,
+        "subfields": [],
         "cardinality": "Single"
       },
       {
@@ -45,14 +48,16 @@
         "example": "2M",
         "mapping": "DeleteSenderRule.projectId; when replaced, the old rule's projectId",
         "generated": false,
+        "subfields": [],
         "cardinality": "Single"
       },
       {
         "name": "reason",
         "type": "String",
         "example": "replaced",
-        "mapping": "derived:'project_deleted' when its project was deleted, 'replaced' when a new rule took over, 'merged' when its contact was merged and another project was chosen",
+        "mapping": "DeleteSenderRule.reason: 'project_deleted' when its project was deleted, 'none_chosen' when the user assigned its contact or group to None; 'replaced' when a new rule took over; 'merged' when its contact was merged and another project was chosen",
         "generated": true,
+        "subfields": [],
         "cardinality": "Single"
       },
       {
@@ -61,19 +66,18 @@
         "example": "2026-08-30T09:10:00Z",
         "mapping": "derived:now()",
         "generated": true,
+        "subfields": [],
         "cardinality": "Single"
       }
     ],
     "context": "INTERNAL",
+    "version": 4,
     "linkedTo": "7dc6497e-e611-4781-9cc0-e2ca27bff43b",
     "listElement": false,
     "todoListElement": false,
-    "createsAggregate": false,
-    "changedAttributes": [
-      "meta.fields"
-    ]
+    "createsAggregate": false
   },
-  "hash": "10tlihl",
-  "timestamp": 1798653318316,
-  "userId": null
+  "hash": "rwamvy",
+  "timestamp": 1798674779792,
+  "userId": "65dd089f-4c31-4a78-bc8c-1d923d44e2bb"
 }
