@@ -1,0 +1,36 @@
+{
+  "id": "e15d60bc-adfb-437f-bc71-c535d94585fc",
+  "type": "sticky_note",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "parentId": "478317dc-e862-431a-bf09-41e79a63eefb",
+  "data": {
+    "title": "Signals In Deleted Projects"
+  },
+  "meta": {
+    "type": "READMODEL",
+    "title": "Signals In Deleted Projects",
+    "fields": [
+      {
+        "name": "projectId",
+        "type": "String",
+        "example": "2M",
+        "mapping": "ProjectDeleted.projectId",
+        "cardinality": "Single"
+      },
+      {
+        "name": "signalIds",
+        "type": "UUID",
+        "example": "[\"sig_mike_1\"]",
+        "mapping": "derived:active signals whose latest assignment (Signal Assigned To Project or Signals Assigned To Project) was to this project when it was deleted, excluding SignalsArchived.signalIds",
+        "cardinality": "List"
+      }
+    ],
+    "linkedTo": null
+  },
+  "hash": "bt25sp",
+  "timestamp": 1798659792790,
+  "userId": null
+}

@@ -677,6 +677,13 @@
           "rowId": "77625114-bacb-438c-b37d-694909517e42",
           "nodeId": "54e7b704-033e-4251-8020-8fc12d22349d",
           "nodeType": "EVENT"
+        },
+        {
+          "id": "128390f0-a930-4bff-b494-5128a62bd01d-c47e856f-4cd7-45c0-add0-6b2ce165342e",
+          "colId": "c47e856f-4cd7-45c0-add0-6b2ce165342e",
+          "rowId": "128390f0-a930-4bff-b494-5128a62bd01d",
+          "nodeId": "e15d60bc-adfb-437f-bc71-c535d94585fc",
+          "nodeType": "READMODEL"
         }
       ],
       "columns": [
@@ -815,6 +822,6 @@
     }
   },
   "hash": null,
-  "timestamp": 1798659756241,
+  "timestamp": 1798659792790,
   "userId": null
 }
