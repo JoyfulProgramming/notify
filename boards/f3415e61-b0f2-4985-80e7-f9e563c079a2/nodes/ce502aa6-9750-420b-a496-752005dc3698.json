@@ -17,21 +17,21 @@
         "name": "signalIds",
         "type": "String",
         "example": "[\"sig_18f2\",\"sig_9a01\"]",
-        "mapping": "derived:AssignSignalsToProject.signalIds plus every other active signal from the same contacts; archived signals are never included. In a merge: every active signal of the merged contact not already in the chosen project",
+        "mapping": "derived:AssignSignalsToProject.signalIds plus every other active signal from the same contacts; archived signals are never included. In a merge: every active signal of the merged contact not already in the chosen project. For a deleted project: UnassignSignals.signalIds",
         "cardinality": "List"
       },
       {
         "name": "assignMode",
         "type": "String",
         "example": "Contact",
-        "mapping": "AssignSignalsToProject.assignMode",
+        "mapping": "AssignSignalsToProject.assignMode; 'Default' when a deleted project's signals move to 'unassigned'",
         "cardinality": "Single"
       },
       {
         "name": "projectId",
         "type": "String",
         "example": "2M",
-        "mapping": "AssignSignalsToProject.projectId",
+        "mapping": "AssignSignalsToProject.projectId; or UnassignSignals.projectId",
         "cardinality": "Single"
       },
       {
@@ -45,7 +45,7 @@
         "name": "assignedBy",
         "type": "String",
         "example": "user",
-        "mapping": "session:currentUserId",
+        "mapping": "session:currentUserId; 'system' when a deleted project's signals move to 'unassigned'",
         "cardinality": "Single"
       }
     ],
@@ -54,7 +54,7 @@
       "meta.fields"
     ]
   },
-  "hash": "gj15dn",
-  "timestamp": 1798653318316,
+  "hash": "4vc4wd",
+  "timestamp": 1798659845719,
   "userId": null
 }

@@ -63,13 +63,13 @@
       }
     ],
     "linkedTo": null,
-    "description": "Purely forward-looking. Says what stops happening going forward once this project is deleted — never implies anything about past/already-delivered notifications, which remain exactly as they were (immutable history). Lists only rules that currently point to this project: a rule is left out once Sender Rule Deleted is recorded for its ruleId, whether it was deleted or replaced.",
+    "description": "Purely forward-looking. Says what stops happening going forward once this project is deleted — the project's active signals move to 'unassigned', while archived signals and delivered notifications stay exactly as they were. Lists only rules that currently point to this project: a rule is left out once Sender Rule Deleted is recorded for its ruleId, whether it was deleted or replaced.",
     "listElement": true,
     "changedAttributes": [
-      "meta.fields"
+      "meta.description"
     ]
   },
-  "hash": "uq3a2d",
-  "timestamp": 1798653301310,
+  "hash": "wyg39h",
+  "timestamp": 1798659843124,
   "userId": null
 }

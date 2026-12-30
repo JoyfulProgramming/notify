@@ -62,15 +62,13 @@
       }
     ],
     "linkedTo": null,
-    "description": "Tick boxes select contacts, listed alphabetically. The action bar enables Split only when exactly one contact is ticked and it has at least two identifiers (there is nothing to split otherwise), and Merge only when two or more are ticked. With nothing ticked, both are disabled. Split opens Split Contact; Merge opens the merge screen with every ticked contact. Pages show one ticked, three ticked, none ticked, and one ticked with a single identifier.",
+    "description": "Tick boxes select contacts, listed alphabetically. The action bar enables Split only when exactly one contact is ticked and it has at least two identifiers (there is nothing to split otherwise), and Merge only when two or more are ticked. With nothing ticked, both are disabled. Split opens Split Contact; Merge opens the merge screen with every ticked contact. Pages show one ticked, three ticked, none ticked, and one ticked with a single identifier. Tapping a contact's name opens Rename Contact.",
     "backgroundColor": "#ffffff",
     "changedAttributes": [
-      "meta.fields",
-      "meta.description",
-      "meta.pages"
+      "meta.description"
     ]
   },
-  "hash": "5m9aig",
-  "timestamp": 1798655329726,
+  "hash": "1v9rkli",
+  "timestamp": 1798659843124,
   "userId": null
 }

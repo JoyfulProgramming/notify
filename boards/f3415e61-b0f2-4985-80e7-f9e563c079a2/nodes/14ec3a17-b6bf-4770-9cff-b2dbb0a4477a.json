@@ -308,11 +308,83 @@
             }
           ],
           "title": "Assigning one group message moves the group's other active messages, except archived ones and people with their own rule"
+        },
+        {
+          "id": "b761e680-cb8e-4652-a5a7-f1ea88f44ffc",
+          "then": [],
+          "when": [
+            {
+              "id": "a21fd82d-cfe0-444b-b86b-8c9203e57492",
+              "type": "COMMAND",
+              "title": "AssignSignalsToProject (Group)",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_bobby_1\",\"sig_mike_1\"]"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Group"
+                },
+                {
+                  "name": "projectId",
+                  "example": "3F"
+                }
+              ]
+            }
+          ],
+          "given": [
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_bobby_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Bobby Willis"
+                },
+                {
+                  "name": "senderIdentifier",
+                  "example": "+447700900333"
+                },
+                {
+                  "name": "groupId",
+                  "example": "grp_4410"
+                }
+              ]
+            },
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_mike_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Mike"
+                },
+                {
+                  "name": "senderIdentifier",
+                  "example": "+447700900111"
+                }
+              ]
+            }
+          ],
+          "title": "Reject assigning by Group when a direct message is selected",
+          "expectError": true,
+          "errorDescription": "every selected signal must have been sent in a group"
         }
       ]
     }
   },
-  "hash": "1urlyfp",
-  "timestamp": 1798657101503,
+  "hash": "1tp31ek",
+  "timestamp": 1798659843124,
   "userId": null
 }

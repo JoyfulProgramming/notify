@@ -31,17 +31,18 @@
         "name": "projectId",
         "type": "String",
         "example": "2M",
-        "mapping": "user-selected project row",
+        "mapping": "user-selected project row, or 'unassigned' when the user picks None",
         "cardinality": "Single"
       }
     ],
     "linkedTo": null,
-    "description": "Moves the selected signals and every other active signal from the same contacts to the chosen project, including signals in groups and from the contact's other identifiers. Archived signals are frozen: they keep the project they had when they were archived.",
+    "description": "Moves the selected signals and every other active signal from the same contacts to the chosen project, including signals in groups and from the contact's other identifiers. Archived signals are frozen: they keep the project they had when they were archived. Picking None assigns to 'unassigned' and creates a rule like any other, so future signals from that contact also go there.",
     "changedAttributes": [
+      "meta.fields",
       "meta.description"
     ]
   },
-  "hash": "1c5lp2e",
-  "timestamp": 1798653301310,
+  "hash": "13tvns5",
+  "timestamp": 1798659843124,
   "userId": null
 }

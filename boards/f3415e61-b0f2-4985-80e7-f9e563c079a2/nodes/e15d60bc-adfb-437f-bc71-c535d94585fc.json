@@ -28,9 +28,13 @@
         "cardinality": "List"
       }
     ],
-    "linkedTo": null
+    "linkedTo": null,
+    "description": "To-do list for Unassign Signals Of Deleted Project. One item per deleted project that still had active signals. The item closes when those signals are assigned to 'unassigned'. Archived signals are never listed.",
+    "changedAttributes": [
+      "meta.description"
+    ]
   },
-  "hash": "bt25sp",
-  "timestamp": 1798659792790,
+  "hash": "2ma6gp",
+  "timestamp": 1798659843124,
   "userId": null
 }

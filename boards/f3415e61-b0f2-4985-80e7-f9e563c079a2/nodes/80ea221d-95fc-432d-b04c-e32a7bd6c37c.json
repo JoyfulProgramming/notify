@@ -26,7 +26,7 @@
         "name": "sender",
         "type": "String",
         "example": "Mike",
-        "mapping": "Signal Captured.sender",
+        "mapping": "the contact's current name (contact looked up by Signal Captured.senderIdentifier), from Contact Created, Contacts Merged, Contact Split or Contact Renamed",
         "generated": false,
         "subfields": [],
         "cardinality": "Single"
@@ -89,7 +89,7 @@
       "meta.fields"
     ]
   },
-  "hash": "1m4f78f",
-  "timestamp": 1798653301310,
+  "hash": "64pb8o",
+  "timestamp": 1798659843124,
   "userId": null
 }

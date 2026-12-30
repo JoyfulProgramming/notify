@@ -23,7 +23,7 @@
         "name": "sender",
         "type": "String",
         "example": "Mike",
-        "mapping": "the contact's current name, from Contact Created, Contacts Merged or Contact Split",
+        "mapping": "the contact's current name, from Contact Created, Contacts Merged, Contact Split or Contact Renamed",
         "generated": false,
         "subfields": [],
         "cardinality": "Single"
@@ -79,11 +79,10 @@
     "description": "A signal is hidden once its signalId appears in any SignalsArchived.signalIds, same rule as SignalsListView — a contact row's count/preview reflect only its still-unarchived signals; the row itself disappears once all its signals are archived. A row's badge shows a grey '?' instead of a project number/colour when that contact's remaining signals span more than one assigned project. One row per contact, not per name: two people called Mike get separate rows, and one person using several emails or phone numbers gets a single row.",
     "listElement": true,
     "changedAttributes": [
-      "meta.fields",
-      "meta.description"
+      "meta.fields"
     ]
   },
-  "hash": "13cqd0h",
-  "timestamp": 1798653301310,
+  "hash": "n0vgyh",
+  "timestamp": 1798659843124,
   "userId": null
 }

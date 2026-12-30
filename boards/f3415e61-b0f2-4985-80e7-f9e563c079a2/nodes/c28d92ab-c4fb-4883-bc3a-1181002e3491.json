@@ -23,12 +23,12 @@
       }
     ],
     "linkedTo": null,
-    "description": "Fired by the 'Archive' button on any Signals List screen (None/Contact/Group). Operates only on the currently selected signals (session:selectedSignalIds via the row checkboxes / Select All/None/Invert) — the button is inactive/disabled whenever the selection is empty. A common flow is Select All then Archive, sweeping every currently-visible signal off the screen in one go. Archiving also freezes a signal: later assignments, rule changes and merges never change its project.",
+    "description": "Fired by the 'Archive' button on any Signals List screen (None/Contact/Group). Operates only on the currently selected signals (session:selectedSignalIds via the row checkboxes / Select All/None/Invert) — the button is inactive/disabled whenever the selection is empty. A common flow is Select All then Archive, sweeping every currently-visible signal off the screen in one go. Archiving also freezes a signal: later assignments, rule changes and merges never change its project. Archiving cannot be undone. Archived signals can still be viewed in Archived Signals.",
     "changedAttributes": [
       "meta.description"
     ]
   },
-  "hash": "1ryords",
-  "timestamp": 1798653301310,
+  "hash": "pjfkb0",
+  "timestamp": 1798659843124,
   "userId": null
 }

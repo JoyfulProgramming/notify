@@ -33,7 +33,7 @@
         "name": "senderIdentifier",
         "type": "String",
         "example": "+447700900111",
-        "mapping": "webhook:sender_identifier — what uniquely identifies the sender in the source app: a phone number, email address or username. Usernames include their workspace, because they are only unique within it",
+        "mapping": "webhook:sender_identifier — what uniquely identifies the sender in the source app: a phone number, email address or username. Usernames include their workspace, because they are only unique within it. If the app gives none of these, the source app plus the display name is used, e.g. 'WhatsApp:Mike'",
         "generated": false,
         "cardinality": "Single"
       },
@@ -41,7 +41,7 @@
         "name": "identifierType",
         "type": "String",
         "example": "phone",
-        "mapping": "webhook:sender_identifier_type — 'phone', 'email' or 'username'",
+        "mapping": "webhook:sender_identifier_type — 'phone', 'email', 'username', or 'name' when only a display name was available",
         "generated": false,
         "cardinality": "Single"
       },
@@ -92,7 +92,7 @@
       "meta.fields"
     ]
   },
-  "hash": "gwcdqi",
-  "timestamp": 1798653318316,
+  "hash": "15lv80q",
+  "timestamp": 1798659845719,
   "userId": null
 }

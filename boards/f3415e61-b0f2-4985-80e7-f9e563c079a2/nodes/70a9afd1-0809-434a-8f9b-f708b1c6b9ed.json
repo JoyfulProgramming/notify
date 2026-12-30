@@ -8,6 +8,10 @@
   "meta": {
     "type": "SCENARIO",
     "title": "",
+    "linkedTo": null,
+    "changedAttributes": [
+      "meta.givenWhenThenScenario"
+    ],
     "givenWhenThenScenario": {
       "scenarios": [
         {
@@ -200,11 +204,82 @@
           "title": "Reject an identifier that already belongs to a contact",
           "expectError": true,
           "errorDescription": "this identifier already belongs to a contact"
+        },
+        {
+          "id": "05378b7f-185b-4815-8663-1fd15afa9585",
+          "then": [
+            {
+              "id": "13416841-2718-406b-b548-010e4174458d",
+              "type": "EVENT",
+              "title": "Contact Created",
+              "fields": [
+                {
+                  "name": "contactId",
+                  "example": "contact_mike_whatsapp"
+                },
+                {
+                  "name": "identifier",
+                  "example": "WhatsApp:Mike"
+                },
+                {
+                  "name": "identifierType",
+                  "example": "name"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike"
+                }
+              ]
+            }
+          ],
+          "when": [
+            {
+              "id": "b8a35e43-f691-4d3b-b2d1-c335370f76ba",
+              "type": "COMMAND",
+              "title": "CreateContact",
+              "fields": [
+                {
+                  "name": "identifier",
+                  "example": "WhatsApp:Mike"
+                },
+                {
+                  "name": "identifierType",
+                  "example": "name"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike"
+                }
+              ]
+            }
+          ],
+          "given": [
+            {
+              "id": "75b29122-226a-4d66-8c98-65d6cc1c62eb",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "sender",
+                  "example": "Mike"
+                },
+                {
+                  "name": "senderIdentifier",
+                  "example": "WhatsApp:Mike"
+                },
+                {
+                  "name": "identifierType",
+                  "example": "name"
+                }
+              ]
+            }
+          ],
+          "title": "Use the app and name when there is no phone number, email or username"
         }
       ]
     }
   },
-  "hash": "1k2dgfq",
-  "timestamp": 1798653287584,
+  "hash": "6urp9u",
+  "timestamp": 1798659843124,
   "userId": null
 }

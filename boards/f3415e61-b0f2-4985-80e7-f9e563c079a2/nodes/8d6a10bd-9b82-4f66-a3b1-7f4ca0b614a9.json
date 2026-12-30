@@ -25,7 +25,7 @@
         "name": "sender",
         "type": "String",
         "example": "Mike",
-        "mapping": "Signal Captured.sender",
+        "mapping": "Signal Captured.sender — the name at the time, because archived signals are frozen",
         "cardinality": "Single"
       },
       {
@@ -71,9 +71,14 @@
         "cardinality": "Single"
       }
     ],
-    "linkedTo": null
+    "linkedTo": null,
+    "description": "Read-only list of archived signals, most recently archived first. An archived signal cannot be brought back or reassigned. It keeps the project it had when it was archived; the code is shown in grey if that project has since been deleted.",
+    "changedAttributes": [
+      "meta.fields",
+      "meta.description"
+    ]
   },
-  "hash": "1bnvymm",
-  "timestamp": 1798659793389,
+  "hash": "1yhj1ko",
+  "timestamp": 1798659843124,
   "userId": null
 }

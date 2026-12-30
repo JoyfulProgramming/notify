@@ -169,11 +169,94 @@
             }
           ],
           "title": "Switching to By Group keeps the same signals selected"
+        },
+        {
+          "id": "1014f81c-96b2-425c-9935-caa0494ace9e",
+          "then": [],
+          "when": [
+            {
+              "id": "dc52730b-3ffd-4d00-9fc5-535e45e50688",
+              "type": "COMMAND",
+              "title": "SwitchAssignBy",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_bobby_1\",\"sig_mike_1\"]"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Group"
+                }
+              ]
+            }
+          ],
+          "given": [
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_bobby_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Bobby Willis"
+                },
+                {
+                  "name": "senderIdentifier",
+                  "example": "+447700900333"
+                },
+                {
+                  "name": "groupId",
+                  "example": "grp_4410"
+                }
+              ]
+            },
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_mike_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Mike"
+                },
+                {
+                  "name": "senderIdentifier",
+                  "example": "+447700900111"
+                }
+              ]
+            },
+            {
+              "id": "5379bc58-5c30-4e35-b35e-e81beaf1245d",
+              "type": "EVENT",
+              "title": "AssignFlowOpened",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_bobby_1\",\"sig_mike_1\"]"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                }
+              ]
+            }
+          ],
+          "title": "Reject switching to By Group when a direct message is selected",
+          "expectError": true,
+          "errorDescription": "every selected signal must have been sent in a group"
         }
       ]
     }
   },
-  "hash": "11gxksc",
-  "timestamp": 1798657101503,
+  "hash": "9rlx0",
+  "timestamp": 1798659843124,
   "userId": null
 }

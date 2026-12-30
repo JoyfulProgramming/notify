@@ -31,17 +31,18 @@
         "name": "projectId",
         "type": "String",
         "example": "3F",
-        "mapping": "user-selected project row",
+        "mapping": "user-selected project row, or 'unassigned' when the user picks None",
         "cardinality": "Single"
       }
     ],
     "linkedTo": null,
-    "description": "Moves the selected signals and every other active signal in the same groups to the chosen project. Signals the user did not select stay put if their sender has their own contact rule, because a contact rule beats a group rule. Archived signals are frozen: they keep the project they had when they were archived.",
+    "description": "Moves the selected signals and every other active signal in the same groups to the chosen project. Signals the user did not select stay put if their sender has their own contact rule, because a contact rule beats a group rule. Archived signals are frozen: they keep the project they had when they were archived. Picking None assigns to 'unassigned' and creates a rule like any other, so future signals from that group also go there. Rejected if any selected signal is a direct message.",
     "changedAttributes": [
+      "meta.fields",
       "meta.description"
     ]
   },
-  "hash": "zm2ipy",
-  "timestamp": 1798653301310,
+  "hash": "18fv1s9",
+  "timestamp": 1798659843124,
   "userId": null
 }

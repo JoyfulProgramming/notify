@@ -28,9 +28,13 @@
         "cardinality": "Single"
       }
     ],
-    "linkedTo": null
+    "linkedTo": null,
+    "description": "Changes the contact's name. Rules and identifiers are not affected, because they use the contact ID. A new name arriving on a later message does not overwrite it.",
+    "changedAttributes": [
+      "meta.description"
+    ]
   },
-  "hash": "kgeu8y",
-  "timestamp": 1798659794992,
+  "hash": "1gwshe6",
+  "timestamp": 1798659843124,
   "userId": null
 }

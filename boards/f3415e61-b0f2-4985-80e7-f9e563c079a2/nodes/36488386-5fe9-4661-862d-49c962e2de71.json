@@ -25,7 +25,7 @@
         "name": "name",
         "type": "String",
         "example": "Mike",
-        "mapping": "latest:Contact Created.name, Contacts Merged.name or Contact Split.newName for this contact",
+        "mapping": "latest:Contact Created.name, Contacts Merged.name, Contact Split.newName or Contact Renamed.name for this contact",
         "cardinality": "Single"
       },
       {
@@ -48,10 +48,10 @@
     "linkedTo": "d2471e70-0751-43f6-83f3-0552124ca0e8",
     "description": "One row per contact, listing all its identifiers. Each identifier belongs to exactly one contact. A merged contact disappears and its identifiers move to the contact that was kept. Sorted alphabetically by name, ignoring capitals, so similar names sit next to each other.",
     "changedAttributes": [
-      "meta.linkedTo"
+      "meta.fields"
     ]
   },
-  "hash": "cgr7eu",
-  "timestamp": 1798654802615,
+  "hash": "jda0jb",
+  "timestamp": 1798659845719,
   "userId": null
 }

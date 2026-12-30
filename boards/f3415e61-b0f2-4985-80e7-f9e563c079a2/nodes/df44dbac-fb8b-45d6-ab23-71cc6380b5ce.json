@@ -13,9 +13,13 @@
   "meta": {
     "type": "AUTOMATION",
     "title": "Unassign Signals Of Deleted Project",
-    "linkedTo": null
+    "linkedTo": null,
+    "description": "When a project is deleted, moves its active signals to 'unassigned'. Archived signals are frozen and keep the deleted project's code. No rule is created.",
+    "changedAttributes": [
+      "meta.description"
+    ]
   },
-  "hash": "y0t3s9",
-  "timestamp": 1798659793002,
+  "hash": "1fapzbf",
+  "timestamp": 1798659843124,
   "userId": null
 }

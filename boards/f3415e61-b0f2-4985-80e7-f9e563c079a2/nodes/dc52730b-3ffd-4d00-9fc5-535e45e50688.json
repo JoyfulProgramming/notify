@@ -30,14 +30,12 @@
       }
     ],
     "linkedTo": null,
-    "description": "Fired by tapping the 'By Contact' or 'By Group' radio that isn't currently chosen on the Assign screen. Doesn't change the selection (session:selectedSignalIds is untouched), only how it is summarized: By Contact shows the distinct contacts, By Group shows the distinct groups, leaving out any signal with no group. By Group is unavailable when no selected signal was sent in a group.",
+    "description": "Fired by tapping the 'By Contact' or 'By Group' radio that isn't currently chosen on the Assign screen. Doesn't change the selection (session:selectedSignalIds is untouched), only how it is summarized: By Contact shows the distinct contacts, By Group shows the distinct groups. By Group is greyed out unless every selected signal was sent in a group, because a direct message cannot be assigned by group.",
     "changedAttributes": [
-      "meta.title",
-      "meta.fields",
       "meta.description"
     ]
   },
-  "hash": "1h9hmpv",
-  "timestamp": 1798657101503,
+  "hash": "v2zo82",
+  "timestamp": 1798659843124,
   "userId": null
 }
