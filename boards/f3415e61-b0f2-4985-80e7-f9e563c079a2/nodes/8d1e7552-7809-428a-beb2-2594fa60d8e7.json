@@ -53,7 +53,15 @@
           "height": 320
         }
       ],
-      "cells": [],
+      "cells": [
+        {
+          "id": "23cab184-fac6-42d3-8137-2ad0c21d2425-d20c5c78-d571-4afd-ac6f-e41bfdd3bbea",
+          "colId": "d20c5c78-d571-4afd-ac6f-e41bfdd3bbea",
+          "rowId": "23cab184-fac6-42d3-8137-2ad0c21d2425",
+          "nodeId": "ebbf97f8-392d-486f-8355-52221143ae1f",
+          "nodeType": "READMODEL"
+        }
+      ],
       "columns": [
         {
           "id": "eceb9252-8d65-453b-8d16-5c601edc2631",
@@ -90,7 +98,7 @@
       ]
     }
   },
-  "hash": "19jv04x",
-  "timestamp": 1798653047395,
+  "hash": null,
+  "timestamp": 1798653095953,
   "userId": null
 }

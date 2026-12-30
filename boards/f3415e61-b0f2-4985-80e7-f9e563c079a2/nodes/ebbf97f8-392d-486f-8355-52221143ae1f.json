@@ -1,0 +1,44 @@
+{
+  "id": "ebbf97f8-392d-486f-8355-52221143ae1f",
+  "type": "sticky_note",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "parentId": "8d1e7552-7809-428a-beb2-2594fa60d8e7",
+  "data": {
+    "title": "Unknown Senders"
+  },
+  "meta": {
+    "type": "READMODEL",
+    "title": "Unknown Senders",
+    "fields": [
+      {
+        "name": "senderIdentifier",
+        "type": "String",
+        "example": "+447700900111",
+        "mapping": "Signal Captured.senderIdentifier",
+        "cardinality": "Single",
+        "idAttribute": true
+      },
+      {
+        "name": "identifierType",
+        "type": "String",
+        "example": "phone",
+        "mapping": "Signal Captured.identifierType",
+        "cardinality": "Single"
+      },
+      {
+        "name": "sender",
+        "type": "String",
+        "example": "Mike",
+        "mapping": "Signal Captured.sender",
+        "cardinality": "Single"
+      }
+    ],
+    "linkedTo": null
+  },
+  "hash": "1dpnlre",
+  "timestamp": 1798653095953,
+  "userId": null
+}
