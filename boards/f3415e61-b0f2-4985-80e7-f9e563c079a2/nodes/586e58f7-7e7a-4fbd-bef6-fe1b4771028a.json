@@ -30,6 +30,12 @@
           "height": 320
         },
         {
+          "id": "6a814e71-d9a7-4839-940a-1819bc40f2f2",
+          "type": "swimlane",
+          "label": "Swimlane",
+          "height": 320
+        },
+        {
           "id": "606c7a3e-5d4c-42a9-8e34-bb09d30097f1",
           "type": "spec",
           "label": "Spec Lane",
@@ -183,5 +189,7 @@
       ]
     }
   },
-  "hash": "4ho01g"
+  "hash": null,
+  "timestamp": 1798592761990,
+  "userId": null
 }
