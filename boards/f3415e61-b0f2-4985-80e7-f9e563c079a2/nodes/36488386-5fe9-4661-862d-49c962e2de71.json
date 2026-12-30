@@ -37,11 +37,12 @@
       }
     ],
     "linkedTo": "d2471e70-0751-43f6-83f3-0552124ca0e8",
+    "description": "One row per contact, listing all its identifiers. Each identifier belongs to exactly one contact. A merged contact disappears and its identifiers move to the contact that was kept.",
     "changedAttributes": [
       "meta.linkedTo"
     ]
   },
-  "hash": "11xwyrn",
-  "timestamp": 1798653139455,
+  "hash": "ixuv4h",
+  "timestamp": 1798653320088,
   "userId": null
 }
