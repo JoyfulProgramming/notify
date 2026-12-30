@@ -12,9 +12,29 @@
   "meta": {
     "type": "EVENT",
     "title": "SignalsArchived",
-    "linkedTo": null
+    "fields": [
+      {
+        "name": "signalIds",
+        "type": "String",
+        "example": "[\"sig_18f2\",\"sig_9a41\"]",
+        "mapping": "ArchiveSignals.signalIds",
+        "cardinality": "List"
+      },
+      {
+        "name": "archivedAt",
+        "type": "DateTime",
+        "example": "2026-09-01T10:00:00Z",
+        "mapping": "derived:now()",
+        "generated": true,
+        "cardinality": "Single"
+      }
+    ],
+    "linkedTo": "c8aca613-70c8-408a-949c-d34a0b9f508c",
+    "changedAttributes": [
+      "meta.linkedTo"
+    ]
   },
-  "hash": "upuso7",
-  "timestamp": 1798593010927,
+  "hash": "1opseqo",
+  "timestamp": 1798593011173,
   "userId": null
 }
