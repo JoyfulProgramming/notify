@@ -5,9 +5,11 @@
   "text": "Deleting a project doesn't free up its slot, so after 6 projects you could never create another. ProjectDeleted should feed this view and reduce the used count.",
   "type": "TASK",
   "timestamp": 1798592635693,
-  "resolved": false,
+  "resolved": true,
   "agentRequest": true,
   "author": "Claude",
   "hidden": false,
-  "mentions": []
+  "mentions": [],
+  "resolvedAt": 1798592831934,
+  "resolvedBy": null
 }

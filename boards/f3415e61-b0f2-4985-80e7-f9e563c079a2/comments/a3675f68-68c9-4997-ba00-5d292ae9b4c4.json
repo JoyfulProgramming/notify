@@ -5,9 +5,11 @@
   "text": "The details of a deleted project can still be opened. ProjectDeleted should feed this view so they are no longer available.",
   "type": "TASK",
   "timestamp": 1798592635693,
-  "resolved": false,
+  "resolved": true,
   "agentRequest": true,
   "author": "Claude",
   "hidden": false,
-  "mentions": []
+  "mentions": [],
+  "resolvedAt": 1798592832523,
+  "resolvedBy": null
 }

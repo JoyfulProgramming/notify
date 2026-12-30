@@ -5,9 +5,11 @@
   "text": "Deleted projects still appear in this list of projects. ProjectDeleted should feed this view and remove the project.",
   "type": "TASK",
   "timestamp": 1798592635693,
-  "resolved": false,
+  "resolved": true,
   "agentRequest": true,
   "author": "Claude",
   "hidden": false,
-  "mentions": []
+  "mentions": [],
+  "resolvedAt": 1798592832762,
+  "resolvedBy": null
 }
