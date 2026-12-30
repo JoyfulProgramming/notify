@@ -1,0 +1,23 @@
+{
+  "id": "a8e827b2-dcd1-45cf-a4c8-34573e36900d",
+  "type": "slice_border",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "parentId": "8d1e7552-7809-428a-beb2-2594fa60d8e7",
+  "data": {
+    "type": "SLICE_BORDER",
+    "colId": "065c513b-fefc-4207-90ea-4609cf375feb",
+    "title": "RenameContact"
+  },
+  "meta": {
+    "type": "SLICE_BORDER",
+    "colId": "065c513b-fefc-4207-90ea-4609cf375feb",
+    "title": "RenameContact",
+    "linkedTo": null
+  },
+  "hash": "12r1su1",
+  "timestamp": 1798659796920,
+  "userId": null
+}

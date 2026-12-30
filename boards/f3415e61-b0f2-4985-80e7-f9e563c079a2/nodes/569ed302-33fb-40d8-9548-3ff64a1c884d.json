@@ -1,0 +1,23 @@
+{
+  "id": "569ed302-33fb-40d8-9548-3ff64a1c884d",
+  "type": "slice_border",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "parentId": "478317dc-e862-431a-bf09-41e79a63eefb",
+  "data": {
+    "type": "SLICE_BORDER",
+    "colId": "c47e856f-4cd7-45c0-add0-6b2ce165342e",
+    "title": "Signals In Deleted Projects"
+  },
+  "meta": {
+    "type": "SLICE_BORDER",
+    "colId": "c47e856f-4cd7-45c0-add0-6b2ce165342e",
+    "title": "Signals In Deleted Projects",
+    "linkedTo": null
+  },
+  "hash": "nzgor8",
+  "timestamp": 1798659796298,
+  "userId": null
+}

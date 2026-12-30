@@ -1,0 +1,23 @@
+{
+  "id": "0d6b0539-1411-4f21-879b-d2e890a196f0",
+  "type": "slice_border",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "parentId": "478317dc-e862-431a-bf09-41e79a63eefb",
+  "data": {
+    "type": "SLICE_BORDER",
+    "colId": "b4b87cc5-6a65-4cd5-9759-affc80094379",
+    "title": "UnassignSignals"
+  },
+  "meta": {
+    "type": "SLICE_BORDER",
+    "colId": "b4b87cc5-6a65-4cd5-9759-affc80094379",
+    "title": "UnassignSignals",
+    "linkedTo": null
+  },
+  "hash": "1xkomwr",
+  "timestamp": 1798659796463,
+  "userId": null
+}
