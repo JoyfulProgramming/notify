@@ -5,9 +5,11 @@
   "text": "The ArchiveSignals slice border is on column AE (red), but this command, its event and its main spec are here in column X (green), so the slice is empty. Proposed fix: move the border to column X, and move the \"Select All then Archive\" scenario from AE into the spec here.",
   "type": "TASK",
   "timestamp": 1798592346139,
-  "resolved": false,
+  "resolved": true,
   "agentRequest": true,
   "author": "Claude",
   "hidden": false,
-  "mentions": []
+  "mentions": [],
+  "resolvedAt": 1798592469569,
+  "resolvedBy": null
 }
