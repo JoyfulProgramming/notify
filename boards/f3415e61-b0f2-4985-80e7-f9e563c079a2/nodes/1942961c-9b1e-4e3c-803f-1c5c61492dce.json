@@ -1,0 +1,23 @@
+{
+  "id": "1942961c-9b1e-4e3c-803f-1c5c61492dce",
+  "type": "slice_border",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "parentId": "8d1e7552-7809-428a-beb2-2594fa60d8e7",
+  "data": {
+    "type": "SLICE_BORDER",
+    "colId": "860e1c66-13ba-4e0b-af62-ffb76341bd57",
+    "title": "MergeContacts"
+  },
+  "meta": {
+    "type": "SLICE_BORDER",
+    "colId": "860e1c66-13ba-4e0b-af62-ffb76341bd57",
+    "title": "MergeContacts",
+    "linkedTo": null
+  },
+  "hash": "1bluznu",
+  "timestamp": 1798653100929,
+  "userId": null
+}

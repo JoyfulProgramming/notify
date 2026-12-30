@@ -1,0 +1,23 @@
+{
+  "id": "b1163869-f2ca-4a2e-9839-6368bdf52fc5",
+  "type": "slice_border",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "parentId": "8d1e7552-7809-428a-beb2-2594fa60d8e7",
+  "data": {
+    "type": "SLICE_BORDER",
+    "colId": "405b7db0-3cc1-448c-9986-15a0a25b9bf7",
+    "title": "CreateContact"
+  },
+  "meta": {
+    "type": "SLICE_BORDER",
+    "colId": "405b7db0-3cc1-448c-9986-15a0a25b9bf7",
+    "title": "CreateContact",
+    "linkedTo": null
+  },
+  "hash": "e4pww2",
+  "timestamp": 1798653100408,
+  "userId": null
+}

@@ -1,0 +1,23 @@
+{
+  "id": "278dcdd4-1e0e-4270-acf2-76380e4a9311",
+  "type": "slice_border",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "parentId": "8d1e7552-7809-428a-beb2-2594fa60d8e7",
+  "data": {
+    "type": "SLICE_BORDER",
+    "colId": "44be920e-2d5c-4dfb-965c-0f0a0839ee3b",
+    "title": "SplitContact"
+  },
+  "meta": {
+    "type": "SLICE_BORDER",
+    "colId": "44be920e-2d5c-4dfb-965c-0f0a0839ee3b",
+    "title": "SplitContact",
+    "linkedTo": null
+  },
+  "hash": "1kf153e",
+  "timestamp": 1798653101168,
+  "userId": null
+}

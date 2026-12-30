@@ -1,0 +1,23 @@
+{
+  "id": "bb785f17-ce63-4a72-9c8a-a72408f69279",
+  "type": "slice_border",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "parentId": "8d1e7552-7809-428a-beb2-2594fa60d8e7",
+  "data": {
+    "type": "SLICE_BORDER",
+    "colId": "d20c5c78-d571-4afd-ac6f-e41bfdd3bbea",
+    "title": "Unknown Senders"
+  },
+  "meta": {
+    "type": "SLICE_BORDER",
+    "colId": "d20c5c78-d571-4afd-ac6f-e41bfdd3bbea",
+    "title": "Unknown Senders",
+    "linkedTo": null
+  },
+  "hash": "49ea1h",
+  "timestamp": 1798653100235,
+  "userId": null
+}
