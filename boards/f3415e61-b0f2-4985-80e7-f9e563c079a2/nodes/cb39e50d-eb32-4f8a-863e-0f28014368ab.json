@@ -63,13 +63,13 @@
       }
     ],
     "linkedTo": null,
-    "description": "Purely forward-looking. Says what stops happening going forward once this project is deleted — never implies anything about past/already-delivered notifications, which remain exactly as they were (immutable history).",
+    "description": "Purely forward-looking. Says what stops happening going forward once this project is deleted — never implies anything about past/already-delivered notifications, which remain exactly as they were (immutable history). Lists only rules that currently point to this project: a rule is left out once Sender Rule Deleted is recorded for its ruleId, whether it was deleted or replaced.",
     "listElement": true,
     "changedAttributes": [
-      "meta.fields"
+      "meta.description"
     ]
   },
-  "hash": "1oc1u8x",
-  "timestamp": 1798593670450,
+  "hash": "mzh0j2",
+  "timestamp": 1798649650513,
   "userId": null
 }

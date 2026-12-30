@@ -9,9 +9,6 @@
     "type": "SCENARIO",
     "title": "",
     "linkedTo": null,
-    "changedAttributes": [
-      "meta.givenWhenThenScenario"
-    ],
     "givenWhenThenScenario": {
       "scenarios": [
         {
@@ -102,11 +99,102 @@
               "future_impact_statement": "Future messages in Mum's Chat will not be assigned to this project"
             }
           ]
+        },
+        {
+          "id": "1349babf-2d16-42b7-9cda-4c481ab756a4",
+          "then": [
+            {
+              "id": "cb39e50d-eb32-4f8a-863e-0f28014368ab",
+              "type": "READMODEL",
+              "title": "ProjectDeletionImpactView"
+            }
+          ],
+          "when": [],
+          "given": [
+            {
+              "id": "b8d242d7-f516-472a-a168-49a409b8a0d2",
+              "type": "EVENT",
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mike"
+                },
+                {
+                  "name": "senderId",
+                  "example": "Mike"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                }
+              ]
+            },
+            {
+              "id": "b8d242d7-f516-472a-a168-49a409b8a0d2",
+              "type": "EVENT",
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_kathleen"
+                },
+                {
+                  "name": "senderId",
+                  "example": "Kathleen"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                }
+              ]
+            },
+            {
+              "id": "07931d78-86cc-46ac-b860-03ff9bad92be",
+              "type": "EVENT",
+              "title": "Sender Rule Deleted",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mike"
+                },
+                {
+                  "name": "senderId",
+                  "example": "Mike"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                },
+                {
+                  "name": "reason",
+                  "example": "replaced"
+                }
+              ]
+            }
+          ],
+          "title": "Impact preview leaves out a rule that has been replaced or deleted",
+          "examples": [
+            {
+              "rule_name": "Kathleen",
+              "rule_sender_id": "Kathleen",
+              "rule_assign_mode": "Contact",
+              "future_impact_statement": "Future messages from Kathleen will not be assigned to this project"
+            }
+          ]
         }
       ]
     }
   },
-  "hash": "1tb3pey",
-  "timestamp": 1798593670450,
+  "hash": "v9yz3g",
+  "timestamp": 1798649650294,
   "userId": null
 }
