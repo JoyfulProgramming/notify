@@ -182,11 +182,180 @@
               "assign_mode": "Group"
             }
           ]
+        },
+        {
+          "id": "b3dce222-8fb6-43b1-b848-5aa65e2b7477",
+          "then": [
+            {
+              "id": "e243e369-0a82-4b45-b626-4db10d3a4f9f",
+              "type": "READMODEL",
+              "title": "Rules Pending Deletion"
+            }
+          ],
+          "when": [],
+          "given": [
+            {
+              "id": "49affe6d-66d2-4b4e-b95d-30bae3ebcd20",
+              "type": "EVENT",
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mike"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                },
+                {
+                  "name": "senderId",
+                  "example": "Mike"
+                }
+              ]
+            },
+            {
+              "id": "e1cf1a29-a225-4978-b3bd-95834e9f21d5",
+              "type": "EVENT",
+              "title": "ProjectDeleted",
+              "fields": [
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                }
+              ]
+            },
+            {
+              "id": "7dc6497e-e611-4781-9cc0-e2ca27bff43b",
+              "type": "EVENT",
+              "title": "Sender Rule Deleted",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mike"
+                },
+                {
+                  "name": "senderId",
+                  "example": "Mike"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                },
+                {
+                  "name": "reason",
+                  "example": "project_deleted"
+                }
+              ]
+            }
+          ],
+          "title": "A rule leaves the list once it has been deleted",
+          "examples": [],
+          "expectEmptyList": true
+        },
+        {
+          "id": "da664d76-65a9-420a-899a-09982460f93d",
+          "then": [
+            {
+              "id": "e243e369-0a82-4b45-b626-4db10d3a4f9f",
+              "type": "READMODEL",
+              "title": "Rules Pending Deletion"
+            }
+          ],
+          "when": [],
+          "given": [
+            {
+              "id": "49affe6d-66d2-4b4e-b95d-30bae3ebcd20",
+              "type": "EVENT",
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mike"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                },
+                {
+                  "name": "senderId",
+                  "example": "Mike"
+                }
+              ]
+            },
+            {
+              "id": "7dc6497e-e611-4781-9cc0-e2ca27bff43b",
+              "type": "EVENT",
+              "title": "Sender Rule Deleted",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mike"
+                },
+                {
+                  "name": "senderId",
+                  "example": "Mike"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                },
+                {
+                  "name": "reason",
+                  "example": "replaced"
+                }
+              ]
+            },
+            {
+              "id": "49affe6d-66d2-4b4e-b95d-30bae3ebcd20",
+              "type": "EVENT",
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mike_new"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "1W"
+                },
+                {
+                  "name": "senderId",
+                  "example": "Mike"
+                }
+              ]
+            },
+            {
+              "id": "e1cf1a29-a225-4978-b3bd-95834e9f21d5",
+              "type": "EVENT",
+              "title": "ProjectDeleted",
+              "fields": [
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                }
+              ]
+            }
+          ],
+          "title": "A rule replaced before the project was deleted never appears",
+          "examples": [],
+          "expectEmptyList": true
         }
       ]
     }
   },
-  "hash": "f7ms7w",
-  "timestamp": 1798593670450,
+  "hash": "1i1f7uk",
+  "timestamp": 1798648728944,
   "userId": null
 }

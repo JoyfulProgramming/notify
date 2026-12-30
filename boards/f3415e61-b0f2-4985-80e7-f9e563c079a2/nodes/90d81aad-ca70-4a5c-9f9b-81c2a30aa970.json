@@ -8,6 +8,10 @@
   "meta": {
     "type": "SCENARIO",
     "title": "",
+    "linkedTo": null,
+    "changedAttributes": [
+      "meta.givenWhenThenScenario"
+    ],
     "givenWhenThenScenario": {
       "scenarios": [
         {
@@ -16,7 +20,13 @@
             {
               "id": "ce934a5a-70ba-46a8-9be7-685370937713",
               "type": "EVENT",
-              "title": "ProjectColourSelected"
+              "title": "ProjectColourSelected",
+              "fields": [
+                {
+                  "name": "colour",
+                  "example": "Red"
+                }
+              ]
             }
           ],
           "when": [
@@ -30,18 +40,35 @@
             {
               "id": "e616d323-a2ef-4f31-99ce-f52711c9ec86",
               "type": "EVENT",
-              "title": "ProjectCreated"
-            }
-          ],
-          "title": "Cycle to the next available project colour",
-          "examples": [
+              "title": "ProjectCreated",
+              "fields": [
+                {
+                  "name": "projectId",
+                  "example": "1W"
+                },
+                {
+                  "name": "name",
+                  "example": "Work"
+                },
+                {
+                  "name": "colour",
+                  "example": "Blue"
+                }
+              ]
+            },
             {
-              "selected_colour": "Pink",
-              "existing_project_colours": [
-                "Blue"
+              "id": "ce934a5a-70ba-46a8-9be7-685370937713",
+              "type": "EVENT",
+              "title": "ProjectColourSelected",
+              "fields": [
+                {
+                  "name": "colour",
+                  "example": "Green"
+                }
               ]
             }
-          ]
+          ],
+          "title": "Cycle to the next available project colour"
         },
         {
           "id": "bb000001-0000-4000-8000-000000000002",
@@ -49,7 +76,13 @@
             {
               "id": "ce934a5a-70ba-46a8-9be7-685370937713",
               "type": "EVENT",
-              "title": "ProjectColourSelected"
+              "title": "ProjectColourSelected",
+              "fields": [
+                {
+                  "name": "colour",
+                  "example": "Red"
+                }
+              ]
             }
           ],
           "when": [
@@ -63,33 +96,59 @@
             {
               "id": "e616d323-a2ef-4f31-99ce-f52711c9ec86",
               "type": "EVENT",
-              "title": "ProjectCreated"
+              "title": "ProjectCreated",
+              "fields": [
+                {
+                  "name": "projectId",
+                  "example": "1W"
+                },
+                {
+                  "name": "name",
+                  "example": "Work"
+                },
+                {
+                  "name": "colour",
+                  "example": "Blue"
+                }
+              ]
             },
             {
               "id": "e616d323-a2ef-4f31-99ce-f52711c9ec86",
               "type": "EVENT",
-              "title": "ProjectCreated"
+              "title": "ProjectCreated",
+              "fields": [
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                },
+                {
+                  "name": "name",
+                  "example": "Mum"
+                },
+                {
+                  "name": "colour",
+                  "example": "Green"
+                }
+              ]
             },
             {
-              "id": "e616d323-a2ef-4f31-99ce-f52711c9ec86",
+              "id": "ce934a5a-70ba-46a8-9be7-685370937713",
               "type": "EVENT",
-              "title": "ProjectCreated"
-            }
-          ],
-          "title": "Wrap around to the first colour once all are taken",
-          "examples": [
-            {
-              "selected_colour": "Blue",
-              "existing_project_colours": [
-                "Blue",
-                "Pink",
-                "Green"
+              "title": "ProjectColourSelected",
+              "fields": [
+                {
+                  "name": "colour",
+                  "example": "Teal"
+                }
               ]
             }
-          ]
+          ],
+          "title": "Wrap around after Teal to the first colour not already used"
         }
       ]
     }
   },
-  "hash": "1fq2q3z"
+  "hash": "921bf1",
+  "timestamp": 1798648728944,
+  "userId": null
 }

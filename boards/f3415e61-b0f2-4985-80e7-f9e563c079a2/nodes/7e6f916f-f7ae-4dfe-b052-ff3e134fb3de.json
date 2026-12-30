@@ -8,6 +8,10 @@
   "meta": {
     "type": "SCENARIO",
     "title": "",
+    "linkedTo": null,
+    "changedAttributes": [
+      "meta.givenWhenThenScenario"
+    ],
     "givenWhenThenScenario": {
       "scenarios": [
         {
@@ -36,18 +40,26 @@
             {
               "id": "ce934a5a-70ba-46a8-9be7-685370937713",
               "type": "EVENT",
-              "title": "ProjectColourSelected"
+              "title": "ProjectColourSelected",
+              "fields": [
+                {
+                  "name": "colour",
+                  "example": "Green"
+                }
+              ]
             }
           ],
           "title": "View the Create Project screen with the auto-picked colour applied",
           "examples": [
             {
-              "selected_colour": "Pink"
+              "colour": "Green"
             }
           ]
         }
       ]
     }
   },
-  "hash": "y8omm1"
+  "hash": "qlrf1k",
+  "timestamp": 1798648728944,
+  "userId": null
 }

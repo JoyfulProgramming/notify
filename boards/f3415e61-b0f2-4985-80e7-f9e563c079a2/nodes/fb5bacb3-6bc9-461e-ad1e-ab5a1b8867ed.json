@@ -10,12 +10,12 @@
     "type": "AUTOMATION",
     "title": "Auto-Assign Signal",
     "linkedTo": null,
-    "description": "Fires for EVERY captured signal, with no exceptions — a signal is never left unassigned. Evaluates Sender Rules View using the order contact > group: a Contact rule matches on senderId and wins; otherwise a Group rule matches on groupId (never on group name); if a rule matches, assigns to that rule's project (which may itself be the 'unassigned' pseudo-project, e.g. an explicit exception rule). If no rule matches at all, defaults to 'unassigned'. Either way, exactly one AssignSignalToProject command always fires. A rule for one contact within one group is not supported yet.",
+    "description": "Fires for EVERY captured signal, with no exceptions — a signal is never left unassigned. Evaluates Sender Rules View using the order contact > group: a Contact rule matches on senderId and wins; otherwise a Group rule matches on groupId (never on group name). A Group rule only applies to messages sent in that group: being a member of the group is irrelevant, so the same person messaging directly or in another group does not match it; if a rule matches, assigns to that rule's project (which may itself be the 'unassigned' pseudo-project, e.g. an explicit exception rule). If no rule matches at all, defaults to 'unassigned'. Either way, exactly one AssignSignalToProject command always fires. A rule for one contact within one group is not supported yet.",
     "changedAttributes": [
       "meta.description"
     ]
   },
-  "hash": "141x6cu",
-  "timestamp": 1798593670450,
+  "hash": "1hu92dd",
+  "timestamp": 1798648728944,
   "userId": null
 }

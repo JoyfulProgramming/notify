@@ -8,6 +8,10 @@
   "meta": {
     "type": "SCENARIO",
     "title": "",
+    "linkedTo": null,
+    "changedAttributes": [
+      "meta.givenWhenThenScenario"
+    ],
     "givenWhenThenScenario": {
       "scenarios": [
         {
@@ -114,11 +118,92 @@
           ],
           "given": [],
           "title": "Select All then Archive clears the entire visible list"
+        },
+        {
+          "id": "3434000f-0000-4000-8000-000000000001",
+          "then": [
+            {
+              "id": "c8aca613-70c8-408a-949c-d34a0b9f508c",
+              "type": "EVENT",
+              "title": "SignalsArchived",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_pete_1\",\"sig_rich_1\"]"
+                },
+                {
+                  "name": "archivedAt",
+                  "example": "2026-09-01T10:05:00Z"
+                }
+              ]
+            }
+          ],
+          "when": [
+            {
+              "id": "c28d92ab-c4fb-4883-bc3a-1181002e3491",
+              "type": "COMMAND",
+              "title": "ArchiveSignals",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_pete_1\",\"sig_rich_1\"]"
+                }
+              ]
+            }
+          ],
+          "given": [
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_mike_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Mike"
+                }
+              ]
+            },
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_pete_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Pete"
+                }
+              ]
+            },
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_rich_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Rich"
+                }
+              ]
+            }
+          ],
+          "title": "Archive only the selected signals"
         }
       ]
     }
   },
-  "hash": "1jjfv1y",
-  "timestamp": 1798592454014,
+  "hash": "17pj531",
+  "timestamp": 1798648728944,
   "userId": null
 }

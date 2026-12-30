@@ -9,22 +9,18 @@
     "type": "SCENARIO",
     "title": "",
     "linkedTo": null,
+    "changedAttributes": [
+      "meta.givenWhenThenScenario"
+    ],
     "givenWhenThenScenario": {
       "scenarios": [
         {
-          "id": "aa000007-0000-4000-8000-000000000001",
+          "id": "277c11d8-2356-43e5-935b-95d4f2cf032e",
           "then": [
             {
-              "id": "dffaa071-c863-4469-bcb7-b6b2fffd84c5",
+              "id": "ba97506b-2432-4977-a0eb-28ed0cf7cb07",
               "type": "EVENT",
-              "title": "Signals Assigned To Project"
-            }
-          ],
-          "when": [
-            {
-              "id": "a21fd82d-cfe0-444b-b86b-8c9203e57492",
-              "type": "COMMAND",
-              "title": "AssignSignalsToProject (Group)",
+              "title": "AssignModeSwitchedToGroup",
               "fields": [
                 {
                   "name": "signalIds",
@@ -33,34 +29,65 @@
                 {
                   "name": "assignMode",
                   "example": "Group"
-                },
+                }
+              ]
+            }
+          ],
+          "when": [
+            {
+              "id": "dc52730b-3ffd-4d00-9fc5-535e45e50688",
+              "type": "COMMAND",
+              "title": "SwitchAssignByGroup",
+              "fields": [
                 {
-                  "name": "projectId",
-                  "example": "3F"
+                  "name": "signalIds",
+                  "example": "[\"sig_bobby_1\"]"
                 }
               ]
             }
           ],
           "given": [
             {
-              "id": "ba97506b-2432-4977-a0eb-28ed0cf7cb07",
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
               "type": "EVENT",
-              "title": "AssignModeSwitchedToGroup"
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_bobby_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Bobby Willis"
+                },
+                {
+                  "name": "groupId",
+                  "example": "grp_4410"
+                }
+              ]
+            },
+            {
+              "id": "5379bc58-5c30-4e35-b35e-e81beaf1245d",
+              "type": "EVENT",
+              "title": "AssignFlowOpened",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_bobby_1\"]"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                }
+              ]
             }
           ],
-          "title": "Confirm assignment by Group",
-          "examples": [
-            {
-              "project_id": "3F",
-              "signal_ids": [
-                "sig_bobby_1"
-              ],
-              "assign_mode": "Group"
-            }
-          ]
+          "title": "Switching to By Group keeps the same signals selected"
         }
       ]
     }
   },
-  "hash": "3iub1k"
+  "hash": "1fd0kmi",
+  "timestamp": 1798648728944,
+  "userId": null
 }

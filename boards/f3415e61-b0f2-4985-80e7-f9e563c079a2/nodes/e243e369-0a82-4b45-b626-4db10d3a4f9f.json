@@ -57,12 +57,13 @@
       }
     ],
     "linkedTo": null,
+    "description": "To-do list for Delete Rules For Deleted Project. A rule appears when its project is deleted and leaves as soon as Sender Rule Deleted is recorded for its ruleId. A rule that was already deleted or replaced before the project was deleted never appears.",
     "listElement": true,
     "changedAttributes": [
-      "meta.fields"
+      "meta.description"
     ]
   },
-  "hash": "v1nh7e",
-  "timestamp": 1798593670450,
+  "hash": "1roo730",
+  "timestamp": 1798648728944,
   "userId": null
 }

@@ -40,7 +40,32 @@
             {
               "id": "5b9e55a7-a1b7-47ce-a88f-db2624073662",
               "type": "EVENT",
-              "title": "ProjectCreated"
+              "title": "ProjectCreated",
+              "fields": [
+                {
+                  "name": "projectId",
+                  "example": "1W"
+                },
+                {
+                  "name": "name",
+                  "example": "Work"
+                }
+              ]
+            },
+            {
+              "id": "5b9e55a7-a1b7-47ce-a88f-db2624073662",
+              "type": "EVENT",
+              "title": "ProjectCreated",
+              "fields": [
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                },
+                {
+                  "name": "name",
+                  "example": "Mum"
+                }
+              ]
             }
           ],
           "title": "View remaining project slots",
@@ -179,7 +204,7 @@
       ]
     }
   },
-  "hash": "vqls4r",
-  "timestamp": 1798593251405,
+  "hash": "1aphcpu",
+  "timestamp": 1798648728944,
   "userId": null
 }
