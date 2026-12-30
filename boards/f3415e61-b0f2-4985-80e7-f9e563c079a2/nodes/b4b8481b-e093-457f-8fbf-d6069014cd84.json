@@ -1,0 +1,20 @@
+{
+  "id": "b4b8481b-e093-457f-8fbf-d6069014cd84",
+  "type": "sticky_note",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "parentId": "8d1e7552-7809-428a-beb2-2594fa60d8e7",
+  "data": {
+    "title": "Contact Renamed"
+  },
+  "meta": {
+    "type": "EVENT",
+    "title": "Contact Renamed",
+    "linkedTo": null
+  },
+  "hash": "cjqzw8",
+  "timestamp": 1798659838544,
+  "userId": null
+}
