@@ -1,0 +1,43 @@
+{
+  "id": "e98b8882-6c7a-4a8c-baa8-da001b167185",
+  "type": "html_screen",
+  "parentId": "8d1e7552-7809-428a-beb2-2594fa60d8e7",
+  "data": {
+    "title": "Split Contact"
+  },
+  "meta": {
+    "type": "HTML_SCREEN",
+    "pages": [
+      "<div style=\"min-height:100vh;background:#f4f5f7;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;padding:32px\"><div style=\"max-width:480px;margin:0 auto;background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:28px\"><div style=\"font-size:20px;font-weight:700;color:#111827;margin-bottom:6px\">Split Mike</div><div style=\"font-size:13px;color:#6b7280;margin-bottom:18px\">Tick what belongs to a different person.</div><div style=\"border:1px solid #e5e7eb;border-radius:8px;padding:11px 14px;font-size:14px;margin-bottom:8px\">☐ +447700900111</div><div style=\"border:2px solid #2563eb;border-radius:8px;padding:11px 14px;font-size:14px;margin-bottom:18px\">☑ mike@example.com</div><div style=\"font-size:11px;font-weight:700;color:#6b7280;margin-bottom:6px\">NEW CONTACT'S NAME</div><div style=\"border:1px solid #e5e7eb;border-radius:8px;padding:10px 12px;font-size:14px;margin-bottom:14px\">Mike (work)</div><div style=\"font-size:12px;color:#6b7280;margin-bottom:20px\">Mike keeps his current rule. The new contact starts without one.</div><div style=\"display:flex;gap:10px\"><div style=\"flex:1;text-align:center;border:1px solid #e5e7eb;border-radius:8px;padding:11px 0;font-size:14px;font-weight:600\">Cancel</div><div style=\"flex:1;text-align:center;background:#111827;color:#fff;border-radius:8px;padding:11px 0;font-size:14px;font-weight:700\">Split</div></div></div></div>"
+    ],
+    "title": "Split Contact",
+    "fields": [
+      {
+        "name": "contactId",
+        "type": "UUID",
+        "example": "contact_mike",
+        "mapping": "ContactsView.contactId",
+        "cardinality": "Single"
+      },
+      {
+        "name": "identifiers",
+        "type": "String",
+        "example": "[\"mike@example.com\"]",
+        "mapping": "user-selected from ContactsView.identifiers",
+        "cardinality": "List"
+      },
+      {
+        "name": "newName",
+        "type": "String",
+        "example": "Mike (work)",
+        "mapping": "user-entered",
+        "cardinality": "Single"
+      }
+    ],
+    "linkedTo": null,
+    "backgroundColor": "#ffffff"
+  },
+  "hash": "xkly9g",
+  "timestamp": 1798653099962,
+  "userId": null
+}

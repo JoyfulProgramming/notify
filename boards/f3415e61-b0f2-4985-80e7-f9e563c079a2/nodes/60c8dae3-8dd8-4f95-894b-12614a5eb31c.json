@@ -1,0 +1,51 @@
+{
+  "id": "60c8dae3-8dd8-4f95-894b-12614a5eb31c",
+  "type": "sticky_note",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "parentId": "8d1e7552-7809-428a-beb2-2594fa60d8e7",
+  "data": {
+    "title": "MergeContacts"
+  },
+  "meta": {
+    "type": "COMMAND",
+    "title": "MergeContacts",
+    "fields": [
+      {
+        "name": "survivingContactId",
+        "type": "UUID",
+        "example": "contact_mike",
+        "mapping": "SimilarContactsView.contactId, the contact to keep",
+        "cardinality": "Single"
+      },
+      {
+        "name": "mergedContactIds",
+        "type": "UUID",
+        "example": "[\"contact_mike_email\"]",
+        "mapping": "SimilarContactsView.contactId for every other ticked contact",
+        "cardinality": "List"
+      },
+      {
+        "name": "name",
+        "type": "String",
+        "example": "Mike",
+        "mapping": "user-entered, starts as the kept contact's name",
+        "cardinality": "Single"
+      },
+      {
+        "name": "projectId",
+        "type": "String",
+        "example": "2M",
+        "mapping": "user-selected from SimilarContactsView.ruleProjectId; required when the contacts have rules for different projects",
+        "optional": true,
+        "cardinality": "Single"
+      }
+    ],
+    "linkedTo": null
+  },
+  "hash": "avom1i",
+  "timestamp": 1798653097244,
+  "userId": null
+}

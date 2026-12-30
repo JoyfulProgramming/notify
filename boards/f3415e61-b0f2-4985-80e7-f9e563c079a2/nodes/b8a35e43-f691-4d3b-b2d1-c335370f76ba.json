@@ -1,0 +1,43 @@
+{
+  "id": "b8a35e43-f691-4d3b-b2d1-c335370f76ba",
+  "type": "sticky_note",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "parentId": "8d1e7552-7809-428a-beb2-2594fa60d8e7",
+  "data": {
+    "title": "CreateContact"
+  },
+  "meta": {
+    "type": "COMMAND",
+    "title": "CreateContact",
+    "fields": [
+      {
+        "name": "identifier",
+        "type": "String",
+        "example": "+447700900111",
+        "mapping": "Unknown Senders.senderIdentifier",
+        "cardinality": "Single"
+      },
+      {
+        "name": "identifierType",
+        "type": "String",
+        "example": "phone",
+        "mapping": "Unknown Senders.identifierType",
+        "cardinality": "Single"
+      },
+      {
+        "name": "name",
+        "type": "String",
+        "example": "Mike",
+        "mapping": "Unknown Senders.sender",
+        "cardinality": "Single"
+      }
+    ],
+    "linkedTo": null
+  },
+  "hash": "oxmj4s",
+  "timestamp": 1798653096340,
+  "userId": null
+}

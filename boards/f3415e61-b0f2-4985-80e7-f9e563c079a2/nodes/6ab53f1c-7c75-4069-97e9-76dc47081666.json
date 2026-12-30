@@ -1,0 +1,57 @@
+{
+  "id": "6ab53f1c-7c75-4069-97e9-76dc47081666",
+  "type": "html_screen",
+  "parentId": "8d1e7552-7809-428a-beb2-2594fa60d8e7",
+  "data": {
+    "title": "Similar Contacts"
+  },
+  "meta": {
+    "type": "HTML_SCREEN",
+    "pages": [
+      "<div style=\"min-height:100vh;background:#f4f5f7;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;padding:32px\"><div style=\"max-width:480px;margin:0 auto;background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:28px\"><div style=\"font-size:20px;font-weight:700;color:#111827;margin-bottom:6px\">Similar contacts</div><div style=\"font-size:13px;color:#6b7280;margin-bottom:20px\">These contacts have the same or similar names. Tick the ones that are the same person.</div><div style=\"border:1px solid #e5e7eb;border-radius:8px;padding:14px\"><div style=\"display:flex;gap:10px;align-items:center;margin-bottom:12px\"><span style=\"color:#2563eb;font-size:16px\">☑</span><div style=\"flex:1\"><div style=\"font-size:14px;font-weight:600;color:#111827\">Mike</div><div style=\"font-size:12px;color:#6b7280\">+447700900111</div></div><span style=\"font-size:12px;font-weight:700;color:#374151\">2M</span></div><div style=\"display:flex;gap:10px;align-items:center;margin-bottom:14px\"><span style=\"color:#2563eb;font-size:16px\">☑</span><div style=\"flex:1\"><div style=\"font-size:14px;font-weight:600;color:#111827\">Mike Jones</div><div style=\"font-size:12px;color:#6b7280\">mike@example.com</div></div><span style=\"font-size:12px;font-weight:700;color:#374151\">1W</span></div><div style=\"text-align:center;background:#111827;color:#fff;border-radius:8px;padding:11px 0;font-size:14px;font-weight:700\">Merge 2 contacts</div></div></div></div>"
+    ],
+    "title": "Similar Contacts",
+    "fields": [
+      {
+        "name": "matchId",
+        "type": "String",
+        "example": "match_mike",
+        "mapping": "SimilarContactsView.matchId",
+        "cardinality": "Single"
+      },
+      {
+        "name": "contactId",
+        "type": "UUID",
+        "example": "contact_mike",
+        "mapping": "SimilarContactsView.contactId",
+        "cardinality": "Single"
+      },
+      {
+        "name": "name",
+        "type": "String",
+        "example": "Mike",
+        "mapping": "SimilarContactsView.name",
+        "cardinality": "Single"
+      },
+      {
+        "name": "identifiers",
+        "type": "String",
+        "example": "[\"+447700900111\"]",
+        "mapping": "SimilarContactsView.identifiers",
+        "cardinality": "List"
+      },
+      {
+        "name": "ruleProjectId",
+        "type": "String",
+        "example": "2M",
+        "mapping": "SimilarContactsView.ruleProjectId",
+        "cardinality": "Single"
+      }
+    ],
+    "linkedTo": null,
+    "backgroundColor": "#ffffff"
+  },
+  "hash": "u2j5p3",
+  "timestamp": 1798653099310,
+  "userId": null
+}

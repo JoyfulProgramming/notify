@@ -1,0 +1,43 @@
+{
+  "id": "41bdb633-1991-4f6e-89cd-7db1d2c5524f",
+  "type": "sticky_note",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "parentId": "8d1e7552-7809-428a-beb2-2594fa60d8e7",
+  "data": {
+    "title": "SplitContact"
+  },
+  "meta": {
+    "type": "COMMAND",
+    "title": "SplitContact",
+    "fields": [
+      {
+        "name": "contactId",
+        "type": "UUID",
+        "example": "contact_mike",
+        "mapping": "ContactsView.contactId",
+        "cardinality": "Single"
+      },
+      {
+        "name": "identifiers",
+        "type": "String",
+        "example": "[\"mike@example.com\"]",
+        "mapping": "user-selected from ContactsView.identifiers",
+        "cardinality": "List"
+      },
+      {
+        "name": "newName",
+        "type": "String",
+        "example": "Mike (work)",
+        "mapping": "user-entered",
+        "cardinality": "Single"
+      }
+    ],
+    "linkedTo": null
+  },
+  "hash": "17nylkv",
+  "timestamp": 1798653098200,
+  "userId": null
+}

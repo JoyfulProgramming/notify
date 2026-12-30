@@ -1,0 +1,60 @@
+{
+  "id": "60d2137f-cf76-4c1c-8ee6-9eef798fb098",
+  "type": "sticky_note",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "parentId": "8d1e7552-7809-428a-beb2-2594fa60d8e7",
+  "data": {
+    "title": "Contact Split"
+  },
+  "meta": {
+    "type": "EVENT",
+    "title": "Contact Split",
+    "fields": [
+      {
+        "name": "contactId",
+        "type": "UUID",
+        "example": "contact_mike",
+        "mapping": "SplitContact.contactId",
+        "cardinality": "Single",
+        "idAttribute": true
+      },
+      {
+        "name": "newContactId",
+        "type": "UUID",
+        "example": "contact_mike_work",
+        "mapping": "derived:uuid4()",
+        "generated": true,
+        "cardinality": "Single"
+      },
+      {
+        "name": "identifiers",
+        "type": "String",
+        "example": "[\"mike@example.com\"]",
+        "mapping": "SplitContact.identifiers",
+        "cardinality": "List"
+      },
+      {
+        "name": "newName",
+        "type": "String",
+        "example": "Mike (work)",
+        "mapping": "SplitContact.newName",
+        "cardinality": "Single"
+      },
+      {
+        "name": "splitAt",
+        "type": "DateTime",
+        "example": "2026-09-01T11:00:00Z",
+        "mapping": "derived:now()",
+        "generated": true,
+        "cardinality": "Single"
+      }
+    ],
+    "linkedTo": null
+  },
+  "hash": "aohg4q",
+  "timestamp": 1798653098406,
+  "userId": null
+}

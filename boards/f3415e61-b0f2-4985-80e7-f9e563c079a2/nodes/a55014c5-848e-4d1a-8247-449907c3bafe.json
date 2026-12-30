@@ -1,0 +1,59 @@
+{
+  "id": "a55014c5-848e-4d1a-8247-449907c3bafe",
+  "type": "sticky_note",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "parentId": "8d1e7552-7809-428a-beb2-2594fa60d8e7",
+  "data": {
+    "title": "SimilarContactsView"
+  },
+  "meta": {
+    "type": "READMODEL",
+    "title": "SimilarContactsView",
+    "fields": [
+      {
+        "name": "matchId",
+        "type": "String",
+        "example": "match_mike",
+        "mapping": "derived:one ID per set of contacts with the same or similar names",
+        "cardinality": "Single",
+        "idAttribute": true
+      },
+      {
+        "name": "contactId",
+        "type": "UUID",
+        "example": "contact_mike",
+        "mapping": "Contact Created.contactId, or Contact Split.newContactId",
+        "cardinality": "Single"
+      },
+      {
+        "name": "name",
+        "type": "String",
+        "example": "Mike",
+        "mapping": "latest:Contact Created.name, Contacts Merged.name or Contact Split.newName for this contact",
+        "cardinality": "Single"
+      },
+      {
+        "name": "identifiers",
+        "type": "String",
+        "example": "[\"+447700900111\"]",
+        "mapping": "derived:same as ContactsView.identifiers",
+        "cardinality": "List"
+      },
+      {
+        "name": "ruleProjectId",
+        "type": "String",
+        "example": "2M",
+        "mapping": "Sender Rule Created.projectId for this contact's current rule, removed by Sender Rule Deleted; empty if there is no rule",
+        "optional": true,
+        "cardinality": "Single"
+      }
+    ],
+    "linkedTo": null
+  },
+  "hash": "1xrzyhk",
+  "timestamp": 1798653097027,
+  "userId": null
+}
