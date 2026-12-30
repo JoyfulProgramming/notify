@@ -19,7 +19,6 @@
         "example": "2M",
         "mapping": "DeleteProject.projectId",
         "generated": false,
-        "subfields": [],
         "cardinality": "Single"
       },
       {
@@ -28,7 +27,6 @@
         "example": "2M",
         "mapping": "ProjectDetailView.shorthand",
         "generated": false,
-        "subfields": [],
         "cardinality": "Single"
       },
       {
@@ -37,7 +35,6 @@
         "example": "Mum",
         "mapping": "ProjectDetailView.name",
         "generated": false,
-        "subfields": [],
         "cardinality": "Single"
       },
       {
@@ -46,7 +43,6 @@
         "example": "2026-08-30T09:00:00Z",
         "mapping": "derived:now()",
         "generated": true,
-        "subfields": [],
         "cardinality": "Single"
       }
     ],
@@ -55,9 +51,12 @@
     "linkedTo": "fafc2953-273b-41d1-9117-eec6b3a441d8",
     "listElement": false,
     "todoListElement": false,
-    "createsAggregate": false
+    "createsAggregate": false,
+    "changedAttributes": [
+      "meta.fields"
+    ]
   },
-  "hash": "1vvujyh",
-  "timestamp": 1798593255352,
-  "userId": "65dd089f-4c31-4a78-bc8c-1d923d44e2bb"
+  "hash": "6uf2fd",
+  "timestamp": 1798653318316,
+  "userId": null
 }

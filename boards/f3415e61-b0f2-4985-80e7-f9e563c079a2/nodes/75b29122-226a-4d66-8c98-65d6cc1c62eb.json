@@ -25,7 +25,23 @@
         "name": "sender",
         "type": "String",
         "example": "Mike",
-        "mapping": "webhook:sender_name",
+        "mapping": "webhook:sender_name — display name only, not unique; never used to match rules",
+        "generated": false,
+        "cardinality": "Single"
+      },
+      {
+        "name": "senderIdentifier",
+        "type": "String",
+        "example": "+447700900111",
+        "mapping": "webhook:sender_identifier — what uniquely identifies the sender in the source app: a phone number, email address or username. Usernames include their workspace, because they are only unique within it",
+        "generated": false,
+        "cardinality": "Single"
+      },
+      {
+        "name": "identifierType",
+        "type": "String",
+        "example": "phone",
+        "mapping": "webhook:sender_identifier_type — 'phone', 'email' or 'username'",
         "generated": false,
         "cardinality": "Single"
       },
@@ -73,10 +89,10 @@
     "version": 6,
     "linkedTo": "bafd390d-44b7-4754-8fdf-957c641774cd",
     "changedAttributes": [
-      "meta.linkedTo"
+      "meta.fields"
     ]
   },
-  "hash": "d6pera",
-  "timestamp": 1798653131464,
+  "hash": "gwcdqi",
+  "timestamp": 1798653318316,
   "userId": null
 }

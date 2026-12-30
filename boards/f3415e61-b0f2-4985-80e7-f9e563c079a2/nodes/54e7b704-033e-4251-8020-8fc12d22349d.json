@@ -18,7 +18,6 @@
         "type": "String",
         "example": "[\"sig_18f2\",\"sig_9a01\"]",
         "mapping": "derived:AssignSignalsToProject.signalIds plus every other active signal from the same contacts; archived signals are never included. In a merge: every active signal of the merged contact not already in the chosen project",
-        "subfields": [],
         "cardinality": "List"
       },
       {
@@ -26,7 +25,6 @@
         "type": "String",
         "example": "Contact",
         "mapping": "AssignSignalsToProject.assignMode",
-        "subfields": [],
         "cardinality": "Single"
       },
       {
@@ -34,7 +32,6 @@
         "type": "String",
         "example": "2M",
         "mapping": "AssignSignalsToProject.projectId",
-        "subfields": [],
         "cardinality": "Single"
       },
       {
@@ -42,7 +39,6 @@
         "type": "DateTime",
         "example": "2026-08-29T00:05:00Z",
         "mapping": "derived:server clock at handling time",
-        "subfields": [],
         "cardinality": "Single"
       },
       {
@@ -50,7 +46,6 @@
         "type": "String",
         "example": "user",
         "mapping": "session:currentUserId",
-        "subfields": [],
         "cardinality": "Single"
       }
     ],
@@ -58,9 +53,12 @@
     "linkedTo": "08281ae3-97b1-4d8e-966a-eac634d814df",
     "listElement": false,
     "todoListElement": false,
-    "createsAggregate": false
+    "createsAggregate": false,
+    "changedAttributes": [
+      "meta.fields"
+    ]
   },
-  "hash": "1unqq71",
-  "timestamp": 1798653305814,
-  "userId": "65dd089f-4c31-4a78-bc8c-1d923d44e2bb"
+  "hash": "1tfh0t4",
+  "timestamp": 1798653318316,
+  "userId": null
 }

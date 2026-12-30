@@ -17,7 +17,7 @@
         "name": "signalIds",
         "type": "String",
         "example": "[\"sig_18f2\",\"sig_9a01\"]",
-        "mapping": "AssignSignalsToProject.signalIds",
+        "mapping": "derived:AssignSignalsToProject.signalIds plus every other active signal from the same contacts; archived signals are never included. In a merge: every active signal of the merged contact not already in the chosen project",
         "cardinality": "List"
       },
       {
@@ -51,10 +51,10 @@
     ],
     "linkedTo": "08281ae3-97b1-4d8e-966a-eac634d814df",
     "changedAttributes": [
-      "meta.linkedTo"
+      "meta.fields"
     ]
   },
-  "hash": "sawnr6",
-  "timestamp": 1798653136884,
+  "hash": "gj15dn",
+  "timestamp": 1798653318316,
   "userId": null
 }

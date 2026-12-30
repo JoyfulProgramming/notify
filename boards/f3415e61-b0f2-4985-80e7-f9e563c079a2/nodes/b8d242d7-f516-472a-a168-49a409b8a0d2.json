@@ -39,7 +39,6 @@
         "mapping": "CreateSenderRule.groupId — Group rules only; empty for a Contact rule",
         "optional": true,
         "generated": false,
-        "subfields": [],
         "cardinality": "Single"
       },
       {
@@ -75,9 +74,12 @@
     "linkedTo": "49affe6d-66d2-4b4e-b95d-30bae3ebcd20",
     "listElement": false,
     "todoListElement": false,
-    "createsAggregate": false
+    "createsAggregate": false,
+    "changedAttributes": [
+      "meta.fields"
+    ]
   },
-  "hash": "1q1jn5p",
-  "timestamp": 1798653305814,
-  "userId": "65dd089f-4c31-4a78-bc8c-1d923d44e2bb"
+  "hash": "pqx1p4",
+  "timestamp": 1798653318316,
+  "userId": null
 }

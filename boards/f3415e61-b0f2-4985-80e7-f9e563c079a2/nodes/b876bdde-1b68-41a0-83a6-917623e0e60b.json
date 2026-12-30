@@ -22,10 +22,10 @@
         "cardinality": "Single"
       },
       {
-        "name": "senderId",
+        "name": "contactId",
         "type": "String",
-        "example": "Mike",
-        "mapping": "DeleteSenderRule.senderId — Contact rules only; empty for a Group rule; when replaced, the old rule's senderId",
+        "example": "contact_mike",
+        "mapping": "DeleteSenderRule.contactId — Contact rules only; empty for a Group rule; when replaced, the old rule's contactId",
         "optional": true,
         "generated": false,
         "cardinality": "Single"
@@ -51,7 +51,7 @@
         "name": "reason",
         "type": "String",
         "example": "project_deleted",
-        "mapping": "derived:'project_deleted' when its project was deleted, 'replaced' when a new rule took over",
+        "mapping": "derived:'project_deleted' when its project was deleted, 'replaced' when a new rule took over, 'merged' when its contact was merged and another project was chosen",
         "generated": true,
         "cardinality": "Single"
       },
@@ -66,10 +66,10 @@
     ],
     "linkedTo": "7dc6497e-e611-4781-9cc0-e2ca27bff43b",
     "changedAttributes": [
-      "meta.linkedTo"
+      "meta.fields"
     ]
   },
-  "hash": "1a6d4j2",
-  "timestamp": 1798653134491,
+  "hash": "1xvgnxh",
+  "timestamp": 1798653318316,
   "userId": null
 }
