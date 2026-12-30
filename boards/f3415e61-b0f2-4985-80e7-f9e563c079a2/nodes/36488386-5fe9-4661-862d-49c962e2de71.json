@@ -2,12 +2,12 @@
   "id": "36488386-5fe9-4661-862d-49c962e2de71",
   "type": "sticky_note",
   "position": {
-    "x": 0,
-    "y": 0
+    "x": 545,
+    "y": 807
   },
   "parentId": "478317dc-e862-431a-bf09-41e79a63eefb",
   "data": {
-    "title": "ContactsView"
+    "linkedTo": "d2471e70-0751-43f6-83f3-0552124ca0e8"
   },
   "meta": {
     "type": "READMODEL",
@@ -18,6 +18,7 @@
         "type": "UUID",
         "example": "contact_mike",
         "mapping": "Contact Created.contactId, or Contact Split.newContactId",
+        "subfields": [],
         "cardinality": "Single",
         "idAttribute": true
       },
@@ -26,6 +27,7 @@
         "type": "String",
         "example": "Mike",
         "mapping": "latest:Contact Created.name, Contacts Merged.name or Contact Split.newName for this contact",
+        "subfields": [],
         "cardinality": "Single"
       },
       {
@@ -33,16 +35,29 @@
         "type": "String",
         "example": "[\"+447700900111\",\"mike@example.com\"]",
         "mapping": "derived:Contact Created.identifier, plus Contacts Merged.identifiers, minus Contact Split.identifiers moved to another contact",
+        "subfields": [],
         "cardinality": "List"
+      },
+      {
+        "name": "ruleProjectId",
+        "type": "String",
+        "example": "2M",
+        "mapping": "Sender Rule Created.projectId for this contact's current rule, removed by Sender Rule Deleted; empty if there is no rule",
+        "optional": true,
+        "generated": false,
+        "subfields": [],
+        "cardinality": "Single"
       }
     ],
+    "context": "INTERNAL",
+    "version": 2,
     "linkedTo": "d2471e70-0751-43f6-83f3-0552124ca0e8",
-    "description": "One row per contact, listing all its identifiers. Each identifier belongs to exactly one contact. A merged contact disappears and its identifiers move to the contact that was kept.",
-    "changedAttributes": [
-      "meta.linkedTo"
-    ]
+    "description": "One row per contact, listing all its identifiers. Each identifier belongs to exactly one contact. A merged contact disappears and its identifiers move to the contact that was kept. Sorted alphabetically by name, ignoring capitals, so similar names sit next to each other.",
+    "listElement": false,
+    "todoListElement": false,
+    "createsAggregate": false
   },
-  "hash": "ixuv4h",
-  "timestamp": 1798653320088,
-  "userId": null
+  "hash": "fqx463",
+  "timestamp": 1798654794851,
+  "userId": "65dd089f-4c31-4a78-bc8c-1d923d44e2bb"
 }
