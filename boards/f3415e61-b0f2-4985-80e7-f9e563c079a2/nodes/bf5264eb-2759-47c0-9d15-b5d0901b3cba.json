@@ -93,7 +93,7 @@
               "rule_name": "Mike",
               "rule_contact_id": "contact_mike",
               "rule_assign_mode": "Contact",
-              "future_impact_statement": "Future messages from Mike will not be assigned to this project"
+              "future_impact_statement": "Future direct messages from Mike will not be assigned to this project"
             },
             {
               "rule_name": "Mum's Chat",
@@ -190,14 +190,14 @@
               "rule_name": "Kathleen",
               "rule_contact_id": "contact_kathleen",
               "rule_assign_mode": "Contact",
-              "future_impact_statement": "Future messages from Kathleen will not be assigned to this project"
+              "future_impact_statement": "Future direct messages from Kathleen will not be assigned to this project"
             }
           ]
         }
       ]
     }
   },
-  "hash": "xscxrg",
-  "timestamp": 1798653301310,
+  "hash": "1db2zsc",
+  "timestamp": 1798674776444,
   "userId": null
 }

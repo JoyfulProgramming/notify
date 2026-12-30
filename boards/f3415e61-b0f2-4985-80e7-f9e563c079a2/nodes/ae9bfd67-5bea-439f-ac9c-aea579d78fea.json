@@ -44,6 +44,14 @@
         "mapping": "Rules Pending Deletion.projectId",
         "generated": false,
         "cardinality": "Single"
+      },
+      {
+        "name": "reason",
+        "type": "String",
+        "example": "project_deleted",
+        "mapping": "Rules Pending Deletion.reason",
+        "generated": false,
+        "cardinality": "Single"
       }
     ],
     "linkedTo": null,
@@ -51,7 +59,7 @@
       "meta.fields"
     ]
   },
-  "hash": "11c9h2t",
-  "timestamp": 1798653301310,
+  "hash": "1d74vmo",
+  "timestamp": 1798674776444,
   "userId": null
 }

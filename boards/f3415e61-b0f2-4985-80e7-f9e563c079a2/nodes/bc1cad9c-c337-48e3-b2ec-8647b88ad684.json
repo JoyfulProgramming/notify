@@ -197,11 +197,303 @@
             }
           ],
           "title": "Deleting a project's rules removes its group rules too"
+        },
+        {
+          "id": "1f35f81d-530c-443e-8fbb-8ee04dd8a10e",
+          "then": [
+            {
+              "id": "7dc6497e-e611-4781-9cc0-e2ca27bff43b",
+              "type": "EVENT",
+              "title": "Sender Rule Deleted",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mike"
+                },
+                {
+                  "name": "contactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                },
+                {
+                  "name": "reason",
+                  "example": "none_chosen"
+                }
+              ]
+            }
+          ],
+          "when": [
+            {
+              "id": "ae9bfd67-5bea-439f-ac9c-aea579d78fea",
+              "type": "COMMAND",
+              "title": "DeleteSenderRule",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mike"
+                },
+                {
+                  "name": "contactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                },
+                {
+                  "name": "reason",
+                  "example": "none_chosen"
+                }
+              ]
+            }
+          ],
+          "given": [
+            {
+              "id": "7ce2656a-652e-4a1d-856a-24dd771780f4",
+              "type": "EVENT",
+              "title": "Contact Created",
+              "fields": [
+                {
+                  "name": "contactId",
+                  "example": "contact_mike"
+                },
+                {
+                  "name": "identifier",
+                  "example": "+447700900111"
+                },
+                {
+                  "name": "identifierType",
+                  "example": "phone"
+                },
+                {
+                  "name": "name",
+                  "example": "Mike"
+                }
+              ]
+            },
+            {
+              "id": "49affe6d-66d2-4b4e-b95d-30bae3ebcd20",
+              "type": "EVENT",
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mike"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "2M"
+                },
+                {
+                  "name": "contactId",
+                  "example": "contact_mike"
+                }
+              ]
+            },
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_mike_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Mike"
+                },
+                {
+                  "name": "senderIdentifier",
+                  "example": "+447700900111"
+                }
+              ]
+            },
+            {
+              "id": "08281ae3-97b1-4d8e-966a-eac634d814df",
+              "type": "EVENT",
+              "title": "Signals Assigned To Project",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_mike_1\"]"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "unassigned"
+                },
+                {
+                  "name": "assignedBy",
+                  "example": "user"
+                }
+              ]
+            }
+          ],
+          "title": "Choosing None for a contact deletes that contact's rule"
+        },
+        {
+          "id": "9cffbf3b-f818-4c5b-8e3b-11cca8c8bab8",
+          "then": [
+            {
+              "id": "7dc6497e-e611-4781-9cc0-e2ca27bff43b",
+              "type": "EVENT",
+              "title": "Sender Rule Deleted",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mums_chat"
+                },
+                {
+                  "name": "groupId",
+                  "example": "grp_8821"
+                },
+                {
+                  "name": "projectId",
+                  "example": "3F"
+                },
+                {
+                  "name": "reason",
+                  "example": "none_chosen"
+                }
+              ]
+            }
+          ],
+          "when": [
+            {
+              "id": "ae9bfd67-5bea-439f-ac9c-aea579d78fea",
+              "type": "COMMAND",
+              "title": "DeleteSenderRule",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mums_chat"
+                },
+                {
+                  "name": "groupId",
+                  "example": "grp_8821"
+                },
+                {
+                  "name": "projectId",
+                  "example": "3F"
+                },
+                {
+                  "name": "reason",
+                  "example": "none_chosen"
+                }
+              ]
+            }
+          ],
+          "given": [
+            {
+              "id": "7ce2656a-652e-4a1d-856a-24dd771780f4",
+              "type": "EVENT",
+              "title": "Contact Created",
+              "fields": [
+                {
+                  "name": "contactId",
+                  "example": "contact_bobby"
+                },
+                {
+                  "name": "identifier",
+                  "example": "+447700900333"
+                },
+                {
+                  "name": "identifierType",
+                  "example": "phone"
+                },
+                {
+                  "name": "name",
+                  "example": "Bobby Willis"
+                }
+              ]
+            },
+            {
+              "id": "49affe6d-66d2-4b4e-b95d-30bae3ebcd20",
+              "type": "EVENT",
+              "title": "Sender Rule Created",
+              "fields": [
+                {
+                  "name": "ruleId",
+                  "example": "rule_mums_chat"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Group"
+                },
+                {
+                  "name": "projectId",
+                  "example": "3F"
+                },
+                {
+                  "name": "groupId",
+                  "example": "grp_8821"
+                }
+              ]
+            },
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_bobby_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Bobby Willis"
+                },
+                {
+                  "name": "senderIdentifier",
+                  "example": "+447700900333"
+                },
+                {
+                  "name": "groupId",
+                  "example": "grp_8821"
+                }
+              ]
+            },
+            {
+              "id": "dffaa071-c863-4469-bcb7-b6b2fffd84c5",
+              "type": "EVENT",
+              "title": "Signals Assigned To Project",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_bobby_1\"]"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Group"
+                },
+                {
+                  "name": "projectId",
+                  "example": "unassigned"
+                },
+                {
+                  "name": "assignedBy",
+                  "example": "user"
+                }
+              ]
+            }
+          ],
+          "title": "Choosing None for a group deletes that group's rule"
         }
       ]
     }
   },
-  "hash": "1d041fg",
-  "timestamp": 1798653301310,
+  "hash": "1gay507",
+  "timestamp": 1798674776444,
   "userId": null
 }

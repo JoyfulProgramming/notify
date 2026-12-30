@@ -36,13 +36,12 @@
       }
     ],
     "linkedTo": null,
-    "description": "Moves the selected signals and every other active signal from the same contacts to the chosen project, including signals in groups and from the contact's other identifiers. Archived signals are frozen: they keep the project they had when they were archived. Picking None assigns to 'unassigned' and creates a rule like any other, so future signals from that contact also go there.",
+    "description": "Moves the selected signals to the chosen project, plus every other active direct message from the same contacts, including from the contact's other identifiers. Messages the contact sent in groups stay put unless selected, because those follow the group's rule. Archived signals are frozen: they keep the project they had when they were archived. Picking None assigns to 'unassigned' and removes the contact's rule, so future direct messages from that contact go to 'unassigned'.",
     "changedAttributes": [
-      "meta.fields",
       "meta.description"
     ]
   },
-  "hash": "13tvns5",
-  "timestamp": 1798659843124,
+  "hash": "5gn3eq",
+  "timestamp": 1798674776444,
   "userId": null
 }

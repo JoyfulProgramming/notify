@@ -58,13 +58,13 @@
     ],
     "version": 0,
     "linkedTo": null,
-    "description": "Opened only by an assignment made by hand (Signals Assigned To Project, by Contact or by Group). Signal Captured and the contact events are used only to look up the contact or group of the assigned signals. There is one item per contact (Contact mode) or per group (Group mode), however many signals were selected. No item opens if that contact or group already has a rule for the same project; a rule for a different project does open one, so it can be replaced. The item closes when a rule for the chosen project is created, and deleting that rule later does not reopen it. Assignments made by the system (assignMode Default, when a project is deleted) never open an item.",
+    "description": "Opened only by an assignment made by hand (Signals Assigned To Project, by Contact or by Group). Signal Captured and the contact events are used only to look up the contact or group of the assigned signals. There is one item per contact (Contact mode) or per group (Group mode), however many signals were selected. No item opens if that contact or group already has a rule for the same project; a rule for a different project does open one, so it can be replaced. The item closes when a rule for the chosen project is created, and deleting that rule later does not reopen it. Assigning to 'unassigned' (None) never opens an item, because None removes the rule instead: see Rules Pending Deletion. Assignments made by the system (assignMode Default, when a project is deleted) never open an item.",
     "listElement": true,
     "changedAttributes": [
       "meta.description"
     ]
   },
-  "hash": "1zsx7y",
-  "timestamp": 1798659843124,
+  "hash": "s2xgww",
+  "timestamp": 1798674776444,
   "userId": null
 }

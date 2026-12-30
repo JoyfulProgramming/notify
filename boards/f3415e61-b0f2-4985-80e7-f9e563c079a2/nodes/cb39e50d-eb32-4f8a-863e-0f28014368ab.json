@@ -56,8 +56,8 @@
       {
         "name": "futureImpactStatement",
         "type": "String",
-        "example": "Future messages from Mike will not be assigned to this project",
-        "mapping": "derived:'Future messages ' + (ruleAssignMode=='Group' ? 'in ' : 'from ') + ruleName + ' will not be assigned to this project' — forward-tense only, no reference to past signals",
+        "example": "Future direct messages from Mike will not be assigned to this project",
+        "mapping": "derived:(ruleAssignMode=='Group' ? 'Future messages in ' : 'Future direct messages from ') + ruleName + ' will not be assigned to this project' — forward-tense only, no reference to past signals",
         "generated": true,
         "cardinality": "List"
       }
@@ -66,10 +66,10 @@
     "description": "Purely forward-looking. Says what stops happening going forward once this project is deleted — the project's active signals move to 'unassigned', while archived signals and delivered notifications stay exactly as they were. Lists only rules that currently point to this project: a rule is left out once Sender Rule Deleted is recorded for its ruleId, whether it was deleted or replaced.",
     "listElement": true,
     "changedAttributes": [
-      "meta.description"
+      "meta.fields"
     ]
   },
-  "hash": "wyg39h",
-  "timestamp": 1798659843124,
+  "hash": "1ld88nn",
+  "timestamp": 1798674776444,
   "userId": null
 }

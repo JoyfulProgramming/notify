@@ -44,13 +44,12 @@
       }
     ],
     "linkedTo": null,
-    "description": "Merges the ticked contacts into the one being kept. If their rules point to different projects the user must choose one. If only one project is involved, that project is used. The merged contact ends with one rule: other rules are deleted (reason: merged), and a rule is created for the kept contact if it does not already have the right one. Active signals move to that project; archived signals keep theirs. If no contact has a rule, no rule or assignment changes. Works for any two or more contacts ticked on the Contacts screen.",
+    "description": "Merges the ticked contacts into the one being kept. If their rules point to different projects the user must choose one. If only one project is involved, that project is used. The merged contact ends with one rule: other rules are deleted (reason: merged), and a rule is created for the kept contact if it does not already have the right one. Active direct messages move to that project; messages sent in groups and archived signals keep theirs. If no contact has a rule, no rule or assignment changes. Works for any two or more contacts ticked on the Contacts screen.",
     "changedAttributes": [
-      "meta.fields",
       "meta.description"
     ]
   },
-  "hash": "b1049c",
-  "timestamp": 1798655329726,
+  "hash": "1fn9vvg",
+  "timestamp": 1798674776444,
   "userId": null
 }

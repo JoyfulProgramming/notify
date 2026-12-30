@@ -17,7 +17,7 @@
         "name": "signalIds",
         "type": "String",
         "example": "[\"sig_18f2\",\"sig_9a01\"]",
-        "mapping": "derived:AssignSignalsToProject.signalIds plus every other active signal from the same contacts; archived signals are never included. In a merge: every active signal of the merged contact not already in the chosen project. For a deleted project: UnassignSignals.signalIds",
+        "mapping": "derived:AssignSignalsToProject.signalIds plus every other active direct message from the same contacts; archived signals are never included. In a merge: every active direct message of the merged contact not already in the chosen project. For a deleted project: UnassignSignals.signalIds",
         "cardinality": "List"
       },
       {
@@ -54,7 +54,7 @@
       "meta.fields"
     ]
   },
-  "hash": "c34idz",
-  "timestamp": 1798659843124,
+  "hash": "ixvz87",
+  "timestamp": 1798674776444,
   "userId": null
 }

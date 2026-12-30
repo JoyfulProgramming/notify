@@ -11,7 +11,15 @@
   },
   "meta": {
     "type": "AUTOMATION",
-    "title": "Delete Rules For Deleted Project"
+    "title": "Delete Rules No Longer Needed",
+    "linkedTo": null,
+    "description": "Deletes each rule listed in Rules Pending Deletion: rules whose project was deleted, and the rule of a contact or group the user assigned to None.",
+    "changedAttributes": [
+      "meta.title",
+      "meta.description"
+    ]
   },
-  "hash": "1brqo0v"
+  "hash": "d4w7ac",
+  "timestamp": 1798674776444,
+  "userId": null
 }

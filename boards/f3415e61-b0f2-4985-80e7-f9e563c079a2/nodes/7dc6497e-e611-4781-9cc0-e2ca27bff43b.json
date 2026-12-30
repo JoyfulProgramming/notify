@@ -49,7 +49,7 @@
         "name": "reason",
         "type": "String",
         "example": "project_deleted",
-        "mapping": "derived:'project_deleted' when its project was deleted, 'replaced' when a new rule took over, 'merged' when its contact was merged and another project was chosen",
+        "mapping": "DeleteSenderRule.reason: 'project_deleted' when its project was deleted, 'none_chosen' when the user assigned its contact or group to None; 'replaced' when a new rule took over; 'merged' when its contact was merged and another project was chosen",
         "generated": true,
         "cardinality": "Single"
       },
@@ -67,7 +67,7 @@
       "meta.fields"
     ]
   },
-  "hash": "1c570qo",
-  "timestamp": 1798653301310,
+  "hash": "v8qf4v",
+  "timestamp": 1798674776444,
   "userId": null
 }

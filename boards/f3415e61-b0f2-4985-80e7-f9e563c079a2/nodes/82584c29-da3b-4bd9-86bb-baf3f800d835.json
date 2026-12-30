@@ -352,7 +352,7 @@
               "fields": [
                 {
                   "name": "signalIds",
-                  "example": "[\"sig_mike_2\", \"sig_mike_3\"]"
+                  "example": "[\"sig_mike_2\", \"sig_mike_4\"]"
                 },
                 {
                   "name": "assignMode",
@@ -459,6 +459,25 @@
               "fields": [
                 {
                   "name": "signalId",
+                  "example": "sig_mike_4"
+                },
+                {
+                  "name": "sender",
+                  "example": "Mike"
+                },
+                {
+                  "name": "senderIdentifier",
+                  "example": "+447700900111"
+                }
+              ]
+            },
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
                   "example": "sig_mike_3"
                 },
                 {
@@ -482,7 +501,7 @@
               "fields": [
                 {
                   "name": "signalIds",
-                  "example": "[\"sig_mike_1\", \"sig_mike_2\", \"sig_mike_3\"]"
+                  "example": "[\"sig_mike_1\", \"sig_mike_2\", \"sig_mike_4\"]"
                 },
                 {
                   "name": "assignMode",
@@ -510,7 +529,7 @@
               ]
             }
           ],
-          "title": "Reassigning one message moves the contact's other active messages, but not archived ones"
+          "title": "Reassigning one direct message moves the contact's other active direct messages, but not group or archived ones"
         },
         {
           "id": "c5e339b0-55b2-4101-901f-7aafb995a911",
@@ -628,7 +647,7 @@
       ]
     }
   },
-  "hash": "1k6m4zd",
-  "timestamp": 1798659843124,
+  "hash": "tqbfr2",
+  "timestamp": 1798674776444,
   "userId": null
 }

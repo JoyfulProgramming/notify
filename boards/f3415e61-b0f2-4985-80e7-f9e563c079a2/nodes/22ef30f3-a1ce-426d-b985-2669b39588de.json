@@ -14,12 +14,12 @@
     "title": "Create Sender Rule",
     "version": 0,
     "linkedTo": null,
-    "description": "Creates one rule per item in Signals Awaiting Rule Creation. Contact mode creates a rule with contactId; Group mode creates a rule with groupId. A contact rule and a group rule can exist side by side. If that contact or group already has a rule for a different project, the new rule replaces it: the old rule is recorded as deleted (reason: replaced) and the new one is created.",
+    "description": "Creates one rule per item in Signals Awaiting Rule Creation. Contact mode creates a rule with contactId; Group mode creates a rule with groupId. A contact rule and a group rule can exist side by side, because one covers direct messages and the other covers messages sent in the group. Assigning to None never creates a rule. If that contact or group already has a rule for a different project, the new rule replaces it: the old rule is recorded as deleted (reason: replaced) and the new one is created.",
     "changedAttributes": [
       "meta.description"
     ]
   },
-  "hash": "1ijvt99",
-  "timestamp": 1798653301310,
+  "hash": "cut6x5",
+  "timestamp": 1798674776444,
   "userId": null
 }

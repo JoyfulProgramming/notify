@@ -51,19 +51,28 @@
         "name": "projectId",
         "type": "String",
         "example": "2M",
-        "mapping": "ProjectDeleted.projectId",
+        "mapping": "Sender Rule Created.projectId",
+        "generated": false,
+        "cardinality": "Single"
+      },
+      {
+        "name": "reason",
+        "type": "String",
+        "example": "project_deleted",
+        "mapping": "derived:'project_deleted' from ProjectDeleted, or 'none_chosen' when Signals Assigned To Project was made by hand with projectId 'unassigned'",
         "generated": false,
         "cardinality": "Single"
       }
     ],
     "linkedTo": null,
-    "description": "To-do list for Delete Rules For Deleted Project. A rule appears when its project is deleted and leaves as soon as Sender Rule Deleted is recorded for its ruleId. A rule that was already deleted or replaced before the project was deleted never appears.",
+    "description": "To-do list for Delete Rules No Longer Needed. A rule appears when its project is deleted, or when the user assigns its contact (By Contact) or its group (By Group) to None. Choosing None for a contact or group without a rule adds nothing. A rule leaves as soon as Sender Rule Deleted is recorded for its ruleId. A rule that was already deleted or replaced never appears.",
     "listElement": true,
     "changedAttributes": [
-      "meta.fields"
+      "meta.fields",
+      "meta.description"
     ]
   },
-  "hash": "f22vyb",
-  "timestamp": 1798653301310,
+  "hash": "1izjoqn",
+  "timestamp": 1798674776444,
   "userId": null
 }

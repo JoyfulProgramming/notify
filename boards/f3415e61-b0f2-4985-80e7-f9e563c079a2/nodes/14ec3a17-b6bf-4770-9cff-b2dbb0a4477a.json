@@ -72,7 +72,7 @@
               "fields": [
                 {
                   "name": "signalIds",
-                  "example": "[\"sig_bobby_1\", \"sig_rich_1\"]"
+                  "example": "[\"sig_bobby_1\", \"sig_rich_1\", \"sig_mike_3\"]"
                 },
                 {
                   "name": "assignMode",
@@ -307,7 +307,7 @@
               ]
             }
           ],
-          "title": "Assigning one group message moves the group's other active messages, except archived ones and people with their own rule"
+          "title": "Assigning one group message moves the group's other active messages, whoever sent them, but not archived ones"
         },
         {
           "id": "b761e680-cb8e-4652-a5a7-f1ea88f44ffc",
@@ -384,7 +384,7 @@
       ]
     }
   },
-  "hash": "1tp31ek",
-  "timestamp": 1798659843124,
+  "hash": "1lydbjh",
+  "timestamp": 1798674776444,
   "userId": null
 }

@@ -10,12 +10,12 @@
     "type": "AUTOMATION",
     "title": "Auto-Assign Signal",
     "linkedTo": null,
-    "description": "Fires for EVERY captured signal, with no exceptions — a signal is never left unassigned. Evaluates Sender Rules View using the order contact > group: a Contact rule matches on contactId (looked up in ContactsView from the senderIdentifier, never by name) and wins; otherwise a Group rule matches on groupId (never on group name). A Group rule only applies to messages sent in that group: being a member of the group is irrelevant, so the same person messaging directly or in another group does not match it; if a rule matches, assigns to that rule's project (which may itself be the 'unassigned' pseudo-project, e.g. an explicit exception rule). If no rule matches at all, defaults to 'unassigned'. Either way, exactly one AssignSignalToProject command always fires. A rule for one contact within one group is not supported yet. A signal from an unknown sender waits until Register New Contact has created the contact.",
+    "description": "Fires for EVERY captured signal, with no exceptions — a signal is never left unassigned. Which kind of rule applies depends only on where the message was sent, so contact rules and group rules never compete. Sent in a group: only that group's rule is checked, by groupId (never by name). The sender's contact rule is ignored, and being a member of a group is irrelevant. Direct message: only the sender's contact rule is checked, by contactId (looked up in ContactsView from the senderIdentifier, never by name). If the matching kind has no rule, the signal goes to 'unassigned'. Either way, exactly one AssignSignalToProject command always fires. Example: Mike's contact rule is Family and the Tennis Club group rule is Friends. Mike's messages in Tennis Club go to Friends; his direct messages go to Family. A direct message from an unknown sender waits until Register New Contact has created the contact.",
     "changedAttributes": [
       "meta.description"
     ]
   },
-  "hash": "j9ja3n",
-  "timestamp": 1798653301310,
+  "hash": "dqsne5",
+  "timestamp": 1798674776444,
   "userId": null
 }
