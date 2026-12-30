@@ -1,0 +1,20 @@
+{
+  "id": "54e7b704-033e-4251-8020-8fc12d22349d",
+  "type": "sticky_note",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "parentId": "478317dc-e862-431a-bf09-41e79a63eefb",
+  "data": {
+    "title": "Signals Assigned To Project"
+  },
+  "meta": {
+    "type": "EVENT",
+    "title": "Signals Assigned To Project",
+    "linkedTo": null
+  },
+  "hash": "161dq33",
+  "timestamp": 1798593225838,
+  "userId": null
+}
