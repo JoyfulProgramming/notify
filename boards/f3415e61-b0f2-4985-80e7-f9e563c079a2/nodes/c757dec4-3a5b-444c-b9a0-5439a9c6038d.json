@@ -1,0 +1,62 @@
+{
+  "id": "c757dec4-3a5b-444c-b9a0-5439a9c6038d",
+  "type": "sticky_note",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "parentId": "8d1e7552-7809-428a-beb2-2594fa60d8e7",
+  "data": {
+    "title": "Contacts Merged"
+  },
+  "meta": {
+    "type": "EVENT",
+    "title": "Contacts Merged",
+    "fields": [
+      {
+        "name": "survivingContactId",
+        "type": "UUID",
+        "example": "contact_mike",
+        "mapping": "MergeContacts.survivingContactId",
+        "cardinality": "Single",
+        "idAttribute": true
+      },
+      {
+        "name": "mergedContactIds",
+        "type": "UUID",
+        "example": "[\"contact_mike_email\"]",
+        "mapping": "MergeContacts.mergedContactIds",
+        "cardinality": "List"
+      },
+      {
+        "name": "name",
+        "type": "String",
+        "example": "Mike",
+        "mapping": "MergeContacts.name",
+        "cardinality": "Single"
+      },
+      {
+        "name": "identifiers",
+        "type": "String",
+        "example": "[\"+447700900111\",\"mike@example.com\"]",
+        "mapping": "derived:every identifier of the merged contacts",
+        "cardinality": "List"
+      },
+      {
+        "name": "mergedAt",
+        "type": "DateTime",
+        "example": "2026-09-01T10:00:00Z",
+        "mapping": "derived:now()",
+        "generated": true,
+        "cardinality": "Single"
+      }
+    ],
+    "linkedTo": "b2da2a56-aa74-47fe-a89e-735ba8602fe4",
+    "changedAttributes": [
+      "meta.linkedTo"
+    ]
+  },
+  "hash": "y458b",
+  "timestamp": 1798653132117,
+  "userId": null
+}

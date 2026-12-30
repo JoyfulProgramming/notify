@@ -12,9 +12,71 @@
   "meta": {
     "type": "EVENT",
     "title": "Signal Captured",
-    "linkedTo": null
+    "fields": [
+      {
+        "name": "signalId",
+        "type": "UUID",
+        "example": "sig_18f2",
+        "mapping": "derived:uuid4()",
+        "generated": true,
+        "cardinality": "Single"
+      },
+      {
+        "name": "sender",
+        "type": "String",
+        "example": "Mike",
+        "mapping": "webhook:sender_name",
+        "generated": false,
+        "cardinality": "Single"
+      },
+      {
+        "name": "sourceApp",
+        "type": "String",
+        "example": "WhatsApp",
+        "mapping": "webhook:source_app",
+        "generated": false,
+        "cardinality": "Single"
+      },
+      {
+        "name": "groupId",
+        "type": "String",
+        "example": "grp_8821",
+        "mapping": "webhook:group_id — the stable, unique identifier for this group; empty/absent for a direct message with no group. Two distinct groups can share the same display name, so this id — never the name — is what everything else keys on",
+        "generated": false,
+        "cardinality": "Single"
+      },
+      {
+        "name": "groupName",
+        "type": "String",
+        "example": "Mum's Chat",
+        "mapping": "webhook:group_name — the display name for groupId at the time of capture; not unique, and may drift over time. GroupsView tracks the latest name per groupId",
+        "generated": false,
+        "cardinality": "Single"
+      },
+      {
+        "name": "body",
+        "type": "String",
+        "example": "Can you call Mum later, she is not feeling great",
+        "mapping": "webhook:message_body",
+        "generated": false,
+        "cardinality": "Single"
+      },
+      {
+        "name": "receivedAt",
+        "type": "DateTime",
+        "example": "2026-08-29T00:02:00Z",
+        "mapping": "derived:now()",
+        "generated": true,
+        "cardinality": "Single"
+      }
+    ],
+    "version": 6,
+    "linkedTo": "bafd390d-44b7-4754-8fdf-957c641774cd",
+    "changedAttributes": [
+      "meta.linkedTo"
+    ]
   },
-  "hash": "13zyg5u",
-  "timestamp": 1798653131215,
+  "hash": "d6pera",
+  "timestamp": 1798653131464,
   "userId": null
 }
