@@ -1,0 +1,24 @@
+{
+  "id": "ccb620b9-8a5e-45d7-9d9e-da2f71d1921c",
+  "type": "drawing",
+  "position": {
+    "x": 1171,
+    "y": 140
+  },
+  "data": {
+    "kind": "rect",
+    "width": 470,
+    "height": 1940,
+    "stroke": "#9333ea",
+    "viewWidth": 470,
+    "viewHeight": 1940,
+    "strokeWidth": 10
+  },
+  "meta": {
+    "type": "DRAWING",
+    "linkedTo": null
+  },
+  "hash": "f2pfti",
+  "timestamp": 1798681304764,
+  "userId": null
+}
