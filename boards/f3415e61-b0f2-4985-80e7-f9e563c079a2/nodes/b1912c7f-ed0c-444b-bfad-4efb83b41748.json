@@ -27,9 +27,9 @@
               "id": "e1",
               "kind": "selection-changed",
               "refs": {
-                "page": 0,
+                "page": 1,
                 "field": "signalId",
-                "screen": "a1b2c3d4-0007-4000-8000-000000000007",
+                "screen": "42ebadc2-8129-4d96-b195-05e5d045c4e9",
                 "readModel": "80ea221d-95fc-432d-b04c-e32a7bd6c37c"
               },
               "title": "Selection changed",
@@ -112,6 +112,6 @@
     }
   },
   "hash": null,
-  "timestamp": 1798682374771,
+  "timestamp": 1798683679835,
   "userId": null
 }
