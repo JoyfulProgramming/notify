@@ -1,13 +1,13 @@
 {
-  "id": "edbffb1c-6f6e-4e64-8f38-899c4bc27526",
-  "source": "747560c5-ddb4-48cb-8426-9a4e752de0db",
+  "id": "1e2489e5-b2a1-48c5-9d6e-1b281a77d4e8",
+  "source": "a1b2c3d4-0009-4000-8000-000000000009",
   "target": "a21fd82d-cfe0-444b-b86b-8c9203e57492",
   "sourceHandle": "source-bottom",
   "targetHandle": "target-top",
   "style": {
-    "stroke": "#000000",
+    "stroke": "#7291aa",
     "opacity": 1,
-    "strokeColor": "#000000",
+    "strokeColor": "#7291aa",
     "strokeStyle": "normal",
     "strokeWidth": 4,
     "endStrokeCap": "arrow",
