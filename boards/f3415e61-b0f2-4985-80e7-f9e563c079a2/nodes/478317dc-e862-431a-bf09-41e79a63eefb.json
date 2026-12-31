@@ -392,13 +392,6 @@
           "nodeType": "SCENARIO"
         },
         {
-          "id": "7d90b0f9-deb9-49c6-951e-01c903003353-1b73c2eb-7dd1-482c-a6d3-8229b98e8d62",
-          "colId": "1b73c2eb-7dd1-482c-a6d3-8229b98e8d62",
-          "rowId": "7d90b0f9-deb9-49c6-951e-01c903003353",
-          "nodeId": "a1b2c3d4-0001-4000-8000-000000000001",
-          "nodeType": "HTML_SCREEN"
-        },
-        {
           "id": "72ee9374-4c38-472f-88e8-f35e8675f8a2-1b73c2eb-7dd1-482c-a6d3-8229b98e8d62",
           "colId": "1b73c2eb-7dd1-482c-a6d3-8229b98e8d62",
           "rowId": "72ee9374-4c38-472f-88e8-f35e8675f8a2",
@@ -806,6 +799,6 @@
     }
   },
   "hash": null,
-  "timestamp": 1798681406033,
+  "timestamp": 1798682152716,
   "userId": null
 }
