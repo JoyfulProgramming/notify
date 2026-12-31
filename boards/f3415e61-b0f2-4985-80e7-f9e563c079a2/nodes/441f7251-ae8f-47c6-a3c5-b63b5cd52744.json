@@ -1,0 +1,26 @@
+{
+  "id": "441f7251-ae8f-47c6-a3c5-b63b5cd52744",
+  "type": "drawing",
+  "position": {
+    "x": 1171,
+    "y": 20
+  },
+  "data": {
+    "kind": "text",
+    "label": "Interaction model is on this slice",
+    "width": 470,
+    "border": true,
+    "height": 90,
+    "stroke": "#9333ea",
+    "viewWidth": 470,
+    "viewHeight": 90,
+    "strokeWidth": 10
+  },
+  "meta": {
+    "type": "DRAWING",
+    "linkedTo": null
+  },
+  "hash": "f2pfti",
+  "timestamp": 1798681304872,
+  "userId": null
+}
