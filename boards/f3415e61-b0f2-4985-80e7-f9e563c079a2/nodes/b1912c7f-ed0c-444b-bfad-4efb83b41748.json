@@ -15,7 +15,103 @@
     "type": "SLICE_BORDER",
     "colId": "704dff2a-5588-48e1-b55f-2f0b25106f4b",
     "title": "AssignSignalsToProject (Group)",
-    "linkedTo": null
+    "linkedTo": null,
+    "interaction": {
+      "steps": [
+        {
+          "id": "s1",
+          "name": "Tick a message",
+          "phase": "pre",
+          "events": [
+            {
+              "id": "e1",
+              "kind": "selection-changed",
+              "refs": {
+                "page": 0,
+                "field": "signalId",
+                "screen": "a1b2c3d4-0007-4000-8000-000000000007",
+                "readModel": "80ea221d-95fc-432d-b04c-e32a7bd6c37c"
+              },
+              "title": "Selection changed",
+              "description": "The row is highlighted, the count shows 1 selected, and Archive and Assign become active. Nothing is saved."
+            }
+          ],
+          "command": {
+            "kind": "select-item",
+            "title": "Select item",
+            "description": "Tick Bobby Willis's message, which was sent in Wed/Sat Play."
+          }
+        },
+        {
+          "id": "s2",
+          "name": "Open the assign screen",
+          "phase": "pre",
+          "events": [
+            {
+              "id": "e1",
+              "kind": "navigated",
+              "refs": {
+                "page": 0,
+                "screen": "a1b2c3d4-0009-4000-8000-000000000009"
+              },
+              "title": "Navigated",
+              "fields": [
+                "signalIds"
+              ],
+              "description": "The assign screen opens on By Group, because every ticked message was sent in a group. By Contact is greyed out. No project is chosen, so Confirm Assignment is disabled."
+            }
+          ],
+          "command": {
+            "kind": "navigate",
+            "title": "Navigate",
+            "description": "Press Assign."
+          }
+        },
+        {
+          "id": "s3",
+          "name": "Choose the project",
+          "phase": "pre",
+          "events": [
+            {
+              "id": "e1",
+              "kind": "selection-changed",
+              "refs": {
+                "page": 1,
+                "field": "projectId",
+                "screen": "a1b2c3d4-0009-4000-8000-000000000009",
+                "readModel": "53707957-7c10-4306-9955-f4d3a4416193"
+              },
+              "title": "Selection changed",
+              "description": "3F Friends is highlighted with a tick, and Confirm Assignment becomes active. Nothing is saved until Confirm Assignment is pressed."
+            }
+          ],
+          "command": {
+            "kind": "select-item",
+            "title": "Select item",
+            "description": "Tap 3F Friends in the project list."
+          }
+        },
+        {
+          "id": "s4",
+          "name": "Return to the list",
+          "events": [
+            {
+              "id": "e1",
+              "kind": "navigated",
+              "refs": {
+                "page": 0,
+                "screen": "a1b2c3d4-000c-4000-8000-00000000000c"
+              },
+              "title": "Navigated",
+              "description": "Happens by itself once the assignment is saved. The signals list shows 3F on every active message in Wed/Sat Play, and nothing is ticked."
+            }
+          ]
+        }
+      ],
+      "version": 1
+    }
   },
-  "hash": "pogkii"
+  "hash": null,
+  "timestamp": 1798682374771,
+  "userId": null
 }
