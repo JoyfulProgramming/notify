@@ -15,7 +15,38 @@
     "type": "SLICE_BORDER",
     "colId": "0890d948-50eb-4bf3-a4d5-cfd509cf9af2",
     "title": "SignalsByContactView",
-    "linkedTo": null
+    "linkedTo": null,
+    "interaction": {
+      "steps": [
+        {
+          "id": "s1",
+          "name": "Open the assign screen",
+          "events": [
+            {
+              "id": "e1",
+              "kind": "navigated",
+              "refs": {
+                "page": 0,
+                "screen": "a1b2c3d4-0004-4000-8000-000000000004"
+              },
+              "title": "Navigated",
+              "fields": [
+                "signalIds"
+              ],
+              "description": "The By Contact assign screen opens, because the ticked messages include a direct message. If every ticked message had been sent in a group, the By Group assign screen would open instead."
+            }
+          ],
+          "command": {
+            "kind": "navigate",
+            "title": "Navigate",
+            "description": "With Mike's and Kathleen's direct messages ticked (page 2), press Assign. Assign is disabled when nothing is ticked."
+          }
+        }
+      ],
+      "version": 1
+    }
   },
-  "hash": "i7ed9e"
+  "hash": null,
+  "timestamp": 1798683671427,
+  "userId": null
 }
