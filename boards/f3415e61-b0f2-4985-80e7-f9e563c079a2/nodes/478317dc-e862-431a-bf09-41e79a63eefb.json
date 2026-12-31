@@ -448,13 +448,6 @@
           "nodeType": "READMODEL"
         },
         {
-          "id": "7d90b0f9-deb9-49c6-951e-01c903003353-5b8b9726-d8d1-4776-82be-de5806db3127",
-          "colId": "5b8b9726-d8d1-4776-82be-de5806db3127",
-          "rowId": "7d90b0f9-deb9-49c6-951e-01c903003353",
-          "nodeId": "3bcf8be9-72ae-4272-9321-03c3e5d8de01",
-          "nodeType": "HTML_SCREEN"
-        },
-        {
           "id": "128390f0-a930-4bff-b494-5128a62bd01d-de94ab02-f5d2-4b01-b14a-16a9434ce5e9",
           "colId": "de94ab02-f5d2-4b01-b14a-16a9434ce5e9",
           "rowId": "128390f0-a930-4bff-b494-5128a62bd01d",
@@ -824,6 +817,6 @@
     }
   },
   "hash": null,
-  "timestamp": 1798680403306,
+  "timestamp": 1798680451101,
   "userId": null
 }
