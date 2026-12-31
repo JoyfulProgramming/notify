@@ -24,7 +24,7 @@
         "name": "assignMode",
         "type": "String",
         "example": "Group",
-        "mapping": "session:assignMode — Contact or Group",
+        "mapping": "derived:'Group' if every selected signal was sent in a group; otherwise 'Contact'",
         "cardinality": "Single"
       },
       {
@@ -38,10 +38,10 @@
     "linkedTo": null,
     "description": "Moves the selected signals and every other active signal in the same groups to the chosen project, whoever sent them. Contact rules make no difference. Archived signals are frozen: they keep the project they had when they were archived. Picking None assigns to 'unassigned' and removes the group's rule, so future signals in that group go to 'unassigned'. Rejected if any selected signal is a direct message.",
     "changedAttributes": [
-      "meta.description"
+      "meta.fields"
     ]
   },
-  "hash": "1xje9fv",
-  "timestamp": 1798674776444,
+  "hash": "11a1rwx",
+  "timestamp": 1798682339709,
   "userId": null
 }

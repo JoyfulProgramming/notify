@@ -34,7 +34,7 @@
         "name": "assignMode",
         "type": "String",
         "example": "Contact",
-        "mapping": "AssignSignalToProject.assignMode — defaults to Contact; only option available",
+        "mapping": "AssignFlowView (from None-grouping list).assignMode — 'Group' if every selected signal was sent in a group; otherwise 'Contact'",
         "cardinality": "Single"
       },
       {
@@ -50,6 +50,13 @@
         "example": "2M",
         "mapping": "user-selected project row: empty on page 1, 2M on page 2. The last row is None, which assigns to 'unassigned'.",
         "cardinality": "Single"
+      },
+      {
+        "name": "confirmAssignmentButton",
+        "type": "String",
+        "example": "Confirm Assignment",
+        "mapping": "AssignSignalsToProject (Contact).projectId — fires AssignSignalsToProject (Contact) with session:selectedSignalIds and the chosen project. Disabled until a project is chosen",
+        "cardinality": "Single"
       }
     ],
     "version": 3,
@@ -59,13 +66,10 @@
     ],
     "description": "Page 1: the Assign screen opens on By Contact because the selected signals from Mike and Kathleen are direct messages. By Group is greyed out, because a direct message cannot be assigned by group. No project chosen yet, so Confirm Assignment is disabled. Page 2: the user has tapped 2M Mum, so Confirm Assignment is enabled.",
     "changedAttributes": [
-      "meta.pages",
-      "meta.fields",
-      "meta.title",
-      "meta.description"
+      "meta.fields"
     ]
   },
-  "hash": "14qwf5c",
-  "timestamp": 1798680448222,
+  "hash": "1qoq2sq",
+  "timestamp": 1798682339709,
   "userId": null
 }

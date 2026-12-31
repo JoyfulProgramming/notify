@@ -34,7 +34,7 @@
         "name": "assignMode",
         "type": "String",
         "example": "Group",
-        "mapping": "AssignFlowView.assignMode, starts on Group because every selected signal was sent in a group",
+        "mapping": "AssignFlowView.assignMode — 'Group' if every selected signal was sent in a group; otherwise 'Contact'",
         "cardinality": "Single"
       },
       {
@@ -57,6 +57,13 @@
         "example": "3F",
         "mapping": "user-selected project row: empty on page 1, 3F on page 2. The last row is None, which assigns to 'unassigned'.",
         "cardinality": "Single"
+      },
+      {
+        "name": "confirmAssignmentButton",
+        "type": "String",
+        "example": "Confirm Assignment",
+        "mapping": "AssignSignalsToProject (Group).projectId — fires AssignSignalsToProject (Group) with session:selectedSignalIds and the chosen project. Disabled until a project is chosen",
+        "cardinality": "Single"
       }
     ],
     "version": 6,
@@ -66,13 +73,10 @@
     ],
     "description": "Page 1: the Assign screen opens on By Group because Bobby's signal was sent in Wed/Sat Play. By Contact is greyed out, because a contact rule never applies to messages sent in a group. No project chosen yet, so Confirm Assignment is disabled. Page 2: the user has tapped 3F Friends, so Confirm Assignment is enabled.",
     "changedAttributes": [
-      "meta.pages",
-      "meta.fields",
-      "meta.title",
-      "meta.description"
+      "meta.fields"
     ]
   },
-  "hash": "1k6zyzl",
-  "timestamp": 1798680397234,
+  "hash": "4tewcm",
+  "timestamp": 1798682339709,
   "userId": null
 }

@@ -46,17 +46,29 @@
           ],
           "given": [
             {
-              "id": "5379bc58-5c30-4e35-b35e-e81beaf1245d",
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
               "type": "EVENT",
-              "title": "AssignFlowOpened",
+              "title": "Signal Captured",
               "fields": [
                 {
-                  "name": "signalIds",
-                  "example": "[\"sig_bobby_1\"]"
+                  "name": "signalId",
+                  "example": "sig_bobby_1"
                 },
                 {
-                  "name": "assignMode",
-                  "example": "Group"
+                  "name": "sender",
+                  "example": "Bobby Willis"
+                },
+                {
+                  "name": "senderIdentifier",
+                  "example": "+447700900333"
+                },
+                {
+                  "name": "groupId",
+                  "example": "grp_4410"
+                },
+                {
+                  "name": "groupName",
+                  "example": "Wed/Sat Play"
                 }
               ]
             }
@@ -394,7 +406,7 @@
       ]
     }
   },
-  "hash": "1iinml2",
-  "timestamp": 1798680305556,
+  "hash": "1miinti",
+  "timestamp": 1798682339709,
   "userId": null
 }

@@ -50,6 +50,13 @@
         "example": "Archive",
         "mapping": "ArchiveSignals.signalIds",
         "cardinality": "Single"
+      },
+      {
+        "name": "assignButton",
+        "type": "String",
+        "example": "Assign",
+        "mapping": "UI only, no command: opens the Assign screen with session:selectedSignalIds. Disabled when nothing is selected. Opens on By Group if every selected signal was sent in a group; otherwise on By Contact",
+        "cardinality": "Single"
       }
     ],
     "linkedTo": null,
@@ -58,11 +65,10 @@
     ],
     "description": "Page 1: back at the signals list after Confirm Assignment. The assignment was made By Group, so every signal in Wed/Sat Play (Bobby Willis, Rich, Michael) now shows the 3F Friends badge, not just the signal from Bobby that was selected. Mike and Kathleen's signals still show 2M Mum from the earlier By Contact assignment. Nothing is selected, so Archive and Assign are disabled. Page 2: the user has tapped Select All, so all 9 signals are ticked and Archive and Assign are active. Pressing Archive fires ArchiveSignals with all 9 signalIds.",
     "changedAttributes": [
-      "meta.pages",
-      "meta.description"
+      "meta.fields"
     ]
   },
-  "hash": "vjnoj8",
-  "timestamp": 1798680940680,
+  "hash": "6s7hwo",
+  "timestamp": 1798682339709,
   "userId": null
 }

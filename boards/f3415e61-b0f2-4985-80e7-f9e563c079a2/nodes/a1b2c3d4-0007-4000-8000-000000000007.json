@@ -35,6 +35,13 @@
         "example": "None",
         "mapping": "session:signalGroupingType",
         "cardinality": "Single"
+      },
+      {
+        "name": "assignButton",
+        "type": "String",
+        "example": "Assign",
+        "mapping": "UI only, no command: opens the Assign screen with session:selectedSignalIds. Disabled when nothing is selected. Opens on By Group if every selected signal was sent in a group; otherwise on By Contact",
+        "cardinality": "Single"
       }
     ],
     "linkedTo": null,
@@ -43,11 +50,10 @@
     ],
     "description": "Only Bobby Willis's signal is ticked here, to start the By Group part of the walkthrough. Mike and Kathleen's signals already show 2M Mum from the earlier By Contact assignment.",
     "changedAttributes": [
-      "meta.pages",
-      "meta.description"
+      "meta.fields"
     ]
   },
-  "hash": "1lcsc2z",
-  "timestamp": 1798680940680,
+  "hash": "3gb4s7",
+  "timestamp": 1798682339709,
   "userId": null
 }

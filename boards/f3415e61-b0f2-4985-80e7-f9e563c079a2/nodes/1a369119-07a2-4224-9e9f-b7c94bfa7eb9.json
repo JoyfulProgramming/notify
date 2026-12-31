@@ -123,6 +123,13 @@
         "example": "true",
         "mapping": "derived:count(session:selectedSignalIds) > 0",
         "cardinality": "Single"
+      },
+      {
+        "name": "assignButton",
+        "type": "String",
+        "example": "Assign",
+        "mapping": "UI only, no command: opens the Assign screen with session:selectedSignalIds. Disabled when nothing is selected. Opens on By Group if every selected signal was sent in a group; otherwise on By Contact",
+        "cardinality": "Single"
       }
     ],
     "compact": true,
@@ -137,13 +144,10 @@
     "todoListElement": false,
     "createsAggregate": false,
     "changedAttributes": [
-      "meta.pages",
-      "meta.fields",
-      "meta.title",
-      "meta.description"
+      "meta.fields"
     ]
   },
-  "hash": "lxqkhm",
-  "timestamp": 1798682140567,
+  "hash": "8ww9dy",
+  "timestamp": 1798682339709,
   "userId": null
 }

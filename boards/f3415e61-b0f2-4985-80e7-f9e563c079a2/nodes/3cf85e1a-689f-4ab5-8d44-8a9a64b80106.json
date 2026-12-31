@@ -99,6 +99,13 @@
         "example": "sig_18f2",
         "mapping": "session:selectedSignalIds",
         "cardinality": "List"
+      },
+      {
+        "name": "assignButton",
+        "type": "String",
+        "example": "Assign",
+        "mapping": "UI only, no command: opens the Assign screen with session:selectedSignalIds. Disabled when nothing is selected. Opens on By Group if every selected signal was sent in a group; otherwise on By Contact",
+        "cardinality": "Single"
       }
     ],
     "linkedTo": null,
@@ -107,13 +114,10 @@
     ],
     "description": "Page 1: grouped by group with nothing ticked. Page 2: the same two signals stay ticked when the user switches grouping. Both are direct messages, so they fall into the None row. Only 2 of its 4 signals are ticked, so the row shows a dash.",
     "changedAttributes": [
-      "meta.pages",
-      "meta.fields",
-      "meta.title",
-      "meta.description"
+      "meta.fields"
     ]
   },
-  "hash": "4x8tgb",
-  "timestamp": 1798682140567,
+  "hash": "82i6f",
+  "timestamp": 1798682339709,
   "userId": null
 }

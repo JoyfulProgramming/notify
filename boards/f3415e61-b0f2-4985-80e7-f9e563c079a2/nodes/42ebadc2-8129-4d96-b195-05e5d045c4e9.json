@@ -35,13 +35,26 @@
         "example": "None",
         "mapping": "session:signalGroupingType",
         "cardinality": "Single"
+      },
+      {
+        "name": "assignButton",
+        "type": "String",
+        "example": "Assign",
+        "mapping": "UI only, no command: opens the Assign screen with session:selectedSignalIds. Disabled when nothing is selected. Opens on By Group if every selected signal was sent in a group; otherwise on By Contact",
+        "cardinality": "Single"
       }
     ],
     "linkedTo": null,
     "pageUrls": [
       ""
     ],
-    "description": "Result of confirming the By-Contact assignment (Mike + Kathleen → 2M Mum). Both of Mike's signals and Kathleen's signal now show the 2M badge. Now fed by its own dedicated AssignSignalsToProject command/event/readmodel chain, separate from the Group (Wed/Sat Play → 3F) path's chain, so this whole sequence sits immediately after the Mum-selected preview screen."
+    "description": "Result of confirming the By Contact assignment (Mike and Kathleen to 2M Mum). Both of Mike's signals and Kathleen's signal now show the 2M badge. Nothing is ticked, so Archive and Assign are disabled.",
+    "changedAttributes": [
+      "meta.fields",
+      "meta.description"
+    ]
   },
-  "hash": "114ogz5"
+  "hash": "1x4y9nr",
+  "timestamp": 1798682339709,
+  "userId": null
 }

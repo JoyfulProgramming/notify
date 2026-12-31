@@ -17,39 +17,32 @@
         "name": "signalIds",
         "type": "String",
         "example": "[\"sig_2\",\"sig_3\",\"sig_4\"]",
-        "mapping": "AssignFlowOpened.signalIds",
+        "mapping": "session:selectedSignalIds",
         "cardinality": "List"
       },
       {
         "name": "assignMode",
         "type": "String",
         "example": "Group",
-        "mapping": "AssignFlowOpened.assignMode",
+        "mapping": "derived:'Group' if every selected signal was sent in a group; otherwise 'Contact'",
         "cardinality": "Single"
       },
       {
         "name": "affectedGroups",
         "type": "String",
         "example": "[\"Wed/Sat Play\"]",
-        "mapping": "derived:distinct(groupId) across signalIds, excluding empty groupId, shown when assignMode is Group",
-        "cardinality": "List"
-      },
-      {
-        "name": "affectedContacts",
-        "type": "String",
-        "example": "[\"Bobby Willis\"]",
-        "mapping": "derived:distinct contacts (by contactId) across signalIds, shown by name when assignMode is Contact",
+        "mapping": "derived:distinct(groupId) across signalIds, shown by name (Signal Captured.groupName)",
         "cardinality": "List"
       }
     ],
     "linkedTo": null,
-    "description": "Drives the in-progress Assign screen: which signals are being assigned and which Assign-By mode is currently selected (set by AssignFlowOpened; it cannot be switched, because only one mode fits the selected signals).",
+    "description": "Drives the Assign screen when it opens on By Group: the selected signals and their distinct groups, shown as chips under GROUPS. It opens on By Group when every selected signal was sent in a group, and By Contact is greyed out.",
     "changedAttributes": [
-      "meta.description",
-      "meta.fields"
+      "meta.fields",
+      "meta.description"
     ]
   },
-  "hash": "1clrxi5",
-  "timestamp": 1798680305556,
+  "hash": "13krvc2",
+  "timestamp": 1798682339709,
   "userId": null
 }

@@ -25,13 +25,13 @@
           ],
           "when": [
             {
-              "id": "b0000011-0000-4000-8000-000000000001",
+              "id": "94368e92-55c1-4510-9b5f-5355f0055ef9",
               "type": "QUERY",
               "title": "View Assign preview",
               "fields": [
                 {
-                  "name": "sessionId",
-                  "example": "sess_1"
+                  "name": "selectedSignalIds",
+                  "example": "[\"sig_bobby_1\"]"
                 }
               ]
             }
@@ -57,39 +57,29 @@
                 {
                   "name": "groupId",
                   "example": "grp_4410"
-                }
-              ]
-            },
-            {
-              "id": "5379bc58-5c30-4e35-b35e-e81beaf1245d",
-              "type": "EVENT",
-              "title": "AssignFlowOpened",
-              "fields": [
-                {
-                  "name": "signalIds",
-                  "example": "[\"sig_bobby_1\"]"
                 },
                 {
-                  "name": "assignMode",
-                  "example": "Group"
+                  "name": "groupName",
+                  "example": "Wed/Sat Play"
                 }
               ]
             }
           ],
-          "title": "View Assign preview for a single grouped signal",
+          "title": "A message sent in a group opens on By Group, and By Contact is greyed out",
           "examples": [
             {
               "assign_mode": "Group",
               "affected_groups": [
                 "Wed/Sat Play"
-              ]
+              ],
+              "by_contact_enabled": false
             }
           ]
         }
       ]
     }
   },
-  "hash": "yqew3n",
-  "timestamp": 1798657101503,
+  "hash": "1c5v26u",
+  "timestamp": 1798682339709,
   "userId": null
 }
