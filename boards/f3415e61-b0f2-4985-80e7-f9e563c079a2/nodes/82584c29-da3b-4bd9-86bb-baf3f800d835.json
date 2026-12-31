@@ -643,11 +643,64 @@
             }
           ],
           "title": "Assigning to None moves the messages to Unassigned"
+        },
+        {
+          "id": "e36636d6-7cac-4608-a91d-f3a1c7abb374",
+          "then": [],
+          "when": [
+            {
+              "id": "937dd09a-50e9-476a-aa2a-fa893ddbb0d4",
+              "type": "COMMAND",
+              "title": "AssignSignalsToProject (Contact)",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_bobby_1\"]"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Contact"
+                },
+                {
+                  "name": "projectId",
+                  "example": "3F"
+                }
+              ]
+            }
+          ],
+          "given": [
+            {
+              "id": "bafd390d-44b7-4754-8fdf-957c641774cd",
+              "type": "EVENT",
+              "title": "Signal Captured",
+              "fields": [
+                {
+                  "name": "signalId",
+                  "example": "sig_bobby_1"
+                },
+                {
+                  "name": "sender",
+                  "example": "Bobby Willis"
+                },
+                {
+                  "name": "senderIdentifier",
+                  "example": "+447700900333"
+                },
+                {
+                  "name": "groupId",
+                  "example": "grp_4410"
+                }
+              ]
+            }
+          ],
+          "title": "Reject assigning by Contact when every selected message was sent in a group",
+          "expectError": true,
+          "errorDescription": "at least one selected signal must be a direct message"
         }
       ]
     }
   },
-  "hash": "tqbfr2",
-  "timestamp": 1798674776444,
+  "hash": "1g38ony",
+  "timestamp": 1798678236816,
   "userId": null
 }

@@ -29,13 +29,12 @@
       }
     ],
     "linkedTo": null,
-    "description": "Fired by pressing 'Assign' on the None-grouping Signals List once one or more individual signals are ticked. The Assign screen starts on 'By Group' if every selected signal was sent in a group, and on 'By Contact' if any was a direct message. The user can switch either way.",
+    "description": "Fired by pressing 'Assign' on the None-grouping Signals List once one or more individual signals are ticked. If every selected signal was sent in a group, the Assign screen opens on 'By Group' and 'By Contact' is greyed out. If any was a direct message, it opens on 'By Contact' and 'By Group' is greyed out.",
     "changedAttributes": [
-      "meta.fields",
       "meta.description"
     ]
   },
-  "hash": "1rwy72q",
-  "timestamp": 1798657101503,
+  "hash": "vr9rei",
+  "timestamp": 1798678236816,
   "userId": null
 }
