@@ -662,10 +662,6 @@
           "width": 450
         },
         {
-          "id": "d457c6f2-83fb-44f9-a823-1dd7a8d5ff61",
-          "width": 450
-        },
-        {
           "id": "75c231b0-ee92-4a3f-8f04-cba34f972d11",
           "width": 450
         },
@@ -724,6 +720,6 @@
     }
   },
   "hash": null,
-  "timestamp": 1798683682621,
+  "timestamp": 1798683685673,
   "userId": null
 }
