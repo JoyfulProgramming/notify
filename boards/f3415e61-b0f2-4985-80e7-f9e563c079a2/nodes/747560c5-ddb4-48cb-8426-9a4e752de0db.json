@@ -55,13 +55,12 @@
     "pageUrls": [
       ""
     ],
-    "description": "Step 11: same screen as step 10, but the user has now clicked the '3F Friends' project row to select it. Ready to press Confirm Assignment.",
+    "description": "Same screen as the previous one, but the user has now clicked the '3F Friends' project row to select it. Ready to press Confirm Assignment.",
     "changedAttributes": [
-      "meta.pages",
-      "meta.fields"
+      "meta.description"
     ]
   },
-  "hash": "y5c1ug",
-  "timestamp": 1798678236816,
+  "hash": "18ypxrj",
+  "timestamp": 1798680305556,
   "userId": null
 }

@@ -24,7 +24,7 @@
         "name": "assignMode",
         "type": "String",
         "example": "Group",
-        "mapping": "AssignFlowOpened.assignMode, then overwritten by any later AssignModeSwitched event",
+        "mapping": "AssignFlowOpened.assignMode",
         "cardinality": "Single"
       },
       {
@@ -43,13 +43,13 @@
       }
     ],
     "linkedTo": null,
-    "description": "Drives the in-progress Assign screen: which signals are being assigned and which Assign-By mode is currently selected (starts at the default from AssignFlowOpened, then updates in place when AssignModeSwitched occurs — no navigation, same screen re-renders).",
+    "description": "Drives the in-progress Assign screen: which signals are being assigned and which Assign-By mode is currently selected (set by AssignFlowOpened; it cannot be switched, because only one mode fits the selected signals).",
     "changedAttributes": [
-      "meta.fields",
-      "meta.description"
+      "meta.description",
+      "meta.fields"
     ]
   },
-  "hash": "7bg5bk",
-  "timestamp": 1798657101503,
+  "hash": "1clrxi5",
+  "timestamp": 1798680305556,
   "userId": null
 }

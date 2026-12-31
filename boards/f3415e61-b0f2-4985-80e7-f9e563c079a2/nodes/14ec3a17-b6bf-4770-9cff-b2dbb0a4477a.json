@@ -46,9 +46,19 @@
           ],
           "given": [
             {
-              "id": "ba97506b-2432-4977-a0eb-28ed0cf7cb07",
+              "id": "5379bc58-5c30-4e35-b35e-e81beaf1245d",
               "type": "EVENT",
-              "title": "AssignModeSwitched"
+              "title": "AssignFlowOpened",
+              "fields": [
+                {
+                  "name": "signalIds",
+                  "example": "[\"sig_bobby_1\"]"
+                },
+                {
+                  "name": "assignMode",
+                  "example": "Group"
+                }
+              ]
             }
           ],
           "title": "Confirm assignment by Group",
@@ -384,7 +394,7 @@
       ]
     }
   },
-  "hash": "1lydbjh",
-  "timestamp": 1798674776444,
+  "hash": "1iinml2",
+  "timestamp": 1798680305556,
   "userId": null
 }
