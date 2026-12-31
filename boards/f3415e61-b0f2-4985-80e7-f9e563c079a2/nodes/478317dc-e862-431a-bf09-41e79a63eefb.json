@@ -406,20 +406,6 @@
           "nodeType": "EVENT"
         },
         {
-          "id": "7d90b0f9-deb9-49c6-951e-01c903003353-200d231c-2d10-4631-b495-b31e05af7ee1",
-          "colId": "200d231c-2d10-4631-b495-b31e05af7ee1",
-          "rowId": "7d90b0f9-deb9-49c6-951e-01c903003353",
-          "nodeId": "a1b2c3d4-0002-4000-8000-000000000002",
-          "nodeType": "HTML_SCREEN"
-        },
-        {
-          "id": "7d90b0f9-deb9-49c6-951e-01c903003353-c965576b-9651-45fd-991d-27b08cdb5b41",
-          "colId": "c965576b-9651-45fd-991d-27b08cdb5b41",
-          "rowId": "7d90b0f9-deb9-49c6-951e-01c903003353",
-          "nodeId": "5b1e6d08-2cbd-434b-b2c8-1643de6ffe20",
-          "nodeType": "HTML_SCREEN"
-        },
-        {
           "id": "128390f0-a930-4bff-b494-5128a62bd01d-8262dd16-3c78-4c16-b146-4b32f6387a00",
           "colId": "8262dd16-3c78-4c16-b146-4b32f6387a00",
           "rowId": "128390f0-a930-4bff-b494-5128a62bd01d",
@@ -799,6 +785,6 @@
     }
   },
   "hash": null,
-  "timestamp": 1798682152716,
+  "timestamp": 1798682153271,
   "userId": null
 }
