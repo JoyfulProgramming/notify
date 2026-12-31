@@ -132,22 +132,31 @@ Schedules can be based on recurring times - "Business Hours: Monday - Friday 9am
 
 - Signal to Notification. A signal is turned into a notification if and only if: Signal is important AND Current time and day falls within the schedule of the project assigned.
 
-- Assigning Signals to Projects. The notify app has a signals screen. From the main signals screen, a signal can be assigned to a project. When a signal is assigned to a project that sender or group is assigned to the project. The user can switch up which project has been assigned. They can also set if the project is assigned based on sender or group.  Example - a Whats App message comes in from my brother Mike. This creates a Signal from Mike. This message comes in on the Mums Chat group. I have other groups Mike's part of. So this could be 3 different projects. When I see this signal in the UI for the first time, I must assign the signal to a project. When the signal is assigned to a project, a rule is created that any time that sender creates a signal, it's for that project. However, if the signal comes from a Whats App group (this one does) there's another option to either link the sender and group to the project, or just the group. If a project is assigned based on just the group then when any message comes into that group it'll trigger the notification when the schedule is hit.
-  There are three ways of assigning a signal to a project. They each create rules behind the scenes. These three ways, in order of specificity are:
-  1. By group and contact - the contact AND group will be associated with the project. Every time a signal comes from that group and that contact, the signal will be assigned to the project.
-  2. By contact - the specific contact will be associated with the project. Every time a signal comes from that contact, unless there's an overriding rule, the signal will be assigned to that project.
-  3. By group - the group will be associated with the project. Every time a signal comes from that group, no matter who's sent it, the signal will be assigned to that group.
-  Overriding rules - the rules will be evaluated in order of specificity. The most specific matching rule would be contact AND group. If a signal matches this rule, all other rules will be ignored. The next most specific is by contact. Then finally by group. Normally the behaviour of rules like this would be difficult to predict. But in this case, we'll have a UI that previews how the rules will be assigned to projects.
-  
-  - Assigning Contacts to Projects. When a signal is assigned a project assuming the signal doesn't also come from a group, by default it assigns the contact. This means every other message from that contact is for that project. The signals screen updates in real time with this. So if we have 3 messges from Dave, if we switch one of them to be for a project, all the signals update to be for that project too. If the signal has been sent from a specific person, there are no other rules at play.
+- Assigning Signals to Projects. The notify app has a signals screen. From the main signals screen, one or more signals can be assigned to a project. This also creates a rule behind the scenes, so future signals from the same place go to the same project. The user can change the project at any time, and the new choice replaces the old rule.
+  There are two kinds of rule:
+  1. By contact - covers direct messages from that contact.
+  2. By group - covers every message sent in that group, no matter who sent it.
+  The two never compete, because each message can only match one kind. A message sent in a group only ever uses the group's rule. A direct message only ever uses the contact's rule. Being a member of a group makes no difference. If there's no matching rule, the signal goes to "Unassigned".
 
-  - Assigning Groups to Projects. If a signal comes in from a contact and the signal has some kind of group attached (in Slack this would be the channel, in Email it might be the group of people the email is CCed to, in WhatsApp it'd be the group) then by default the project is assigned to the group. There will be a button in the UI to toggle between assigning a group and assigning the contact.
+  - Assigning Contacts to Projects. When a direct message is assigned to a project, the contact is assigned to that project. This means every other active direct message from that contact, and every future one, is for that project. The signals screen updates in real time with this. So if we have 3 direct messages from Dave and we switch one of them to a project, all 3 update to that project. Messages Dave sent in groups don't change.
 
-  - Assigning Contact and Group combination to projects. If a signal comes from a group, there's a third mode - assign this combination of contact and group to the project. This means every other message from this contact within this group is assigned to that project.
+  - Assigning Groups to Projects. When a signal sent in a group is assigned to a project (in Slack this would be the channel, in Email it might be the group of people the email is CCed to, in WhatsApp it'd be the group), the group is assigned to that project. Every other active message in that group, and every future one, is for that project.
+
+  - Contact or group? The signals selected decide this. If every selected signal was sent in a group, the assignment is by group and "By Contact" is greyed out. If any of them is a direct message, the assignment is by contact and "By Group" is greyed out.
+
+  - None. The last option on the assign screen is "None". It moves the signals to "Unassigned" and removes the rule for that contact or group, so future signals go to "Unassigned" too.
+
+  - Archived signals are frozen. They keep the project they had when they were archived, and can't be reassigned or brought back.
+
+  - Later: assigning a combination of contact and group. This would mean messages from one contact within one group go to a different project from the rest of that group. It'll be added once the two simpler rules work.
 
   **Examples**
 
-  - Mike, my brother, is family. He messages in a group chat called "Mum's Chat" about care for my elderly mum. My brother Pete also replies in there. Everything in this group is assigned to the project "Support Mum" so all these messages are classed as for this project. Separately, we have a holiday chat which has Mike in it, but a bunch of other people who I don't really want notifications from. In this case, I want to assign the combination of Mike and this group to the "Holiday" project. Finally, if I get a message from Mike outside a group, I want a notification in the "Family" project. This shows the power of the specificity rules.
+  - Mike is assigned to the "Family" project, and the Tennis Club WhatsApp group is assigned to the "Friends" project. When Mike sends a message in Tennis Club, it goes to "Friends". When he sends me a direct message, it goes to "Family".
+
+  - Mike, my brother, messages in a group chat called "Mum's Chat" about care for my elderly mum. My brother Pete also replies in there. The group is assigned to the project "Support Mum", so all these messages are for that project.
+
+  - Later, with combination rules: we have a holiday chat which has Mike in it, but a bunch of other people who I don't really want notifications from. In this case, I want to assign the combination of Mike and this group to the "Holiday" project.
 
 - Assignment of importance - every signal can either be important or not. This is because it's difficult to say if any signal is urgent or not ahead  of time. by default every signal is not important. If a signal from a sender is marked as important, every signal from that sender is also important.
 
