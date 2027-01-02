@@ -54,7 +54,7 @@ func TestPagesNeedAPassword(t *testing.T) {
 	if res := get(h, "/projects"); res.StatusCode != http.StatusSeeOther || res.Header.Get("Location") != "/sessions/new" {
 		t.Errorf("anonymous: %d %q", res.StatusCode, res.Header.Get("Location"))
 	}
-	for _, path := range []string{"/healthz", "/assets/app.css", "/assets/datastar.js", "/sessions/new"} {
+	for _, path := range []string{"/healthz", "/assets/app.css", "/assets/pico.min.css", "/assets/datastar.js", "/sessions/new"} {
 		if res := get(h, path); res.StatusCode != http.StatusOK {
 			t.Errorf("%s: %d", path, res.StatusCode)
 		}

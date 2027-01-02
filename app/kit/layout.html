@@ -4,11 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{.Title}}</title>
+  <link rel="stylesheet" href="/assets/pico.min.css">
   <link rel="stylesheet" href="/assets/app.css">
   <script type="module" src="/assets/datastar.js"></script>
 </head>
 <body>
-  <main>
+  <main class="container">
     <div data-init="{{.Load}}"></div>
     {{.Body}}
   </main>

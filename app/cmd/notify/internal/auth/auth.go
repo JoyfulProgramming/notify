@@ -27,17 +27,20 @@ var form = template.Must(template.New("login").Parse(`<!doctype html>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Sign in to Notify</title>
+  <link rel="stylesheet" href="/assets/pico.min.css">
   <link rel="stylesheet" href="/assets/app.css">
 </head>
 <body>
-  <main>
-    <form class="card" method="post" action="/sessions">
+  <main class="container">
+    <article class="sign-in">
+    <form method="post" action="/sessions">
       <h1>Notify</h1>
-      {{if .}}<p class="error">{{.}}</p>{{end}}
+      {{if .}}<p role="alert" class="pico-color-red-500">{{.}}</p>{{end}}
       <label for="password">Password</label>
       <input id="password" name="password" type="password" autocomplete="current-password" required autofocus>
       <button type="submit">Sign in</button>
     </form>
+    </article>
   </main>
 </body>
 </html>

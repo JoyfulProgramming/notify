@@ -1,16 +1,21 @@
-<section class="card">
-  <div class="crumbs">Settings &gt; <b>Projects</b></div>
+<nav aria-label="breadcrumb">
+  <ul>
+    <li>Settings</li>
+    <li>Projects</li>
+  </ul>
+</nav>
+<article>
   <h1>Your Projects</h1>
   {{- if .}}
-  <ul class="rows">
+  <ul class="projects">
     {{- range .}}
-    <li class="row" id="project-{{.ID}}">
+    <li id="project-{{.ID}}">
       <span class="badge" data-colour="{{.Colour}}">{{.Shorthand}}</span>
       <span class="name">{{.Name}}</span>
     </li>
     {{- end}}
   </ul>
   {{- else}}
-  <p class="empty">No projects yet.</p>
+  <p>No projects yet.</p>
   {{- end}}
-</section>
+</article>
