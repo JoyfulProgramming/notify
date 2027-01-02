@@ -1,0 +1,16 @@
+<section class="card">
+  <div class="crumbs">Settings &gt; <b>Projects</b></div>
+  <h1>Your Projects</h1>
+  {{- if .}}
+  <ul class="rows">
+    {{- range .}}
+    <li class="row" id="project-{{.ID}}">
+      <span class="badge" data-colour="{{.Colour}}">{{.Shorthand}}</span>
+      <span class="name">{{.Name}}</span>
+    </li>
+    {{- end}}
+  </ul>
+  {{- else}}
+  <p class="empty">No projects yet.</p>
+  {{- end}}
+</section>

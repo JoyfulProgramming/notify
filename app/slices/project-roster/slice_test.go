@@ -1,0 +1,74 @@
+package projectroster_test
+
+import (
+	"net/http"
+	"regexp"
+	"slices"
+	"strconv"
+	"testing"
+	"time"
+
+	"notify/app/events"
+	"notify/app/kit/kittest"
+	projectroster "notify/app/slices/project-roster"
+)
+
+var at = time.Date(2026, 8, 30, 9, 0, 0, 0, time.UTC)
+
+func created(number int, name, colour string) events.ProjectCreated {
+	code := strconv.Itoa(number) + name[:1]
+	return events.ProjectCreated{
+		ProjectID: code, Number: number, Shorthand: code, Name: name,
+		Colour: colour, ScheduleID: "evenings", CreatedAt: at,
+	}
+}
+
+func deleted(code, name string) events.ProjectDeleted {
+	return events.ProjectDeleted{ProjectID: code, Shorthand: code, Name: name, DeletedAt: at}
+}
+
+var badge = regexp.MustCompile(`data-colour="(\w+)">(\w+)</span>\s*<span class="name">([^<]+)<`)
+
+// rows reads the roster off the page as "shorthand name colour".
+func rows(t *testing.T, history ...events.Event) []string {
+	t.Helper()
+	s := kittest.Start(t, projectroster.Register)
+	s.Given(history...)
+	status, body := s.Get("/projects")
+	if status != http.StatusOK {
+		t.Fatalf("status %d: %s", status, body)
+	}
+	var got []string
+	for _, m := range badge.FindAllStringSubmatch(body, -1) {
+		got = append(got, m[2]+" "+m[3]+" "+m[1])
+	}
+	return got
+}
+
+// The first four cases are the board's scenarios for this slice.
+func TestRoster(t *testing.T) {
+	work, mum := created(1, "Work", "Blue"), created(2, "Mum", "Green")
+	six := []events.Event{
+		work, mum, created(3, "Friends", "Red"), created(4, "Health", "Purple"),
+		created(5, "Travel", "Orange"), created(6, "Hobbies", "Teal"),
+	}
+	cases := []struct {
+		name  string
+		given []events.Event
+		want  []string
+	}{
+		{"empty before any project", nil, nil},
+		{"shows the projects created so far", []events.Event{work, mum}, []string{"1W Work Blue", "2M Mum Green"}},
+		{"shows all six", six, []string{"1W Work Blue", "2M Mum Green", "3F Friends Red", "4H Health Purple", "5T Travel Orange", "6H Hobbies Teal"}},
+		{"drops a deleted project", []events.Event{work, mum, deleted("2M", "Mum")}, []string{"1W Work Blue"}},
+		{"shows a recycled code again", []events.Event{mum, deleted("2M", "Mum"), created(2, "Music", "Red")}, []string{"2M Music Red"}},
+		{"orders by number", []events.Event{mum, work}, []string{"1W Work Blue", "2M Mum Green"}},
+	}
+	for _, c := range cases {
+		t.Run(c.name, func(t *testing.T) {
+			if got := rows(t, c.given...); !slices.Equal(got, c.want) {
+				t.Errorf("got %q, want %q", got, c.want)
+			}
+		})
+	}
+}
