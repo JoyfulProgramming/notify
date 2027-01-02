@@ -3,6 +3,7 @@
 package main
 
 import (
+	createprojectscreen "notify/app/slices/create-project-screen"
 	projectcolourpalette "notify/app/slices/project-colour-palette"
 	projectsettingslist "notify/app/slices/project-settings-list"
 	scheduleoptions "notify/app/slices/schedule-options"
@@ -10,6 +11,7 @@ import (
 )
 
 var registeredSlices = []slice{
+	{"create-project-screen", createprojectscreen.Register},
 	{"project-colour-palette", projectcolourpalette.Register},
 	{"project-settings-list", projectsettingslist.Register},
 	{"schedule-options", scheduleoptions.Register},

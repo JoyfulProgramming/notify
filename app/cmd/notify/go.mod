@@ -7,6 +7,7 @@ require (
 	github.com/nats-io/nats.go v1.56.0
 	notify/app/events v0.0.0-00010101000000-000000000000
 	notify/app/kit v0.0.0-00010101000000-000000000000
+	notify/app/slices/create-project-screen v0.0.0-00010101000000-000000000000
 	notify/app/slices/project-colour-palette v0.0.0-00010101000000-000000000000
 	notify/app/slices/project-settings-list v0.0.0-00010101000000-000000000000
 	notify/app/slices/schedule-options v0.0.0-00010101000000-000000000000
@@ -34,6 +35,8 @@ replace (
 	notify/app/events => ../../events
 	notify/app/kit => ../../kit
 )
+
+replace notify/app/slices/create-project-screen => ../../slices/create-project-screen
 
 replace notify/app/slices/project-colour-palette => ../../slices/project-colour-palette
 

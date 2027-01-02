@@ -15,3 +15,11 @@
 [data-colour="Purple"] { background: #8b5cf6; }
 [data-colour="Orange"] { background: #f97316; }
 [data-colour="Teal"] { background: #06b6d4; }
+
+.colour-choice { display: flex; flex-wrap: wrap; align-items: center; gap: var(--pico-spacing); margin-bottom: var(--pico-spacing); }
+.colour-choice button { width: auto; margin: 0 0 0 auto; }
+.swatches { display: flex; flex-wrap: wrap; gap: .75rem; margin: 0; padding: 0; }
+.swatches .swatch { width: 1.5rem; height: 1.5rem; margin: 0; list-style: none; border-radius: 50%; }
+.swatch[data-state="used"] { opacity: .35; }
+.swatch[data-state="selected"] { outline: 2px solid var(--pico-color); outline-offset: 2px; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }

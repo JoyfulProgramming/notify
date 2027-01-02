@@ -1,0 +1,49 @@
+<nav aria-label="breadcrumb">
+  <ul>
+    <li><a href="/projects">Projects</a></li>
+    <li aria-current="page">Create Project</li>
+  </ul>
+</nav>
+<article data-testid="create-project">
+  <h1>Create Project</h1>
+  <p><small data-testid="slots-used">{{.Used}} of {{.Max}} projects used</small></p>
+  <form data-on:submit="@post('/projects', {contentType: 'form'})">
+    <div class="colour-choice">
+      {{- if not .Full}}
+      <span class="badge" data-colour="{{.Selected}}" data-testid="preview-shorthand" data-text="'{{.Number}}' + ($name ?? '').trim().charAt(0).toUpperCase()">{{.Number}}</span>
+      {{- end}}
+      <ul class="swatches" role="list" aria-label="Project colour">
+        {{- range .Colours}}
+        <li class="swatch" data-colour="{{.Name}}" data-testid="colour" data-state="{{if .Used}}used{{else if .Selected}}selected{{else}}free{{end}}" title="{{.Name}}">
+          <span class="visually-hidden">{{.Name}}{{if .Used}} (used){{else if .Selected}} (selected){{end}}</span>
+        </li>
+        {{- end}}
+      </ul>
+      <button type="button" class="secondary outline" data-testid="next-colour" data-on:click="@post('/project-colour-selections')"{{if .Full}} disabled{{end}}>Next colour</button>
+    </div>
+    <input type="hidden" name="colourChoice" value="{{.Selected}}">
+    <label>Project name
+      <input type="text" name="name" data-bind:name required autocomplete="off">
+    </label>
+    <fieldset>
+      <legend>Schedule</legend>
+      {{- range .Schedules}}
+      <label data-testid="schedule">
+        <input type="radio" name="scheduleId" value="{{.ID}}"{{if .Default}} checked{{end}}>
+        <span data-testid="schedule-name">{{.Name}}</span>
+        {{- if .Summary}}
+        <small data-testid="schedule-summary">{{.Summary}}</small>
+        {{- end}}
+      </label>
+      {{- end}}
+      <small>Every project needs a schedule. Notifications for a project only surface while its schedule is active.</small>
+    </fieldset>
+    {{- if .Full}}
+    <p data-testid="no-slots">All {{.Max}} project slots are used. Delete a project to create another.</p>
+    {{- end}}
+    <div class="grid">
+      <button type="submit"{{if .Full}} disabled{{end}} data-testid="create">Create Project</button>
+      <a role="button" class="secondary outline" href="/projects">Cancel</a>
+    </div>
+  </form>
+</article>

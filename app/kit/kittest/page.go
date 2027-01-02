@@ -49,6 +49,11 @@ func (e Element) AllTestID(id string) []Element {
 // Attr returns the value of an attribute, or "".
 func (e Element) Attr(name string) string { return attr(e.node, name) }
 
+// HasAttr reports whether the element has an attribute, such as "disabled".
+func (e Element) HasAttr(name string) bool {
+	return slices.ContainsFunc(e.node.Attr, func(a html.Attribute) bool { return a.Key == name })
+}
+
 // Text returns the text inside the element, with runs of space collapsed.
 func (e Element) Text() string {
 	var text strings.Builder

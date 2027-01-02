@@ -1,0 +1,8 @@
+{
+  "name": "create-project-screen",
+  "title": "Create Project",
+  "type": "SCREEN",
+  "boardSliceIds": [
+    "6a42d2f7-aba6-4b29-a3b1-b302b7e0ece0"
+  ]
+}

@@ -1,6 +1,6 @@
 # Notify, slice by slice
 
-One Go module per view or command on the event model board, coupled only by an
+One Go module per view, command or screen on the event model board, coupled only by an
 event bus, built into a single binary with NATS inside.
 
 ```
@@ -56,6 +56,7 @@ request to the same URL gets the live stream.
 | Slice | Route |
 |---|---|
 | ProjectSettingsListView (built) | `GET /projects` |
+| CreateProjectScreen (built) | `GET /projects/new` |
 | CreateProject | `POST /projects` |
 | ProjectDetailView / DeleteProject | `GET` / `DELETE /projects/{projectId}` |
 | ProjectDeletionImpactView | `GET /projects/{projectId}/deletion-impact` |

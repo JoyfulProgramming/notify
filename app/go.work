@@ -7,6 +7,7 @@ use (
 	./cmd/slicectl
 	./events
 	./kit
+	./slices/create-project-screen
 	./slices/project-colour-palette
 	./slices/project-settings-list
 	./slices/schedule-options

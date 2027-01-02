@@ -77,6 +77,8 @@ func sliceType(chapter node, column string) string {
 		return "STATE_CHANGE"
 	case found["READMODEL"]:
 		return "STATE_VIEW"
+	case found["HTML_SCREEN"] || found["SCREEN"]:
+		return "SCREEN"
 	}
 	return ""
 }
