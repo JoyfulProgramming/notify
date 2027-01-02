@@ -45,30 +45,42 @@ func rows(t *testing.T, history ...events.Event) []string {
 	return got
 }
 
-// The first four cases are the board's scenarios for this slice.
-func TestProjectSettingsListView(t *testing.T) {
-	work, mum := created(1, "Work", "Blue"), created(2, "Mum", "Green")
-	six := []events.Event{
-		work, mum, created(3, "Friends", "Red"), created(4, "Health", "Purple"),
-		created(5, "Travel", "Orange"), created(6, "Hobbies", "Teal"),
+func assertRows(t *testing.T, history []events.Event, want ...string) {
+	t.Helper()
+	if got := rows(t, history...); !slices.Equal(got, want) {
+		t.Errorf("got %q, want %q", got, want)
 	}
-	cases := []struct {
-		name  string
-		given []events.Event
-		want  []string
-	}{
-		{"empty before any project", nil, nil},
-		{"shows the projects created so far", []events.Event{work, mum}, []string{"1W Work Blue", "2M Mum Green"}},
-		{"shows all six", six, []string{"1W Work Blue", "2M Mum Green", "3F Friends Red", "4H Health Purple", "5T Travel Orange", "6H Hobbies Teal"}},
-		{"drops a deleted project", []events.Event{work, mum, deleted("2M", "Mum")}, []string{"1W Work Blue"}},
-		{"shows a recycled code again", []events.Event{mum, deleted("2M", "Mum"), created(2, "Music", "Red")}, []string{"2M Music Red"}},
-		{"orders by number", []events.Event{mum, work}, []string{"1W Work Blue", "2M Mum Green"}},
+}
+
+func TestEmptyBeforeAnyProjectIsCreated(t *testing.T) {
+	assertRows(t, nil)
+}
+
+func TestShowsTheProjectsCreatedSoFar(t *testing.T) {
+	assertRows(t, []events.Event{created(1, "Work", "Blue"), created(2, "Mum", "Green")},
+		"1W Work Blue", "2M Mum Green")
+}
+
+func TestShowsAllSixProjects(t *testing.T) {
+	history := []events.Event{
+		created(1, "Work", "Blue"), created(2, "Mum", "Green"), created(3, "Friends", "Red"),
+		created(4, "Health", "Purple"), created(5, "Travel", "Orange"), created(6, "Hobbies", "Teal"),
 	}
-	for _, c := range cases {
-		t.Run(c.name, func(t *testing.T) {
-			if got := rows(t, c.given...); !slices.Equal(got, c.want) {
-				t.Errorf("got %q, want %q", got, c.want)
-			}
-		})
-	}
+	assertRows(t, history,
+		"1W Work Blue", "2M Mum Green", "3F Friends Red", "4H Health Purple", "5T Travel Orange", "6H Hobbies Teal")
+}
+
+func TestDropsADeletedProject(t *testing.T) {
+	assertRows(t, []events.Event{created(1, "Work", "Blue"), created(2, "Mum", "Green"), deleted("2M", "Mum")},
+		"1W Work Blue")
+}
+
+func TestShowsARecycledCodeAgain(t *testing.T) {
+	assertRows(t, []events.Event{created(2, "Mum", "Green"), deleted("2M", "Mum"), created(2, "Music", "Red")},
+		"2M Music Red")
+}
+
+func TestOrdersProjectsByNumber(t *testing.T) {
+	assertRows(t, []events.Event{created(2, "Mum", "Green"), created(1, "Work", "Blue")},
+		"1W Work Blue", "2M Mum Green")
 }
