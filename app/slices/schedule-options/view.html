@@ -9,7 +9,7 @@
   <ul class="schedules" role="list" aria-labelledby="schedules-heading">
     {{- range .}}
     <li id="schedule-{{.ID}}" data-testid="schedule">
-      <span class="name" data-testid="schedule-name">{{.Name}}</span>
+      <a class="name" href="/schedules/{{.ID}}/time-slots" data-testid="schedule-name">{{.Name}}</a>
       <code data-testid="schedule-id">{{.ID}}</code>
       <small data-testid="schedule-status">{{if .AlwaysActive}}Always active{{else}}Set times{{end}}</small>
     </li>

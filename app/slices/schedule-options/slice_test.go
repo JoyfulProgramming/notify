@@ -38,3 +38,25 @@ func TestShowsAllSixSchedulesInOrder(t *testing.T) {
 		t.Errorf("got %q, want %q", got, want)
 	}
 }
+
+func TestLinksEachScheduleToItsTimes(t *testing.T) {
+	s := kittest.Start(t, scheduleoptions.Register)
+
+	page := s.Page("/schedules")
+
+	var got []string
+	for _, name := range page.TestID("schedule-options").AllTestID("schedule-name") {
+		got = append(got, name.Attr("href"))
+	}
+	want := []string{
+		"/schedules/any-time/time-slots",
+		"/schedules/waking-hours/time-slots",
+		"/schedules/lunch/time-slots",
+		"/schedules/business-hours/time-slots",
+		"/schedules/evenings/time-slots",
+		"/schedules/weekends/time-slots",
+	}
+	if !slices.Equal(got, want) {
+		t.Errorf("got %q, want %q", got, want)
+	}
+}
