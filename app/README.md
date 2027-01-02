@@ -21,7 +21,7 @@ bin/notify send                  # publish a Signal Captured, with defaults
 bin/notify send -f Rich -i grp_1 --group-name "Wed/Sat Play" -b "Who is in?"
 bin/test                         # slice rules, then every module on its own
 bin/build                        # dist/notify-linux-amd64
-bin/deploy <boxd-machine>        # needs NOTIFY_PASSWORD the first time
+bin/deploy [machine]               # main goes to "notify", a branch to its own machine
 ```
 
 ## Adding a slice

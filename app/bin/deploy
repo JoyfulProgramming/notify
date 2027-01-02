@@ -1,20 +1,65 @@
 #!/usr/bin/env bash
-# Builds the app and runs it on a boxd machine under systemd.
-#   bin/deploy <machine>
-# The first deploy to a machine needs NOTIFY_PASSWORD (16+ characters).
-# Events live in /var/lib/notify on the machine and survive deploys.
+# Builds the app and runs it on a boxd machine under systemd, creating the
+# machine if it does not exist.
+#   bin/deploy [machine]
+# Without a name, main deploys to "notify" and any other branch to a machine
+# named after the branch. The first deploy to a machine asks for a password
+# (or takes NOTIFY_PASSWORD). Events live in /var/lib/notify on the machine and
+# survive deploys.
 set -euo pipefail
 cd "$(dirname "${BASH_SOURCE[0]}")/.."
-machine="${1:?usage: bin/deploy <machine>}"
+
+machine="${1:-}"
+if [[ -z "$machine" ]]; then
+  branch="$(git branch --show-current)"
+  if [[ -z "$branch" ]]; then
+    echo "not on a branch; name the machine: bin/deploy <machine>" >&2
+    exit 1
+  fi
+  if [[ "$branch" == main ]]; then
+    machine=notify
+  else
+    # Machine names become host names: lowercase letters, digits and hyphens.
+    machine="$(printf '%s' "$branch" | tr '[:upper:]' '[:lower:]' |
+      LC_ALL=C sed -e 's/[^a-z0-9]\{1,\}/-/g' -e 's/^-//' | cut -c1-63 | sed -e 's/-$//')"
+  fi
+fi
 
 run() { boxd machine exec "$machine" -- "$1"; }
 
-if ! run 'sudo test -f /etc/notify.env'; then
+read_password() {
+  if [[ -z "${NOTIFY_PASSWORD:-}" && -t 0 ]]; then
+    read -rsp "Password for https://$machine.boxd.sh (16+ characters): " NOTIFY_PASSWORD
+    echo
+  fi
   : "${NOTIFY_PASSWORD:?set NOTIFY_PASSWORD for the first deploy to this machine}"
   if ((${#NOTIFY_PASSWORD} < 16)) || [[ "$NOTIFY_PASSWORD" == *[\"\\$'\n']* ]]; then
     echo "NOTIFY_PASSWORD needs 16+ characters, without quotes, backslashes or newlines" >&2
     exit 1
   fi
+}
+
+# Listing fails when the login has expired, which must not look like a missing
+# machine.
+if ! boxd machine list >/dev/null; then
+  [[ -t 0 ]] || exit 1
+  boxd auth login
+  boxd machine list >/dev/null
+fi
+
+if ! boxd machine get "$machine" >/dev/null 2>&1; then
+  # Asked before creating, so that giving up leaves no empty machine behind.
+  read_password
+  echo "creating machine $machine"
+  boxd machine new "$machine"
+  for i in $(seq 30); do
+    run true >/dev/null 2>&1 && break
+    sleep 2
+  done
+fi
+
+if ! run 'sudo test -f /etc/notify.env'; then
+  read_password
   # Sent on stdin, so the password never appears in a command line.
   printf 'NOTIFY_PASSWORD="%s"\n' "$NOTIFY_PASSWORD" |
     run 'sudo install -m 600 /dev/null /etc/notify.env && sudo tee /etc/notify.env >/dev/null'
