@@ -1,7 +1,8 @@
 name: Deploy app
 
 # Tests app/ and deploys main to the "notify" boxd machine.
-# Needs the repository secret BOXD_TOKEN: a key from "boxd auth keys create".
+# Repository secrets: BOXD_TOKEN, a key from "boxd auth keys create", and
+# NOTIFY_PASSWORD, the sign-in password for a newly created machine.
 on:
   push:
     branches: [main]
@@ -40,4 +41,6 @@ jobs:
       - name: Deploy
         env:
           BOXD_TOKEN: ${{ secrets.BOXD_TOKEN }}
+          # Only used if the machine has to be created again.
+          NOTIFY_PASSWORD: ${{ secrets.NOTIFY_PASSWORD }}
         run: app/bin/deploy notify
