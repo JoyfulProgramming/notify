@@ -95,8 +95,14 @@ run 'set -e
   sudo systemctl enable notify
   sudo systemctl restart notify'
 
+# The server's log can quote event data and CI logs are public, so it is only
+# shown outside CI.
+show_log='sudo journalctl -u notify -n 40 --no-pager'
+if [[ -n "${CI:-}" ]]; then
+  show_log="echo 'unhealthy: see journalctl -u notify on the machine'"
+fi
 run 'for i in $(seq 20); do curl -fsS http://127.0.0.1:8080/healthz && exit 0; sleep 1; done
-  sudo journalctl -u notify -n 40 --no-pager; exit 1'
+  '"$show_log"'; exit 1'
 
 boxd machine proxy set-port --vm "$machine" --port 8080
 echo "deployed: https://$machine.boxd.sh"

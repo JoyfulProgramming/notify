@@ -1,0 +1,43 @@
+name: Deploy app
+
+# Tests app/ and deploys main to the "notify" boxd machine.
+# Needs the repository secret BOXD_TOKEN: a key from "boxd auth keys create".
+on:
+  push:
+    branches: [main]
+    paths: ['app/**', '.github/workflows/deploy-app.yml']
+  workflow_dispatch: {}
+
+# Let a running deploy finish rather than stopping it halfway.
+concurrency:
+  group: deploy-app
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-go@v7
+        with:
+          go-version-file: app/go.work
+          cache-dependency-path: app/**/go.sum
+
+      - name: Test
+        run: app/bin/test
+
+      - name: Install boxd
+        run: |
+          curl -fsSL https://boxd.sh/downloads/install.sh | sh
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+
+      - name: Deploy
+        env:
+          BOXD_TOKEN: ${{ secrets.BOXD_TOKEN }}
+        run: app/bin/deploy notify
