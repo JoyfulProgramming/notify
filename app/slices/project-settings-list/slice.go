@@ -17,10 +17,10 @@ var page = template.Must(template.New("page").Parse(pageHTML))
 
 // Register wires the slice into the app.
 func Register(ctx context.Context, d kit.Deps) error {
-	view, err := kit.NewView(ctx, d, nil, applyEvent, events.ProjectCreated{}, events.ProjectDeleted{})
+	readModel, err := kit.NewReadModel(ctx, d, nil, applyEvent, events.ProjectCreated{}, events.ProjectDeleted{})
 	if err != nil {
 		return err
 	}
-	d.Routes.Handle("GET /projects", kit.LivePage(view, "Your Projects", page))
+	d.Routes.Handle("GET /projects", kit.LivePage(readModel, "Your Projects", page))
 	return nil
 }

@@ -10,12 +10,12 @@ import (
 	"notify/app/events"
 )
 
-// ErrCatchingUp means a view has not yet replayed the stored events.
-var ErrCatchingUp = errors.New("view is still catching up")
+// ErrCatchingUp means a read model has not yet replayed the stored events.
+var ErrCatchingUp = errors.New("read model is still catching up")
 
-// View is a slice's state, built by applying events to it. It lives in memory
+// ReadModel is a slice's state, built by applying events to it. It lives in memory
 // and is rebuilt from the bus at every start.
-type View[T any] struct {
+type ReadModel[T any] struct {
 	ready <-chan struct{}
 
 	mu       sync.RWMutex
@@ -24,21 +24,21 @@ type View[T any] struct {
 	watchers map[chan struct{}]struct{}
 }
 
-// NewView subscribes to the given event types and applies them, in order, to
+// NewReadModel subscribes to the given event types and applies them, in order, to
 // initial. applyEvent must not change the state it is given; it returns a new
 // one, because readers may still hold the old value.
 //
-// If an event cannot be decoded, or applyEvent panics, the view stops and
+// If an event cannot be decoded, or applyEvent panics, the read model stops and
 // reports the error from then on. Other slices are unaffected.
-func NewView[T any](ctx context.Context, d Deps, initial T, applyEvent func(T, events.Event) T, types ...events.Event) (*View[T], error) {
-	v := &View[T]{state: initial, watchers: map[chan struct{}]struct{}{}}
+func NewReadModel[T any](ctx context.Context, d Deps, initial T, applyEvent func(T, events.Event) T, types ...events.Event) (*ReadModel[T], error) {
+	v := &ReadModel[T]{state: initial, watchers: map[chan struct{}]struct{}{}}
 	names := make([]string, len(types))
 	for i, t := range types {
 		names[i] = t.Type()
 	}
 	ready, err := d.Bus.Subscribe(ctx, names, func(r Record) {
 		if err := v.apply(r, applyEvent); err != nil {
-			d.logger().Error("view stopped", "error", err)
+			d.logger().Error("read model stopped", "error", err)
 		}
 	})
 	if err != nil {
@@ -52,7 +52,7 @@ func NewView[T any](ctx context.Context, d Deps, initial T, applyEvent func(T, e
 	return v, nil
 }
 
-func (v *View[T]) apply(r Record, applyEvent func(T, events.Event) T) (failure error) {
+func (v *ReadModel[T]) apply(r Record, applyEvent func(T, events.Event) T) (failure error) {
 	v.mu.Lock()
 	defer v.mu.Unlock()
 	if v.err != nil {
@@ -75,7 +75,7 @@ func (v *View[T]) apply(r Record, applyEvent func(T, events.Event) T) (failure e
 	return nil
 }
 
-func (v *View[T]) notify() {
+func (v *ReadModel[T]) notify() {
 	for ch := range v.watchers {
 		select {
 		case ch <- struct{}{}:
@@ -85,7 +85,7 @@ func (v *View[T]) notify() {
 }
 
 // Current returns the state, or why it cannot be trusted.
-func (v *View[T]) Current() (T, error) {
+func (v *ReadModel[T]) Current() (T, error) {
 	var zero T
 	select {
 	case <-v.ready:
@@ -101,7 +101,7 @@ func (v *View[T]) Current() (T, error) {
 }
 
 // Watch signals after the state changes. Call stop when finished.
-func (v *View[T]) Watch() (changed <-chan struct{}, stop func()) {
+func (v *ReadModel[T]) Watch() (changed <-chan struct{}, stop func()) {
 	ch := make(chan struct{}, 1)
 	v.mu.Lock()
 	v.watchers[ch] = struct{}{}
@@ -130,7 +130,7 @@ func (d Deps) logger() *slog.Logger {
 	return slog.Default()
 }
 
-// Monitor collects the health of every view. A nil Monitor ignores them.
+// Monitor collects the health of every read model. A nil Monitor ignores them.
 type Monitor struct {
 	mu     sync.Mutex
 	checks []check

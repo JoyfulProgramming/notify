@@ -17,38 +17,38 @@ func TestMemoryBus(t *testing.T) {
 
 func count(n int, _ events.Event) int { return n + 1 }
 
-func newView(t *testing.T, bus kit.Bus, m *kit.Monitor, name string, applyEvent func(int, events.Event) int) *kit.View[int] {
+func newReadModel(t *testing.T, bus kit.Bus, m *kit.Monitor, name string, applyEvent func(int, events.Event) int) *kit.ReadModel[int] {
 	t.Helper()
-	v, err := kit.NewView(context.Background(), kit.Deps{Name: name, Bus: bus, Monitor: m}, 0, applyEvent, events.ProjectCreated{})
+	v, err := kit.NewReadModel(context.Background(), kit.Deps{Name: name, Bus: bus, Monitor: m}, 0, applyEvent, events.ProjectCreated{})
 	if err != nil {
 		t.Fatal(err)
 	}
 	return v
 }
 
-func TestBrokenViewFailsAlone(t *testing.T) {
+func TestBrokenReadModelFailsAlone(t *testing.T) {
 	bus, monitor := kit.NewMemoryBus(), &kit.Monitor{}
-	good := newView(t, bus, monitor, "good", count)
-	bad := newView(t, bus, monitor, "bad", func(int, events.Event) int { panic("boom") })
+	good := newReadModel(t, bus, monitor, "good", count)
+	bad := newReadModel(t, bus, monitor, "bad", func(int, events.Event) int { panic("boom") })
 
 	if err := bus.Publish(t.Context(), bustest.Created(1)); err != nil {
 		t.Fatal(err)
 	}
 
 	if _, err := bad.Current(); err == nil {
-		t.Error("panicking view reports no error")
+		t.Error("panicking read model reports no error")
 	}
 	if n, err := good.Current(); err != nil || n != 1 {
-		t.Errorf("other view: got %d, %v", n, err)
+		t.Errorf("other read model: got %d, %v", n, err)
 	}
 	if p := monitor.Problems(); len(p) != 1 || p["bad"] == nil {
 		t.Errorf("problems = %v", p)
 	}
 }
 
-func TestUndecodableEventStopsTheView(t *testing.T) {
+func TestUndecodableEventStopsTheReadModel(t *testing.T) {
 	bus := kit.NewMemoryBus()
-	v := newView(t, bus, nil, "x", count)
+	v := newReadModel(t, bus, nil, "x", count)
 	bus.PublishRaw(kit.Record{Type: "ProjectCreated", Data: []byte(`{"projectId":""}`)})
 	if _, err := v.Current(); err == nil {
 		t.Fatal("no error")

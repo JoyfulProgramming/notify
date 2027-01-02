@@ -32,8 +32,8 @@ func Assets() http.Handler {
 
 // LivePage serves one URL two ways: a browser gets the whole page, and the
 // Datastar request that page then makes gets a stream that redraws it whenever
-// the view changes. body is executed with the view's state.
-func LivePage[T any](v *View[T], title string, body *template.Template) http.Handler {
+// the read model changes. body is executed with the read model's state.
+func LivePage[T any](v *ReadModel[T], title string, body *template.Template) http.Handler {
 	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		w.Header().Set("Vary", "Datastar-Request")
 		w.Header().Set("Cache-Control", "no-store")
@@ -72,7 +72,7 @@ func LivePage[T any](v *View[T], title string, body *template.Template) http.Han
 	})
 }
 
-func render[T any](v *View[T], body *template.Template) (template.HTML, error) {
+func render[T any](v *ReadModel[T], body *template.Template) (template.HTML, error) {
 	state, err := v.Current()
 	if err != nil {
 		return "", err

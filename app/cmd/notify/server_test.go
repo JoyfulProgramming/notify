@@ -99,7 +99,7 @@ func TestOneBrokenSliceLeavesTheRestServing(t *testing.T) {
 	real := registeredSlices
 	t.Cleanup(func() { registeredSlices = real })
 	registeredSlices = append(real[:len(real):len(real)], slice{"broken", func(ctx context.Context, d kit.Deps) error {
-		_, err := kit.NewView(ctx, d, 0, func(int, events.Event) int { panic("boom") }, events.ProjectCreated{})
+		_, err := kit.NewReadModel(ctx, d, 0, func(int, events.Event) int { panic("boom") }, events.ProjectCreated{})
 		return err
 	}})
 

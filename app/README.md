@@ -5,7 +5,7 @@ event bus, built into a single binary with NATS inside.
 
 ```
 events/          event structs shared by all slices
-kit/             what a slice may use: bus, live views, routes, page layout
+kit/             what a slice may use: bus, live read models, routes, page layout
 slices/<name>/   one slice
 cmd/notify/      the binary: NATS, password, slice registration
 cmd/slicectl/    creates and checks slices

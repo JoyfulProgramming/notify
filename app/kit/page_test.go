@@ -15,8 +15,8 @@ import (
 
 func TestLivePageStreamsEachChange(t *testing.T) {
 	bus := kit.NewMemoryBus()
-	view := newView(t, bus, nil, "counter", count)
-	server := httptest.NewServer(kit.LivePage(view, "Count", template.Must(template.New("").Parse(`count={{.}}`))))
+	readModel := newReadModel(t, bus, nil, "counter", count)
+	server := httptest.NewServer(kit.LivePage(readModel, "Count", template.Must(template.New("").Parse(`count={{.}}`))))
 	defer server.Close()
 
 	req, err := http.NewRequestWithContext(t.Context(), http.MethodGet, server.URL+"/counts", nil)
