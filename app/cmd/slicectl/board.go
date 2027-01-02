@@ -9,9 +9,10 @@ import (
 
 // boardSlice is one slice on the event model board.
 type boardSlice struct {
-	ID    string
-	Title string
-	Type  string
+	ID      string
+	Chapter string
+	Title   string
+	Type    string
 }
 
 type node struct {
@@ -54,7 +55,10 @@ func readBoard(app string) (map[string]boardSlice, error) {
 		if n.Type != "slice_border" {
 			continue
 		}
-		slices[id] = boardSlice{ID: id, Title: n.Meta.Title, Type: sliceType(nodes[n.ParentID], n.Meta.ColID)}
+		chapter := nodes[n.ParentID]
+		slices[id] = boardSlice{
+			ID: id, Chapter: chapter.Meta.Title, Title: n.Meta.Title, Type: sliceType(chapter, n.Meta.ColID),
+		}
 	}
 	if len(slices) == 0 {
 		return nil, fmt.Errorf("no slices found in the board export under %s", filepath.Join(app, "..", "boards"))

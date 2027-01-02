@@ -1,5 +1,5 @@
 {
-  "name": "schedule-time-slots",
+  "name": "create-project-schedule-time-slots",
   "title": "ScheduleTimeSlotsView",
   "type": "STATE_VIEW",
   "boardSliceIds": [

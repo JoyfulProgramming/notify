@@ -1,5 +1,5 @@
-// Package scheduleoptions is the ScheduleOptionsView slice: the schedules a project can have.
-package scheduleoptions
+// Package createprojectscheduleoptions is the ScheduleOptionsView slice: the schedules a project can have.
+package createprojectscheduleoptions
 
 import (
 	"context"

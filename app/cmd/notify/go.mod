@@ -7,11 +7,11 @@ require (
 	github.com/nats-io/nats.go v1.56.0
 	notify/app/events v0.0.0-00010101000000-000000000000
 	notify/app/kit v0.0.0-00010101000000-000000000000
+	notify/app/slices/create-project-colour-palette v0.0.0-00010101000000-000000000000
+	notify/app/slices/create-project-schedule-options v0.0.0-00010101000000-000000000000
+	notify/app/slices/create-project-schedule-time-slots v0.0.0-00010101000000-000000000000
 	notify/app/slices/create-project-screen v0.0.0-00010101000000-000000000000
-	notify/app/slices/project-colour-palette v0.0.0-00010101000000-000000000000
-	notify/app/slices/project-settings-list v0.0.0-00010101000000-000000000000
-	notify/app/slices/schedule-options v0.0.0-00010101000000-000000000000
-	notify/app/slices/schedule-time-slots v0.0.0-00010101000000-000000000000
+	notify/app/slices/create-project-settings-list v0.0.0-00010101000000-000000000000
 )
 
 require (
@@ -36,12 +36,12 @@ replace (
 	notify/app/kit => ../../kit
 )
 
+replace notify/app/slices/create-project-colour-palette => ../../slices/create-project-colour-palette
+
+replace notify/app/slices/create-project-schedule-options => ../../slices/create-project-schedule-options
+
+replace notify/app/slices/create-project-schedule-time-slots => ../../slices/create-project-schedule-time-slots
+
 replace notify/app/slices/create-project-screen => ../../slices/create-project-screen
 
-replace notify/app/slices/project-colour-palette => ../../slices/project-colour-palette
-
-replace notify/app/slices/project-settings-list => ../../slices/project-settings-list
-
-replace notify/app/slices/schedule-options => ../../slices/schedule-options
-
-replace notify/app/slices/schedule-time-slots => ../../slices/schedule-time-slots
+replace notify/app/slices/create-project-settings-list => ../../slices/create-project-settings-list

@@ -1,5 +1,5 @@
 {
-  "name": "project-settings-list",
+  "name": "create-project-settings-list",
   "title": "ProjectSettingsListView",
   "type": "STATE_VIEW",
   "boardSliceIds": [

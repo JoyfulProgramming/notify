@@ -1,4 +1,4 @@
-package projectsettingslist_test
+package createprojectsettingslist_test
 
 import (
 	"slices"
@@ -8,7 +8,7 @@ import (
 
 	"notify/app/events"
 	"notify/app/kit/kittest"
-	projectsettingslist "notify/app/slices/project-settings-list"
+	createprojectsettingslist "notify/app/slices/create-project-settings-list"
 )
 
 var at = time.Date(2026, 8, 30, 9, 0, 0, 0, time.UTC)
@@ -44,7 +44,7 @@ func assertRows(t *testing.T, got []row, want ...row) {
 }
 
 func TestEmptyBeforeAnyProjectIsCreated(t *testing.T) {
-	s := kittest.Start(t, projectsettingslist.Register)
+	s := kittest.Start(t, createprojectsettingslist.Register)
 
 	page := s.Page("/projects")
 
@@ -53,7 +53,7 @@ func TestEmptyBeforeAnyProjectIsCreated(t *testing.T) {
 }
 
 func TestShowsTheProjectsCreatedSoFar(t *testing.T) {
-	s := kittest.Start(t, projectsettingslist.Register)
+	s := kittest.Start(t, createprojectsettingslist.Register)
 	s.Given(
 		created(1, "Work", "Blue"),
 		created(2, "Mum", "Green"),
@@ -68,7 +68,7 @@ func TestShowsTheProjectsCreatedSoFar(t *testing.T) {
 }
 
 func TestShowsAllSixProjects(t *testing.T) {
-	s := kittest.Start(t, projectsettingslist.Register)
+	s := kittest.Start(t, createprojectsettingslist.Register)
 	s.Given(
 		created(1, "Work", "Blue"),
 		created(2, "Mum", "Green"),
@@ -91,7 +91,7 @@ func TestShowsAllSixProjects(t *testing.T) {
 }
 
 func TestDropsADeletedProject(t *testing.T) {
-	s := kittest.Start(t, projectsettingslist.Register)
+	s := kittest.Start(t, createprojectsettingslist.Register)
 	s.Given(
 		created(1, "Work", "Blue"),
 		created(2, "Mum", "Green"),
@@ -106,7 +106,7 @@ func TestDropsADeletedProject(t *testing.T) {
 }
 
 func TestShowsARecycledCodeAgain(t *testing.T) {
-	s := kittest.Start(t, projectsettingslist.Register)
+	s := kittest.Start(t, createprojectsettingslist.Register)
 	s.Given(
 		created(2, "Mum", "Green"),
 		deleted("2M", "Mum"),
@@ -121,7 +121,7 @@ func TestShowsARecycledCodeAgain(t *testing.T) {
 }
 
 func TestOrdersProjectsByNumber(t *testing.T) {
-	s := kittest.Start(t, projectsettingslist.Register)
+	s := kittest.Start(t, createprojectsettingslist.Register)
 	s.Given(
 		created(2, "Mum", "Green"),
 		created(1, "Work", "Blue"),

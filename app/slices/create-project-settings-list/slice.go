@@ -1,5 +1,5 @@
-// Package projectsettingslist is the ProjectSettingsListView slice: the user's projects.
-package projectsettingslist
+// Package createprojectsettingslist is the ProjectSettingsListView slice: the user's projects.
+package createprojectsettingslist
 
 import (
 	"cmp"

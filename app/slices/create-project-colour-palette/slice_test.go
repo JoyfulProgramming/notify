@@ -1,4 +1,4 @@
-package projectcolourpalette_test
+package createprojectcolourpalette_test
 
 import (
 	"slices"
@@ -8,7 +8,7 @@ import (
 
 	"notify/app/events"
 	"notify/app/kit/kittest"
-	projectcolourpalette "notify/app/slices/project-colour-palette"
+	createprojectcolourpalette "notify/app/slices/create-project-colour-palette"
 )
 
 var at = time.Date(2026, 8, 30, 9, 0, 0, 0, time.UTC)
@@ -46,7 +46,7 @@ func assertRows(t *testing.T, got []row, want ...row) {
 }
 
 func TestShowsAllSixColoursInOrder(t *testing.T) {
-	s := kittest.Start(t, projectcolourpalette.Register)
+	s := kittest.Start(t, createprojectcolourpalette.Register)
 
 	got := rows(s)
 
@@ -61,7 +61,7 @@ func TestShowsAllSixColoursInOrder(t *testing.T) {
 }
 
 func TestMarksColoursUsedByProjects(t *testing.T) {
-	s := kittest.Start(t, projectcolourpalette.Register)
+	s := kittest.Start(t, createprojectcolourpalette.Register)
 	s.Given(
 		created(1, "Work", "Blue"),
 		created(2, "Mum", "Green"),
@@ -80,7 +80,7 @@ func TestMarksColoursUsedByProjects(t *testing.T) {
 }
 
 func TestFreesTheColourOfADeletedProject(t *testing.T) {
-	s := kittest.Start(t, projectcolourpalette.Register)
+	s := kittest.Start(t, createprojectcolourpalette.Register)
 	s.Given(
 		created(2, "Mum", "Green"),
 		deleted("2M", "Mum"),
@@ -99,7 +99,7 @@ func TestFreesTheColourOfADeletedProject(t *testing.T) {
 }
 
 func TestKeepsASharedColourUsedUntilItsLastProjectIsDeleted(t *testing.T) {
-	s := kittest.Start(t, projectcolourpalette.Register)
+	s := kittest.Start(t, createprojectcolourpalette.Register)
 	s.Given(
 		created(1, "Work", "Blue"),
 		created(2, "Mum", "Blue"),

@@ -3,17 +3,17 @@
 package main
 
 import (
+	createprojectcolourpalette "notify/app/slices/create-project-colour-palette"
+	createprojectscheduleoptions "notify/app/slices/create-project-schedule-options"
+	createprojectscheduletimeslots "notify/app/slices/create-project-schedule-time-slots"
 	createprojectscreen "notify/app/slices/create-project-screen"
-	projectcolourpalette "notify/app/slices/project-colour-palette"
-	projectsettingslist "notify/app/slices/project-settings-list"
-	scheduleoptions "notify/app/slices/schedule-options"
-	scheduletimeslots "notify/app/slices/schedule-time-slots"
+	createprojectsettingslist "notify/app/slices/create-project-settings-list"
 )
 
 var registeredSlices = []slice{
+	{"create-project-colour-palette", createprojectcolourpalette.Register},
+	{"create-project-schedule-options", createprojectscheduleoptions.Register},
+	{"create-project-schedule-time-slots", createprojectscheduletimeslots.Register},
 	{"create-project-screen", createprojectscreen.Register},
-	{"project-colour-palette", projectcolourpalette.Register},
-	{"project-settings-list", projectsettingslist.Register},
-	{"schedule-options", scheduleoptions.Register},
-	{"schedule-time-slots", scheduletimeslots.Register},
+	{"create-project-settings-list", createprojectsettingslist.Register},
 }

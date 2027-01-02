@@ -1,4 +1,4 @@
-module notify/app/slices/project-colour-palette
+module notify/app/slices/create-project-settings-list
 
 go 1.27.0
 

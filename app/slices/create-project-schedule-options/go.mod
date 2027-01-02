@@ -1,4 +1,4 @@
-module notify/app/slices/schedule-time-slots
+module notify/app/slices/create-project-schedule-options
 
 go 1.27.0
 

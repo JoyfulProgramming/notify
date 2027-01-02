@@ -17,14 +17,18 @@ func TestAllowedImports(t *testing.T) {
 	}
 }
 
-func TestDefaultName(t *testing.T) {
-	for title, want := range map[string]string{
-		"ProjectSettingsListView (Create Project)": "project-settings-list-view",
-		"Sender Rules View":                        "sender-rules-view",
-		"CreateProject":                            "create-project",
-	} {
-		if got := defaultName(title); got != want {
-			t.Errorf("defaultName(%q) = %q, want %q", title, got, want)
-		}
+func TestDefaultNameStartsWithTheChapter(t *testing.T) {
+	got := defaultName("Manage Contacts", "Sender Rules View")
+
+	if want := "manage-contacts-sender-rules"; got != want {
+		t.Errorf("got %q, want %q", got, want)
+	}
+}
+
+func TestDefaultNameDoesNotRepeatTheChapter(t *testing.T) {
+	got := defaultName("Create Project", "ProjectSettingsListView (Create Project)")
+
+	if want := "create-project-settings-list"; got != want {
+		t.Errorf("got %q, want %q", got, want)
 	}
 }

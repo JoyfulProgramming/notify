@@ -1,5 +1,5 @@
-// Package projectcolourpalette is the ProjectColourPaletteView slice: the project colours, and which are used.
-package projectcolourpalette
+// Package createprojectcolourpalette is the ProjectColourPaletteView slice: the project colours, and which are used.
+package createprojectcolourpalette
 
 import (
 	"context"

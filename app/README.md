@@ -28,10 +28,13 @@ bin/deploy [machine]               # main goes to "notify", a branch to its own 
 
 1. Commit the board to git, so `boards/` is current.
 2. `go run ./cmd/slicectl check` lists the slices not built, with their IDs.
-3. `go run ./cmd/slicectl new <board-slice-id> <name>`. If the view is already
-   built under that name, this records that the module covers this slice too.
+3. `go run ./cmd/slicectl new <board-slice-id> [name]`. A name is the chapter,
+   then the slice without the words the chapter already says, and without
+   "view": `create-project-colour-palette`. That is the default. If the view is
+   already built, pass its module's name, even from another chapter, to record
+   that the module covers this slice too.
 4. Add any new event to `events/`, then write the slice and its tests.
-   `slices/project-settings-list` is the example to follow.
+   `slices/create-project-settings-list` is the example to follow.
 
 Do not edit `go.work`, `cmd/notify/slices_gen.go` or the slice lines of
 `cmd/notify/go.mod`; `slicectl generate` writes them.

@@ -1,11 +1,11 @@
-package scheduleoptions_test
+package createprojectscheduleoptions_test
 
 import (
 	"slices"
 	"testing"
 
 	"notify/app/kit/kittest"
-	scheduleoptions "notify/app/slices/schedule-options"
+	createprojectscheduleoptions "notify/app/slices/create-project-schedule-options"
 )
 
 type row struct{ id, name, status string }
@@ -22,7 +22,7 @@ func rows(s *kittest.Slice) []row {
 }
 
 func TestShowsAllSixSchedulesInOrder(t *testing.T) {
-	s := kittest.Start(t, scheduleoptions.Register)
+	s := kittest.Start(t, createprojectscheduleoptions.Register)
 
 	got := rows(s)
 
@@ -40,7 +40,7 @@ func TestShowsAllSixSchedulesInOrder(t *testing.T) {
 }
 
 func TestLinksEachScheduleToItsTimes(t *testing.T) {
-	s := kittest.Start(t, scheduleoptions.Register)
+	s := kittest.Start(t, createprojectscheduleoptions.Register)
 
 	page := s.Page("/schedules")
 

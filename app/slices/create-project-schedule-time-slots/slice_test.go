@@ -1,4 +1,4 @@
-package scheduletimeslots_test
+package createprojectscheduletimeslots_test
 
 import (
 	"net/http"
@@ -6,7 +6,7 @@ import (
 	"testing"
 
 	"notify/app/kit/kittest"
-	scheduletimeslots "notify/app/slices/schedule-time-slots"
+	createprojectscheduletimeslots "notify/app/slices/create-project-schedule-time-slots"
 )
 
 type row struct{ day, start, end string }
@@ -34,7 +34,7 @@ func on(start, end string, days ...string) []row {
 func TestShowsTheTimesOfEachSchedule(t *testing.T) {
 	weekdays := []string{"Monday", "Tuesday", "Wednesday", "Thursday", "Friday"}
 	everyDay := append(slices.Clone(weekdays), "Saturday", "Sunday")
-	s := kittest.Start(t, scheduletimeslots.Register)
+	s := kittest.Start(t, createprojectscheduletimeslots.Register)
 
 	for id, want := range map[string][]row{
 		"waking-hours":   on("07:00", "23:00", everyDay...),
@@ -50,7 +50,7 @@ func TestShowsTheTimesOfEachSchedule(t *testing.T) {
 }
 
 func TestShowsNoTimesForAnyTime(t *testing.T) {
-	s := kittest.Start(t, scheduletimeslots.Register)
+	s := kittest.Start(t, createprojectscheduletimeslots.Register)
 
 	page := s.Page("/schedules/any-time/time-slots")
 
@@ -58,7 +58,7 @@ func TestShowsNoTimesForAnyTime(t *testing.T) {
 }
 
 func TestHasNoPageForAnUnknownSchedule(t *testing.T) {
-	s := kittest.Start(t, scheduletimeslots.Register)
+	s := kittest.Start(t, createprojectscheduletimeslots.Register)
 
 	status, _ := s.Get("/schedules/never/time-slots")
 

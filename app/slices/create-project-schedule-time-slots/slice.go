@@ -1,5 +1,5 @@
-// Package scheduletimeslots is the ScheduleTimeSlotsView slice: when a schedule is active.
-package scheduletimeslots
+// Package createprojectscheduletimeslots is the ScheduleTimeSlotsView slice: when a schedule is active.
+package createprojectscheduletimeslots
 
 import (
 	"context"

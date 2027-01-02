@@ -1,5 +1,5 @@
 {
-  "name": "schedule-options",
+  "name": "create-project-schedule-options",
   "title": "ScheduleOptionsView",
   "type": "STATE_VIEW",
   "boardSliceIds": [

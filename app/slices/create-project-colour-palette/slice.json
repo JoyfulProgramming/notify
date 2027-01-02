@@ -1,5 +1,5 @@
 {
-  "name": "project-colour-palette",
+  "name": "create-project-colour-palette",
   "title": "ProjectColourPaletteView",
   "type": "STATE_VIEW",
   "boardSliceIds": [
