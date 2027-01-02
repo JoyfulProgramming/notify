@@ -13,6 +13,7 @@ require (
 	github.com/klauspost/compress v1.18.0 // indirect
 	github.com/starfederation/datastar-go v1.2.2 // indirect
 	github.com/valyala/bytebufferpool v1.0.0 // indirect
+	golang.org/x/net v0.65.0 // indirect
 )
 
 replace notify/app/events => ../../events

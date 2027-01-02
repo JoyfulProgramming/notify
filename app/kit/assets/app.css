@@ -2,12 +2,13 @@
 
 .projects { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(16rem, 100%), 1fr)); gap: var(--pico-spacing); padding: 0; }
 .projects li { display: flex; align-items: center; gap: .75rem; margin: 0; padding: .75rem 1rem; list-style: none; border: 1px solid var(--pico-muted-border-color); border-radius: var(--pico-border-radius); }
-.badge { display: inline-grid; place-items: center; flex-shrink: 0; width: 2.5rem; height: 2.5rem; border-radius: var(--pico-border-radius); background: #6b7280; color: #fff; font-size: .8rem; font-weight: 700; }
+.badge { display: inline-grid; place-items: center; flex-shrink: 0; width: 2.5rem; height: 2.5rem; border-radius: var(--pico-border-radius); background: #9ca3af; color: #000; font-size: .8rem; font-weight: 700; }
 .name { min-width: 0; overflow-wrap: anywhere; font-weight: 600; }
 
 .sign-in { max-width: 28rem; margin-inline: auto; }
 
-/* The six project colours, by the names events carry. */
+/* The six project colours, by the names events carry. Black text meets WCAG AA
+   contrast on all of them; white does not. */
 [data-colour="Blue"] { background: #3b82f6; }
 [data-colour="Green"] { background: #10b981; }
 [data-colour="Red"] { background: #ef4444; }

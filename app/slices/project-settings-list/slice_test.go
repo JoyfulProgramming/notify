@@ -1,8 +1,6 @@
 package projectsettingslist_test
 
 import (
-	"net/http"
-	"regexp"
 	"slices"
 	"strconv"
 	"testing"
@@ -27,60 +25,112 @@ func deleted(code, name string) events.ProjectDeleted {
 	return events.ProjectDeleted{ProjectID: code, Shorthand: code, Name: name, DeletedAt: at}
 }
 
-var badge = regexp.MustCompile(`data-colour="(\w+)">(\w+)</span>\s*<span class="name">([^<]+)<`)
+type row struct{ shorthand, name, colour string }
 
-// rows reads the list off the page as "shorthand name colour".
-func rows(t *testing.T, history ...events.Event) []string {
-	t.Helper()
-	s := kittest.Start(t, projectsettingslist.Register)
-	s.Given(history...)
-	status, body := s.Get("/projects")
-	if status != http.StatusOK {
-		t.Fatalf("status %d: %s", status, body)
-	}
-	var got []string
-	for _, m := range badge.FindAllStringSubmatch(body, -1) {
-		got = append(got, m[2]+" "+m[3]+" "+m[1])
+func rows(s *kittest.Slice) []row {
+	var got []row
+	for _, project := range s.Page("/projects").TestID("project-list").AllTestID("project") {
+		shorthand := project.TestID("project-shorthand")
+		got = append(got, row{shorthand.Text(), project.TestID("project-name").Text(), shorthand.Attr("data-colour")})
 	}
 	return got
 }
 
-func assertRows(t *testing.T, history []events.Event, want ...string) {
+func assertRows(t *testing.T, got []row, want ...row) {
 	t.Helper()
-	if got := rows(t, history...); !slices.Equal(got, want) {
+	if !slices.Equal(got, want) {
 		t.Errorf("got %q, want %q", got, want)
 	}
 }
 
 func TestEmptyBeforeAnyProjectIsCreated(t *testing.T) {
-	assertRows(t, nil)
+	s := kittest.Start(t, projectsettingslist.Register)
+
+	page := s.Page("/projects")
+
+	page.TestID("no-projects")
+	assertRows(t, rows(s))
 }
 
 func TestShowsTheProjectsCreatedSoFar(t *testing.T) {
-	assertRows(t, []events.Event{created(1, "Work", "Blue"), created(2, "Mum", "Green")},
-		"1W Work Blue", "2M Mum Green")
+	s := kittest.Start(t, projectsettingslist.Register)
+	s.Given(
+		created(1, "Work", "Blue"),
+		created(2, "Mum", "Green"),
+	)
+
+	got := rows(s)
+
+	assertRows(t, got,
+		row{"1W", "Work", "Blue"},
+		row{"2M", "Mum", "Green"},
+	)
 }
 
 func TestShowsAllSixProjects(t *testing.T) {
-	history := []events.Event{
-		created(1, "Work", "Blue"), created(2, "Mum", "Green"), created(3, "Friends", "Red"),
-		created(4, "Health", "Purple"), created(5, "Travel", "Orange"), created(6, "Hobbies", "Teal"),
-	}
-	assertRows(t, history,
-		"1W Work Blue", "2M Mum Green", "3F Friends Red", "4H Health Purple", "5T Travel Orange", "6H Hobbies Teal")
+	s := kittest.Start(t, projectsettingslist.Register)
+	s.Given(
+		created(1, "Work", "Blue"),
+		created(2, "Mum", "Green"),
+		created(3, "Friends", "Red"),
+		created(4, "Health", "Purple"),
+		created(5, "Travel", "Orange"),
+		created(6, "Hobbies", "Teal"),
+	)
+
+	got := rows(s)
+
+	assertRows(t, got,
+		row{"1W", "Work", "Blue"},
+		row{"2M", "Mum", "Green"},
+		row{"3F", "Friends", "Red"},
+		row{"4H", "Health", "Purple"},
+		row{"5T", "Travel", "Orange"},
+		row{"6H", "Hobbies", "Teal"},
+	)
 }
 
 func TestDropsADeletedProject(t *testing.T) {
-	assertRows(t, []events.Event{created(1, "Work", "Blue"), created(2, "Mum", "Green"), deleted("2M", "Mum")},
-		"1W Work Blue")
+	s := kittest.Start(t, projectsettingslist.Register)
+	s.Given(
+		created(1, "Work", "Blue"),
+		created(2, "Mum", "Green"),
+		deleted("2M", "Mum"),
+	)
+
+	got := rows(s)
+
+	assertRows(t, got,
+		row{"1W", "Work", "Blue"},
+	)
 }
 
 func TestShowsARecycledCodeAgain(t *testing.T) {
-	assertRows(t, []events.Event{created(2, "Mum", "Green"), deleted("2M", "Mum"), created(2, "Music", "Red")},
-		"2M Music Red")
+	s := kittest.Start(t, projectsettingslist.Register)
+	s.Given(
+		created(2, "Mum", "Green"),
+		deleted("2M", "Mum"),
+		created(2, "Music", "Red"),
+	)
+
+	got := rows(s)
+
+	assertRows(t, got,
+		row{"2M", "Music", "Red"},
+	)
 }
 
 func TestOrdersProjectsByNumber(t *testing.T) {
-	assertRows(t, []events.Event{created(2, "Mum", "Green"), created(1, "Work", "Blue")},
-		"1W Work Blue", "2M Mum Green")
+	s := kittest.Start(t, projectsettingslist.Register)
+	s.Given(
+		created(2, "Mum", "Green"),
+		created(1, "Work", "Blue"),
+	)
+
+	got := rows(s)
+
+	assertRows(t, got,
+		row{"1W", "Work", "Blue"},
+		row{"2M", "Mum", "Green"},
+	)
 }

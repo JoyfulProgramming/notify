@@ -1,21 +1,21 @@
 <nav aria-label="breadcrumb">
   <ul>
     <li>Settings</li>
-    <li>Projects</li>
+    <li aria-current="page">Projects</li>
   </ul>
 </nav>
-<article>
-  <h1>Your Projects</h1>
+<article data-testid="project-list">
+  <h1 id="projects-heading">Your Projects</h1>
   {{- if .}}
-  <ul class="projects">
+  <ul class="projects" role="list" aria-labelledby="projects-heading">
     {{- range .}}
-    <li id="project-{{.ID}}">
-      <span class="badge" data-colour="{{.Colour}}">{{.Shorthand}}</span>
-      <span class="name">{{.Name}}</span>
+    <li id="project-{{.ID}}" data-testid="project">
+      <span class="badge" data-colour="{{.Colour}}" data-testid="project-shorthand">{{.Shorthand}}</span>
+      <span class="name" data-testid="project-name">{{.Name}}</span>
     </li>
     {{- end}}
   </ul>
   {{- else}}
-  <p>No projects yet.</p>
+  <p data-testid="no-projects">No projects yet.</p>
   {{- end}}
 </article>

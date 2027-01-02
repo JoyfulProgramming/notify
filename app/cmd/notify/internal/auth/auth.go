@@ -35,9 +35,9 @@ var form = template.Must(template.New("login").Parse(`<!doctype html>
     <article class="sign-in">
     <form method="post" action="/sessions">
       <h1>Notify</h1>
-      {{if .}}<p role="alert" class="pico-color-red-500">{{.}}</p>{{end}}
+      {{if .}}<p id="password-error" role="alert" class="pico-color-red-500">{{.}}</p>{{end}}
       <label for="password">Password</label>
-      <input id="password" name="password" type="password" autocomplete="current-password" required autofocus>
+      <input id="password" name="password" type="password" autocomplete="current-password" required autofocus{{if .}} aria-invalid="true" aria-describedby="password-error"{{end}}>
       <button type="submit">Sign in</button>
     </form>
     </article>

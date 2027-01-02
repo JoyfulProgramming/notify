@@ -73,7 +73,7 @@ func TestPagesNeedAPassword(t *testing.T) {
 	}
 	page := get(h, "/projects", res.Cookies()...)
 	body, _ := io.ReadAll(page.Body)
-	if page.StatusCode != http.StatusOK || !strings.Contains(string(body), "No projects yet.") {
+	if page.StatusCode != http.StatusOK || !strings.Contains(string(body), `data-testid="no-projects"`) {
 		t.Errorf("signed in: %d %s", page.StatusCode, body)
 	}
 }

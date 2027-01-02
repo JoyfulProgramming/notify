@@ -5,6 +5,7 @@ go 1.27.0
 require (
 	github.com/andybalholm/brotli v1.2.0
 	github.com/starfederation/datastar-go v1.2.2
+	golang.org/x/net v0.65.0
 	notify/app/events v0.0.0-00010101000000-000000000000
 )
 
