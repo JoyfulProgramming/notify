@@ -3,9 +3,11 @@
 package main
 
 import (
+	projectcolourpalette "notify/app/slices/project-colour-palette"
 	projectsettingslist "notify/app/slices/project-settings-list"
 )
 
 var registeredSlices = []slice{
+	{"project-colour-palette", projectcolourpalette.Register},
 	{"project-settings-list", projectsettingslist.Register},
 }

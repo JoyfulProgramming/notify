@@ -61,7 +61,7 @@ request to the same URL gets the live stream.
 | ProjectDeletionImpactView | `GET /projects/{projectId}/deletion-impact` |
 | ProjectSlotsView | `GET /project-slots` |
 | ProjectListView | `GET /project-choices` |
-| ProjectColourPaletteView | `GET /project-colours` |
+| ProjectColourPaletteView (built) | `GET /project-colours` |
 | ProjectColourSelectionView | `GET /project-colour-selections/current` |
 | SelectNextProjectColour | `POST /project-colour-selections` |
 | ScheduleOptionsView | `GET /schedules` |

@@ -1,0 +1,19 @@
+<nav aria-label="breadcrumb">
+  <ul>
+    <li>Settings</li>
+    <li aria-current="page">Project Colours</li>
+  </ul>
+</nav>
+<article data-testid="colour-palette">
+  <h1 id="colours-heading">Project Colours</h1>
+  <ul class="colours" role="list" aria-labelledby="colours-heading">
+    {{- range .}}
+    <li id="colour-{{.Order}}" data-testid="colour">
+      <span class="badge" data-colour="{{.Name}}" data-testid="colour-order">{{.Order}}</span>
+      <span class="name" data-testid="colour-name">{{.Name}}</span>
+      <code data-testid="colour-hex">{{.Hex}}</code>
+      <small data-testid="colour-status">{{if .Used}}Used{{else}}Free{{end}}</small>
+    </li>
+    {{- end}}
+  </ul>
+</article>

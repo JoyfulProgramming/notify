@@ -7,5 +7,6 @@ use (
 	./cmd/slicectl
 	./events
 	./kit
+	./slices/project-colour-palette
 	./slices/project-settings-list
 )
