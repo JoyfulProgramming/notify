@@ -25,6 +25,10 @@ if [[ -z "$machine" ]]; then
   fi
 fi
 
+# boxd otherwise looks in the region nearest the caller, so a run from
+# elsewhere, such as CI, would not see the machine.
+export BOXD_REGION="${BOXD_REGION:-fra}"
+
 run() { boxd machine exec "$machine" -- "$1"; }
 
 read_password() {
