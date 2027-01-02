@@ -5,7 +5,6 @@ import (
 	"embed"
 	"errors"
 	"html/template"
-	"io/fs"
 	"log/slog"
 	"net/http"
 	"time"
@@ -20,15 +19,6 @@ var layout = template.Must(template.ParseFS(files, "layout.html"))
 
 // refresh keeps idle streams from being dropped by a proxy.
 const refresh = 25 * time.Second
-
-// Assets serves the stylesheet and the Datastar script under /assets/.
-func Assets() http.Handler {
-	sub, err := fs.Sub(files, "assets")
-	if err != nil {
-		panic(err) // the directory is embedded above
-	}
-	return http.StripPrefix("/assets/", http.FileServerFS(sub))
-}
 
 // LivePage serves one URL two ways: a browser gets the whole page, and the
 // Datastar request that page then makes gets a stream that redraws it whenever
