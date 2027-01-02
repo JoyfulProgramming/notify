@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+# Checks the slice rules, then vets and tests every module on its own, as if
+# the others did not exist.
+set -euo pipefail
+cd "$(dirname "${BASH_SOURCE[0]}")/.."
+go run ./cmd/slicectl check
+unformatted="$(gofmt -l .)"
+if [[ -n "$unformatted" ]]; then
+  echo "not gofmt-formatted: $unformatted" >&2
+  exit 1
+fi
+find . -name go.mod -exec dirname {} \; | sort | while read -r module; do
+  echo "== $module"
+  (cd "$module" && GOWORK=off go vet ./... && GOWORK=off go test ./...)
+done

@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# Publishes an event to the app started by bin/serve.
+#   bin/emit <EventType> '<json>'
+set -euo pipefail
+cd "$(dirname "${BASH_SOURCE[0]}")/.."
+exec go run ./cmd/notify emit "$@"

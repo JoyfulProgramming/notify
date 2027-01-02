@@ -1,0 +1,57 @@
+#!/usr/bin/env bash
+# Builds the app and runs it on a boxd machine under systemd.
+#   bin/deploy <machine>
+# The first deploy to a machine needs NOTIFY_PASSWORD (16+ characters).
+# Events live in /var/lib/notify on the machine and survive deploys.
+set -euo pipefail
+cd "$(dirname "${BASH_SOURCE[0]}")/.."
+machine="${1:?usage: bin/deploy <machine>}"
+
+run() { boxd machine exec "$machine" -- "$1"; }
+
+if ! run 'sudo test -f /etc/notify.env'; then
+  : "${NOTIFY_PASSWORD:?set NOTIFY_PASSWORD for the first deploy to this machine}"
+  if ((${#NOTIFY_PASSWORD} < 16)) || [[ "$NOTIFY_PASSWORD" == *[\"\\$'\n']* ]]; then
+    echo "NOTIFY_PASSWORD needs 16+ characters, without quotes, backslashes or newlines" >&2
+    exit 1
+  fi
+  # Sent on stdin, so the password never appears in a command line.
+  printf 'NOTIFY_PASSWORD="%s"\n' "$NOTIFY_PASSWORD" |
+    run 'sudo install -m 600 /dev/null /etc/notify.env && sudo tee /etc/notify.env >/dev/null'
+fi
+
+bin/build
+boxd machine cp dist/notify-linux-amd64 "$machine:/tmp/notify.new"
+
+boxd machine cp - "$machine:/tmp/notify.service" <<'UNIT'
+[Unit]
+Description=Notify
+After=network.target
+
+[Service]
+ExecStart=/opt/notify/notify
+Environment=NOTIFY_ADDR=0.0.0.0:8080
+Environment=NOTIFY_DATA_DIR=/var/lib/notify
+EnvironmentFile=/etc/notify.env
+DynamicUser=yes
+StateDirectory=notify
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
+UNIT
+
+run 'set -e
+  sudo mkdir -p /opt/notify
+  sudo install -m 755 /tmp/notify.new /opt/notify/notify.new
+  sudo mv /opt/notify/notify.new /opt/notify/notify
+  sudo mv /tmp/notify.service /etc/systemd/system/notify.service
+  sudo systemctl daemon-reload
+  sudo systemctl enable notify
+  sudo systemctl restart notify'
+
+run 'for i in $(seq 20); do curl -fsS http://127.0.0.1:8080/healthz && exit 0; sleep 1; done
+  sudo journalctl -u notify -n 40 --no-pager; exit 1'
+
+boxd machine proxy set-port --vm "$machine" --port 8080
+echo "deployed: https://$machine.boxd.sh"

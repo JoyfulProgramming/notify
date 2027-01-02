@@ -80,3 +80,8 @@ Temporary Items
 
 # End of https://www.toptal.com/developers/gitignore/api/macos
 n
+# app/ is a multi-module workspace, so its go.work is part of the source.
+!/app/go.work
+!/app/go.work.sum
+/app/dist/
+/app/data/

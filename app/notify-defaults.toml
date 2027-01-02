@@ -1,0 +1,11 @@
+# Default field values used by bin/notify when a flag is omitted.
+# The sender_identifier and identifier_type apply only with the default sender.
+
+[notify.send]
+source_app        = "WhatsApp"
+sender            = "Mike"
+sender_identifier = "+447700900111"
+identifier_type   = "phone"
+group_id          = ""
+group_name        = ""
+body              = "Can you call Mum later, she is not feeling great"

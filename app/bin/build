@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# Builds the single static binary for boxd machines (linux/amd64).
+set -euo pipefail
+cd "$(dirname "${BASH_SOURCE[0]}")/.."
+mkdir -p dist
+CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build -trimpath -o dist/notify-linux-amd64 ./cmd/notify
+ls -l dist/notify-linux-amd64

@@ -1,0 +1,127 @@
+#!/usr/bin/env bash
+# Publishes a Signal Captured event to the app started by bin/serve, standing in
+# for the capture side of Notify, which is not built yet.
+#
+# Usage:
+#   bin/notify send [-s APP] [-f SENDER] [--sender-id ID] [--id-type TYPE]
+#                   [-i GROUP_ID] [--group-name NAME] [-b BODY] [--id ID]
+#
+# Unset fields fall back to values in app/notify-defaults.toml.
+set -euo pipefail
+
+APP_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+DEFAULTS_FILE="$APP_DIR/notify-defaults.toml"
+
+usage() {
+  cat >&2 <<USAGE
+usage:
+  bin/notify send [-s SOURCE_APP] [-f SENDER] [--sender-id ID] [--id-type TYPE]
+                  [-i GROUP_ID] [--group-name NAME] [-b BODY] [--id SIGNAL_ID]
+
+  -s, --source-app   app the message came from (e.g. WhatsApp, Slack)
+  -f, --sent-by      sender's display name
+      --sender-id    what identifies the sender: phone, email or username
+      --id-type      phone, email, username or name
+  -i, --sent-in      group id; leave out for a direct message
+      --group-name   group's display name
+  -b, --body         message text
+      --id           signal id (default: a new UUID)
+
+A sender given with -f but no --sender-id is identified as "SOURCE_APP:SENDER",
+with type "name". Unset fields fall back to app/notify-defaults.toml.
+USAGE
+  exit 1
+}
+
+# Read a value from a [section] in the TOML defaults file.
+# Usage: toml_get "notify.send" "source_app"
+toml_get() {
+  local section="$1" key="$2"
+  [[ -f "$DEFAULTS_FILE" ]] || return 0
+  awk -v section="[$section]" -v key="$key" '
+    $0 == section        { in_section=1; next }
+    /^\[/                { in_section=0 }
+    in_section && $0 ~ "^"key"[ \t]*=" {
+      sub(/^[^=]*=[ \t]*/, "")
+      gsub(/^[[:space:]]*"|"[[:space:]]*$/, "")
+      print
+      exit
+    }
+  ' "$DEFAULTS_FILE"
+}
+
+default() { toml_get "notify.send" "$1"; }
+
+subcmd="${1:-}"
+shift || true
+
+case "$subcmd" in
+  send) ;;
+  ""|--help|-h) usage ;;
+  *) echo "unknown subcommand: $subcmd" >&2; usage ;;
+esac
+
+app="" sender="" sender_id="" id_type="" group_id="" group_name="" body="" id=""
+
+while [[ $# -gt 0 ]]; do
+  case "$1" in
+    -s|--source-app) app="${2:?$1 requires a value}";        shift 2 ;;
+    -f|--sent-by)    sender="${2:?$1 requires a value}";     shift 2 ;;
+    --sender-id)     sender_id="${2:?$1 requires a value}";  shift 2 ;;
+    --id-type)       id_type="${2:?$1 requires a value}";    shift 2 ;;
+    -i|--sent-in)    group_id="${2:?$1 requires a value}";   shift 2 ;;
+    --group-name)    group_name="${2:?$1 requires a value}"; shift 2 ;;
+    -b|--body)       body="${2:?$1 requires a value}";       shift 2 ;;
+    --id)            id="${2:?$1 requires a value}";         shift 2 ;;
+    *) echo "unknown option: $1" >&2; usage ;;
+  esac
+done
+
+[[ -n "$app" ]]  || app="$(default source_app)"
+[[ -n "$body" ]] || body="$(default body)"
+
+# The default identifier belongs to the default sender, so it is never given to
+# someone else.
+if [[ -z "$sender" ]]; then
+  sender="$(default sender)"
+  if [[ -z "$sender_id" ]]; then
+    sender_id="$(default sender_identifier)"
+    [[ -n "$id_type" ]] || id_type="$(default identifier_type)"
+  fi
+fi
+if [[ -z "$sender_id" ]]; then
+  sender_id="$app:$sender"
+  id_type="${id_type:-name}"
+fi
+if [[ -z "$id_type" ]]; then
+  echo "error: --id-type is required with --sender-id" >&2
+  exit 1
+fi
+
+# Likewise, the default group name only goes with the default group.
+if [[ -z "$group_id" ]]; then
+  group_id="$(default group_id)"
+  [[ -n "$group_name" ]] || group_name="$(default group_name)"
+fi
+
+[[ -n "$id" ]] || id="$(uuidgen | tr '[:upper:]' '[:lower:]')"
+
+if ! command -v jq >/dev/null 2>&1; then
+  echo "error: jq is required (brew install jq)" >&2
+  exit 1
+fi
+
+event="$(jq -n \
+  --arg signalId         "$id" \
+  --arg sender           "$sender" \
+  --arg senderIdentifier "$sender_id" \
+  --arg identifierType   "$id_type" \
+  --arg sourceApp        "$app" \
+  --arg groupId          "$group_id" \
+  --arg groupName        "$group_name" \
+  --arg body             "$body" \
+  --arg receivedAt       "$(date -u +%Y-%m-%dT%H:%M:%SZ)" \
+  '$ARGS.named | with_entries(select(.value != ""))')"
+
+printf '%s\n' "$event"
+exec "$APP_DIR/bin/emit" SignalCaptured "$event"

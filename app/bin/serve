@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# Runs the app for development at http://127.0.0.1:8080, with no password.
+# Publish events from another terminal: bin/emit ProjectCreated '{...}'
+set -euo pipefail
+cd "$(dirname "${BASH_SOURCE[0]}")/.."
+export NOTIFY_NATS_ADDR="${NOTIFY_NATS_ADDR:-127.0.0.1:4222}"
+exec go run ./cmd/notify
