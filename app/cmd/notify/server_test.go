@@ -118,6 +118,6 @@ func TestOneBrokenSliceLeavesTheRestServing(t *testing.T) {
 		t.Errorf("health: %d %q", health.StatusCode, body)
 	}
 	if res := get(h, "/projects"); res.StatusCode != http.StatusOK {
-		t.Errorf("roster: %d", res.StatusCode)
+		t.Errorf("projects: %d", res.StatusCode)
 	}
 }

@@ -13,8 +13,8 @@ import (
 // ErrCatchingUp means a view has not yet replayed the stored events.
 var ErrCatchingUp = errors.New("view is still catching up")
 
-// View is a slice's state, built by folding events. It lives in memory and is
-// rebuilt from the bus at every start.
+// View is a slice's state, built by applying events to it. It lives in memory
+// and is rebuilt from the bus at every start.
 type View[T any] struct {
 	ready <-chan struct{}
 
@@ -24,20 +24,20 @@ type View[T any] struct {
 	watchers map[chan struct{}]struct{}
 }
 
-// NewView subscribes to the given event types and folds them, in order, into
-// initial. fold must not change the state it is given; it returns a new one,
-// because readers may still hold the old value.
+// NewView subscribes to the given event types and applies them, in order, to
+// initial. applyEvent must not change the state it is given; it returns a new
+// one, because readers may still hold the old value.
 //
-// If an event cannot be decoded, or fold panics, the view stops and reports the
-// error from then on. Other slices are unaffected.
-func NewView[T any](ctx context.Context, d Deps, initial T, fold func(T, events.Event) T, types ...events.Event) (*View[T], error) {
+// If an event cannot be decoded, or applyEvent panics, the view stops and
+// reports the error from then on. Other slices are unaffected.
+func NewView[T any](ctx context.Context, d Deps, initial T, applyEvent func(T, events.Event) T, types ...events.Event) (*View[T], error) {
 	v := &View[T]{state: initial, watchers: map[chan struct{}]struct{}{}}
 	names := make([]string, len(types))
 	for i, t := range types {
-		names[i] = t.EventType()
+		names[i] = t.Type()
 	}
 	ready, err := d.Bus.Subscribe(ctx, names, func(r Record) {
-		if err := v.apply(r, fold); err != nil {
+		if err := v.apply(r, applyEvent); err != nil {
 			d.logger().Error("view stopped", "error", err)
 		}
 	})
@@ -52,7 +52,7 @@ func NewView[T any](ctx context.Context, d Deps, initial T, fold func(T, events.
 	return v, nil
 }
 
-func (v *View[T]) apply(r Record, fold func(T, events.Event) T) (failure error) {
+func (v *View[T]) apply(r Record, applyEvent func(T, events.Event) T) (failure error) {
 	v.mu.Lock()
 	defer v.mu.Unlock()
 	if v.err != nil {
@@ -60,7 +60,7 @@ func (v *View[T]) apply(r Record, fold func(T, events.Event) T) (failure error) 
 	}
 	defer func() {
 		if p := recover(); p != nil {
-			failure = fmt.Errorf("folding %s panicked: %v", r.Type, p)
+			failure = fmt.Errorf("applying %s panicked: %v", r.Type, p)
 			v.err = failure
 		}
 		v.notify()
@@ -71,7 +71,7 @@ func (v *View[T]) apply(r Record, fold func(T, events.Event) T) (failure error) 
 		v.err = err
 		return err
 	}
-	v.state = fold(v.state, e)
+	v.state = applyEvent(v.state, e)
 	return nil
 }
 

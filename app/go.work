@@ -7,5 +7,5 @@ use (
 	./cmd/slicectl
 	./events
 	./kit
-	./slices/project-roster
+	./slices/project-settings-list
 )

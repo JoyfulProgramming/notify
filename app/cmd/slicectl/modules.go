@@ -188,8 +188,8 @@ func generate(app string) error {
 	return err
 }
 
-// defaultName turns "ProjectRosterView (Create Project)" into
-// "project-roster-view".
+// defaultName turns "ProjectSettingsListView (Create Project)" into
+// "project-settings-list-view".
 func defaultName(title string) string {
 	title, _, _ = strings.Cut(title, "(")
 	words := regexp.MustCompile(`[A-Z]+[a-z0-9]*|[a-z0-9]+`).FindAllString(title, -1)

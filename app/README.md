@@ -31,7 +31,7 @@ bin/deploy <boxd-machine>        # needs NOTIFY_PASSWORD the first time
 3. `go run ./cmd/slicectl new <board-slice-id> <name>`. If the view is already
    built under that name, this records that the module covers this slice too.
 4. Add any new event to `events/`, then write the slice and its tests.
-   `slices/project-roster` is the example to follow.
+   `slices/project-settings-list` is the example to follow.
 
 Do not edit `go.work`, `cmd/notify/slices_gen.go` or the slice lines of
 `cmd/notify/go.mod`; `slicectl generate` writes them.
@@ -41,10 +41,10 @@ Do not edit `go.work`, `cmd/notify/slices_gen.go` or the slice lines of
 - Import only the standard library, `kit`, `events` and `datastar-go`. Never
   another slice, never NATS.
 - Expose `Register(ctx context.Context, d kit.Deps) error`.
-- Build state by folding events. A command checks its rules against its own
-  fold; it never asks a view slice.
-- A fold must not change the state it is given.
-- If a slice cannot decode an event or its fold panics, only that slice stops.
+- Build state by applying events, one at a time. A command checks its rules
+  against state it built itself; it never asks a view slice.
+- `applyEvent` must not change the state it is given; it returns a new one.
+- If a slice cannot decode an event or `applyEvent` panics, only that slice stops.
   `/healthz` then answers 503 and names it.
 
 ## Routes
@@ -55,7 +55,7 @@ request to the same URL gets the live stream.
 
 | Slice | Route |
 |---|---|
-| ProjectRosterView (built) | `GET /projects` |
+| ProjectSettingsListView (built) | `GET /projects` |
 | CreateProject | `POST /projects` |
 | ProjectDetailView / DeleteProject | `GET` / `DELETE /projects/{projectId}` |
 | ProjectDeletionImpactView | `GET /projects/{projectId}/deletion-impact` |

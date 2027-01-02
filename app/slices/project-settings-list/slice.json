@@ -1,6 +1,6 @@
 {
-  "name": "project-roster",
-  "title": "ProjectRosterView",
+  "name": "project-settings-list",
+  "title": "ProjectSettingsListView",
   "type": "STATE_VIEW",
   "boardSliceIds": [
     "23a73461-6fc6-4906-8ab8-9d9c524a23df",

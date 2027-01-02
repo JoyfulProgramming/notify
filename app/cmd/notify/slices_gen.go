@@ -3,9 +3,9 @@
 package main
 
 import (
-	projectroster "notify/app/slices/project-roster"
+	projectsettingslist "notify/app/slices/project-settings-list"
 )
 
 var registeredSlices = []slice{
-	{"project-roster", projectroster.Register},
+	{"project-settings-list", projectsettingslist.Register},
 }

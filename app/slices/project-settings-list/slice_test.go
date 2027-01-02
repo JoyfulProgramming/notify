@@ -1,4 +1,4 @@
-package projectroster_test
+package projectsettingslist_test
 
 import (
 	"net/http"
@@ -10,7 +10,7 @@ import (
 
 	"notify/app/events"
 	"notify/app/kit/kittest"
-	projectroster "notify/app/slices/project-roster"
+	projectsettingslist "notify/app/slices/project-settings-list"
 )
 
 var at = time.Date(2026, 8, 30, 9, 0, 0, 0, time.UTC)
@@ -29,10 +29,10 @@ func deleted(code, name string) events.ProjectDeleted {
 
 var badge = regexp.MustCompile(`data-colour="(\w+)">(\w+)</span>\s*<span class="name">([^<]+)<`)
 
-// rows reads the roster off the page as "shorthand name colour".
+// rows reads the list off the page as "shorthand name colour".
 func rows(t *testing.T, history ...events.Event) []string {
 	t.Helper()
-	s := kittest.Start(t, projectroster.Register)
+	s := kittest.Start(t, projectsettingslist.Register)
 	s.Given(history...)
 	status, body := s.Get("/projects")
 	if status != http.StatusOK {
@@ -46,7 +46,7 @@ func rows(t *testing.T, history ...events.Event) []string {
 }
 
 // The first four cases are the board's scenarios for this slice.
-func TestRoster(t *testing.T) {
+func TestProjectSettingsListView(t *testing.T) {
 	work, mum := created(1, "Work", "Blue"), created(2, "Mum", "Green")
 	six := []events.Event{
 		work, mum, created(3, "Friends", "Red"), created(4, "Health", "Purple"),

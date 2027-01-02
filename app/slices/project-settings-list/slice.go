@@ -1,5 +1,5 @@
-// Package projectroster is the ProjectRosterView slice: the user's projects.
-package projectroster
+// Package projectsettingslist is the ProjectSettingsListView slice: the user's projects.
+package projectsettingslist
 
 import (
 	"context"
@@ -17,7 +17,7 @@ var page = template.Must(template.New("page").Parse(pageHTML))
 
 // Register wires the slice into the app.
 func Register(ctx context.Context, d kit.Deps) error {
-	view, err := kit.NewView(ctx, d, nil, fold, events.ProjectCreated{}, events.ProjectDeleted{})
+	view, err := kit.NewView(ctx, d, nil, applyEvent, events.ProjectCreated{}, events.ProjectDeleted{})
 	if err != nil {
 		return err
 	}

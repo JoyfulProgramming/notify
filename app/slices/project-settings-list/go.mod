@@ -1,4 +1,4 @@
-module notify/app/slices/project-roster
+module notify/app/slices/project-settings-list
 
 go 1.27.0
 

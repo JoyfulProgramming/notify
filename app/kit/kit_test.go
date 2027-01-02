@@ -17,9 +17,9 @@ func TestMemoryBus(t *testing.T) {
 
 func count(n int, _ events.Event) int { return n + 1 }
 
-func newView(t *testing.T, bus kit.Bus, m *kit.Monitor, name string, fold func(int, events.Event) int) *kit.View[int] {
+func newView(t *testing.T, bus kit.Bus, m *kit.Monitor, name string, applyEvent func(int, events.Event) int) *kit.View[int] {
 	t.Helper()
-	v, err := kit.NewView(context.Background(), kit.Deps{Name: name, Bus: bus, Monitor: m}, 0, fold, events.ProjectCreated{})
+	v, err := kit.NewView(context.Background(), kit.Deps{Name: name, Bus: bus, Monitor: m}, 0, applyEvent, events.ProjectCreated{})
 	if err != nil {
 		t.Fatal(err)
 	}

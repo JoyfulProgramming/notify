@@ -37,9 +37,9 @@ func Encode(e events.Event) (subject string, data []byte, err error) {
 	}
 	data, err = json.Marshal(e)
 	if err != nil {
-		return "", nil, fmt.Errorf("encoding %s: %w", e.EventType(), err)
+		return "", nil, fmt.Errorf("encoding %s: %w", e.Type(), err)
 	}
-	return "events." + e.Stream() + "." + e.EventType(), data, nil
+	return "events." + e.Stream() + "." + e.Type(), data, nil
 }
 
 // MemoryBus is an in-process Bus for slice tests. It delivers during Publish,
@@ -67,7 +67,7 @@ func (b *MemoryBus) Publish(_ context.Context, e events.Event) error {
 	if err != nil {
 		return err
 	}
-	b.PublishRaw(Record{Type: e.EventType(), Data: data})
+	b.PublishRaw(Record{Type: e.Type(), Data: data})
 	return nil
 }
 

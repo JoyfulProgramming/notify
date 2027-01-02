@@ -19,9 +19,9 @@ func TestAllowedImports(t *testing.T) {
 
 func TestDefaultName(t *testing.T) {
 	for title, want := range map[string]string{
-		"ProjectRosterView (Create Project)": "project-roster-view",
-		"Sender Rules View":                  "sender-rules-view",
-		"CreateProject":                      "create-project",
+		"ProjectSettingsListView (Create Project)": "project-settings-list-view",
+		"Sender Rules View":                        "sender-rules-view",
+		"CreateProject":                            "create-project",
 	} {
 		if got := defaultName(title); got != want {
 			t.Errorf("defaultName(%q) = %q, want %q", title, got, want)

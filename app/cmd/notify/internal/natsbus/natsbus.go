@@ -126,7 +126,7 @@ func (b *Bus) Publish(ctx context.Context, e events.Event) error {
 		return err
 	}
 	if _, err := b.js.Publish(ctx, subject, data); err != nil {
-		return fmt.Errorf("storing %s: %w", e.EventType(), err)
+		return fmt.Errorf("storing %s: %w", e.Type(), err)
 	}
 	return nil
 }

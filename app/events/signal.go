@@ -23,8 +23,8 @@ type SignalCaptured struct {
 	ReceivedAt     time.Time `json:"receivedAt"`
 }
 
-func (SignalCaptured) EventType() string { return "SignalCaptured" }
-func (SignalCaptured) Stream() string    { return "signal" }
+func (SignalCaptured) Type() string   { return "SignalCaptured" }
+func (SignalCaptured) Stream() string { return "signal" }
 
 func (e SignalCaptured) Validate() error {
 	knownType := false
@@ -32,7 +32,7 @@ func (e SignalCaptured) Validate() error {
 	case "phone", "email", "username", "name":
 		knownType = true
 	}
-	return required(e.EventType(),
+	return required(e.Type(),
 		field{"signalId", e.SignalID == ""},
 		field{"sender", e.Sender == ""},
 		field{"senderIdentifier", e.SenderIdentifier == ""},

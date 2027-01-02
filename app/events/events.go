@@ -14,8 +14,8 @@ import (
 
 // Event is a fact that has happened. Implementations are plain values.
 type Event interface {
-	// EventType is the board's event name, such as "ProjectCreated".
-	EventType() string
+	// Type is the board's event name, such as "ProjectCreated".
+	Type() string
 	// Stream groups related events, such as "project".
 	Stream() string
 	// Validate reports whether the event carries everything the board says it must.
@@ -26,10 +26,10 @@ var decoders = map[string]func([]byte) (Event, error){}
 
 func register[E Event]() {
 	var zero E
-	decoders[zero.EventType()] = func(data []byte) (Event, error) {
+	decoders[zero.Type()] = func(data []byte) (Event, error) {
 		var e E
 		if err := json.Unmarshal(data, &e); err != nil {
-			return nil, fmt.Errorf("%s: %w", zero.EventType(), err)
+			return nil, fmt.Errorf("%s: %w", zero.Type(), err)
 		}
 		if err := e.Validate(); err != nil {
 			return nil, err

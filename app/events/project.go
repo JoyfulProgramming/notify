@@ -18,11 +18,11 @@ type ProjectCreated struct {
 	CreatedAt  time.Time `json:"createdAt"`
 }
 
-func (ProjectCreated) EventType() string { return "ProjectCreated" }
-func (ProjectCreated) Stream() string    { return "project" }
+func (ProjectCreated) Type() string   { return "ProjectCreated" }
+func (ProjectCreated) Stream() string { return "project" }
 
 func (e ProjectCreated) Validate() error {
-	return required(e.EventType(),
+	return required(e.Type(),
 		field{"projectId", e.ProjectID == ""},
 		field{"number", e.Number < 1},
 		field{"shorthand", e.Shorthand == ""},
@@ -41,11 +41,11 @@ type ProjectDeleted struct {
 	DeletedAt time.Time `json:"deletedAt"`
 }
 
-func (ProjectDeleted) EventType() string { return "ProjectDeleted" }
-func (ProjectDeleted) Stream() string    { return "project" }
+func (ProjectDeleted) Type() string   { return "ProjectDeleted" }
+func (ProjectDeleted) Stream() string { return "project" }
 
 func (e ProjectDeleted) Validate() error {
-	return required(e.EventType(),
+	return required(e.Type(),
 		field{"projectId", e.ProjectID == ""},
 		field{"shorthand", e.Shorthand == ""},
 		field{"name", e.Name == ""},

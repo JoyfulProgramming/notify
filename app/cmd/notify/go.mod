@@ -7,7 +7,7 @@ require (
 	github.com/nats-io/nats.go v1.56.0
 	notify/app/events v0.0.0-00010101000000-000000000000
 	notify/app/kit v0.0.0-00010101000000-000000000000
-	notify/app/slices/project-roster v0.0.0-00010101000000-000000000000
+	notify/app/slices/project-settings-list v0.0.0-00010101000000-000000000000
 )
 
 require (
@@ -32,4 +32,4 @@ replace (
 	notify/app/kit => ../../kit
 )
 
-replace notify/app/slices/project-roster => ../../slices/project-roster
+replace notify/app/slices/project-settings-list => ../../slices/project-settings-list
