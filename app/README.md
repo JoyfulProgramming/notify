@@ -65,7 +65,7 @@ request to the same URL gets the live stream.
 | ProjectColourSelectionView | `GET /project-colour-selections/current` |
 | SelectNextProjectColour | `POST /project-colour-selections` |
 | ScheduleOptionsView (built) | `GET /schedules` |
-| ScheduleTimeSlotsView | `GET /schedules/{scheduleId}/time-slots` |
+| ScheduleTimeSlotsView (built) | `GET /schedules/{scheduleId}/time-slots` |
 | SignalsListView | `GET /signals` |
 | SignalsByContactView / SignalsByGroupView | `GET /signal-groupings/contact` / `GET /signal-groupings/group` |
 | ArchivedSignalsView / ArchiveSignals | `GET` / `POST /archived-signals` |

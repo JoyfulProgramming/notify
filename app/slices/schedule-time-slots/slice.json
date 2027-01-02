@@ -1,0 +1,8 @@
+{
+  "name": "schedule-time-slots",
+  "title": "ScheduleTimeSlotsView",
+  "type": "STATE_VIEW",
+  "boardSliceIds": [
+    "324db592-7fca-418f-9582-6d204c489d19"
+  ]
+}

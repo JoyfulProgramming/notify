@@ -24,6 +24,13 @@ const refresh = 25 * time.Second
 // Datastar request that page then makes gets a stream that redraws it whenever
 // the read model changes. body is executed with the read model's state.
 func LivePage[T any](v *ReadModel[T], title string, body *template.Template) http.Handler {
+	return LivePageFor(v, title, body, func(state T, _ *http.Request) (T, bool) { return state, true })
+}
+
+// LivePageFor is LivePage for a URL that names part of the state, such as one
+// with an ID in its path. body is executed with what find returns. If it
+// returns false there is no such page.
+func LivePageFor[T, P any](v *ReadModel[T], title string, body *template.Template, find func(T, *http.Request) (P, bool)) http.Handler {
 	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		w.Header().Set("Vary", "Datastar-Request")
 		w.Header().Set("Cache-Control", "no-store")
@@ -31,7 +38,11 @@ func LivePage[T any](v *ReadModel[T], title string, body *template.Template) htt
 		changed, stop := v.Watch()
 		defer stop()
 
-		fragment, err := render(v, body)
+		fragment, err := render(v, body, r, find)
+		if errors.Is(err, errNoPage) {
+			http.NotFound(w, r)
+			return
+		}
 		if err != nil {
 			unavailable(w, r, err)
 			return
@@ -54,7 +65,7 @@ func LivePage[T any](v *ReadModel[T], title string, body *template.Template) htt
 			case <-changed:
 			case <-tick.C:
 			}
-			if fragment, err = render(v, body); err != nil {
+			if fragment, err = render(v, body, r, find); err != nil {
 				slog.Error("stream closed", "path", r.URL.Path, "error", err)
 				return
 			}
@@ -62,14 +73,20 @@ func LivePage[T any](v *ReadModel[T], title string, body *template.Template) htt
 	})
 }
 
-func render[T any](v *ReadModel[T], body *template.Template) (template.HTML, error) {
+var errNoPage = errors.New("no such page")
+
+func render[T, P any](v *ReadModel[T], body *template.Template, r *http.Request, find func(T, *http.Request) (P, bool)) (template.HTML, error) {
 	state, err := v.Current()
 	if err != nil {
 		return "", err
 	}
+	part, ok := find(state, r)
+	if !ok {
+		return "", errNoPage
+	}
 	var buf bytes.Buffer
 	buf.WriteString(`<div id="view">`)
-	if err := body.Execute(&buf, state); err != nil {
+	if err := body.Execute(&buf, part); err != nil {
 		return "", err
 	}
 	buf.WriteString(`</div>`)

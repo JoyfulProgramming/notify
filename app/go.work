@@ -10,4 +10,5 @@ use (
 	./slices/project-colour-palette
 	./slices/project-settings-list
 	./slices/schedule-options
+	./slices/schedule-time-slots
 )

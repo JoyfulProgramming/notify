@@ -1,0 +1,28 @@
+<nav aria-label="breadcrumb">
+  <ul>
+    <li>Settings</li>
+    <li><a href="/schedules">Schedules</a></li>
+    <li aria-current="page">{{.ID}}</li>
+  </ul>
+</nav>
+<article data-testid="schedule-time-slots">
+  <h1 id="time-slots-heading">Schedule Times</h1>
+  {{- if .Slots}}
+  <table aria-labelledby="time-slots-heading">
+    <thead>
+      <tr><th scope="col">Day</th><th scope="col">Start</th><th scope="col">End</th></tr>
+    </thead>
+    <tbody>
+      {{- range .Slots}}
+      <tr data-testid="time-slot">
+        <th scope="row" data-testid="time-slot-day">{{.DayOfWeek}}</th>
+        <td data-testid="time-slot-start">{{.StartTime}}</td>
+        <td data-testid="time-slot-end">{{.EndTime}}</td>
+      </tr>
+      {{- end}}
+    </tbody>
+  </table>
+  {{- else}}
+  <p data-testid="no-time-slots">This schedule has no set times.</p>
+  {{- end}}
+</article>
