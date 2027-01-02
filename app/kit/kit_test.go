@@ -55,6 +55,14 @@ func TestUndecodableEventStopsTheReadModel(t *testing.T) {
 	}
 }
 
+func TestFixedReadModelIsReadyAtOnce(t *testing.T) {
+	v := kit.NewFixedReadModel("reference data")
+
+	if state, err := v.Current(); err != nil || state != "reference data" {
+		t.Errorf("got %q, %v", state, err)
+	}
+}
+
 func TestCheckPattern(t *testing.T) {
 	for _, ok := range []string{"GET /projects", "DELETE /projects/{projectId}", "GET /schedules/{scheduleId}/time-slots"} {
 		if err := kit.CheckPattern(ok); err != nil {

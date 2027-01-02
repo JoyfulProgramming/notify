@@ -9,6 +9,7 @@ require (
 	notify/app/kit v0.0.0-00010101000000-000000000000
 	notify/app/slices/project-colour-palette v0.0.0-00010101000000-000000000000
 	notify/app/slices/project-settings-list v0.0.0-00010101000000-000000000000
+	notify/app/slices/schedule-options v0.0.0-00010101000000-000000000000
 )
 
 require (
@@ -36,3 +37,5 @@ replace (
 replace notify/app/slices/project-colour-palette => ../../slices/project-colour-palette
 
 replace notify/app/slices/project-settings-list => ../../slices/project-settings-list
+
+replace notify/app/slices/schedule-options => ../../slices/schedule-options

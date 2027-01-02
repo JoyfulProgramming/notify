@@ -9,4 +9,5 @@ use (
 	./kit
 	./slices/project-colour-palette
 	./slices/project-settings-list
+	./slices/schedule-options
 )

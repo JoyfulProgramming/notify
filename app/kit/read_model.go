@@ -13,8 +13,8 @@ import (
 // ErrCatchingUp means a read model has not yet replayed the stored events.
 var ErrCatchingUp = errors.New("read model is still catching up")
 
-// ReadModel is a slice's state, built by applying events to it. It lives in memory
-// and is rebuilt from the bus at every start.
+// ReadModel is a slice's state. One made from events lives in memory and is
+// rebuilt from the bus at every start.
 type ReadModel[T any] struct {
 	ready <-chan struct{}
 
@@ -50,6 +50,13 @@ func NewReadModel[T any](ctx context.Context, d Deps, initial T, applyEvent func
 		return err
 	})
 	return v, nil
+}
+
+// NewFixedReadModel holds reference data that no event changes. It is ready at once.
+func NewFixedReadModel[T any](state T) *ReadModel[T] {
+	ready := make(chan struct{})
+	close(ready)
+	return &ReadModel[T]{ready: ready, state: state, watchers: map[chan struct{}]struct{}{}}
 }
 
 func (v *ReadModel[T]) apply(r Record, applyEvent func(T, events.Event) T) (failure error) {
