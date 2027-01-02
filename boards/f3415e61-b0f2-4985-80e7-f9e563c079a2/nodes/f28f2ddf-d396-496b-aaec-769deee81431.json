@@ -22,7 +22,13 @@
         "cardinality": "Single"
       }
     ],
-    "description": "Tracks which palette colour NAME is currently selected in the in-progress Create Project dialog for this session. Before any ProjectColourSelected event, defaults to the first ProjectColourPaletteView entry not already present in ProjectRosterView.colour. To render, look up this name in ProjectColourPaletteView for its hex value."
+    "linkedTo": null,
+    "description": "Tracks which palette colour NAME is currently selected in the in-progress Create Project dialog for this session. Before any ProjectColourSelected event, defaults to the first ProjectColourPaletteView entry not already present in ProjectSettingsListView.colour. To render, look up this name in ProjectColourPaletteView for its hex value.",
+    "changedAttributes": [
+      "meta.description"
+    ]
   },
-  "hash": "1qt34rl"
+  "hash": "oxh4s",
+  "timestamp": 1798866625445,
+  "userId": null
 }

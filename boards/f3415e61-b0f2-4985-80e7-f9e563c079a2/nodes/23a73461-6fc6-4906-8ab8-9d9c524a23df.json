@@ -9,13 +9,19 @@
   "data": {
     "type": "SLICE_BORDER",
     "colId": "f10c2f3d-1bca-41cf-b982-1b9bb5a2835c",
-    "title": "ProjectRosterView"
+    "title": "ProjectSettingsListView"
   },
   "meta": {
     "type": "SLICE_BORDER",
     "colId": "f10c2f3d-1bca-41cf-b982-1b9bb5a2835c",
-    "title": "ProjectRosterView (Create Project)",
-    "linkedTo": null
+    "title": "ProjectSettingsListView (Create Project)",
+    "linkedTo": null,
+    "changedAttributes": [
+      "meta.title",
+      "data.title"
+    ]
   },
-  "hash": "1vx5hd7"
+  "hash": "1oaa2p",
+  "timestamp": 1798866625445,
+  "userId": null
 }

@@ -11,7 +11,7 @@
   },
   "meta": {
     "type": "READMODEL",
-    "title": "ProjectRosterView (Delete Project)",
+    "title": "ProjectSettingsListView (Delete Project)",
     "fields": [
       {
         "name": "projectId",
@@ -49,10 +49,10 @@
     "linkedTo": null,
     "listElement": true,
     "changedAttributes": [
-      "meta.fields"
+      "meta.title"
     ]
   },
-  "hash": "12pqxwv",
-  "timestamp": 1798593251405,
+  "hash": "gmiww5",
+  "timestamp": 1798866625445,
   "userId": null
 }

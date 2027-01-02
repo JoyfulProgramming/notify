@@ -18,21 +18,21 @@
         "name": "shorthand",
         "type": "String",
         "example": "2M",
-        "mapping": "ProjectRosterView.shorthand",
+        "mapping": "ProjectSettingsListView.shorthand",
         "cardinality": "List"
       },
       {
         "name": "name",
         "type": "String",
         "example": "Mum",
-        "mapping": "ProjectRosterView.name",
+        "mapping": "ProjectSettingsListView.name",
         "cardinality": "List"
       },
       {
         "name": "colour",
         "type": "String",
         "example": "Green",
-        "mapping": "ProjectRosterView.colour",
+        "mapping": "ProjectSettingsListView.colour",
         "cardinality": "List"
       },
       {
@@ -56,7 +56,7 @@
       "meta.fields"
     ]
   },
-  "hash": "1dwownx",
-  "timestamp": 1798593251405,
+  "hash": "1t4oybb",
+  "timestamp": 1798866625445,
   "userId": null
 }

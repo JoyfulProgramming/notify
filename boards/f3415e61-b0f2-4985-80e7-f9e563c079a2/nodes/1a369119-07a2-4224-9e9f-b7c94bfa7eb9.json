@@ -44,14 +44,14 @@
         "name": "assignedProjectNumber",
         "type": "String",
         "example": "1W",
-        "mapping": "ProjectRosterView.number+shorthand (looked up by assignedProject), blank/dash for Unassigned",
+        "mapping": "ProjectSettingsListView.number+shorthand (looked up by assignedProject), blank/dash for Unassigned",
         "cardinality": "List"
       },
       {
         "name": "assignedProjectColour",
         "type": "String",
         "example": "Blue",
-        "mapping": "ProjectRosterView.colour (looked up by assignedProject)",
+        "mapping": "ProjectSettingsListView.colour (looked up by assignedProject)",
         "cardinality": "List"
       },
       {
@@ -147,7 +147,7 @@
       "meta.fields"
     ]
   },
-  "hash": "8ww9dy",
-  "timestamp": 1798682339709,
+  "hash": "1cs0w92",
+  "timestamp": 1798866625445,
   "userId": null
 }

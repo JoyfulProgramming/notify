@@ -13,7 +13,13 @@
     "type": "COMMAND",
     "title": "SelectNextProjectColour",
     "fields": [],
-    "description": "Fired when the user presses 'Next colour' on the Create Project screen. Takes no input — the handler reads the current selection (ProjectColourSelectionView, or the auto-suggested default if none yet), ProjectColourPaletteView, and ProjectRosterView.colour (already-used colours) to compute the next value."
+    "linkedTo": null,
+    "description": "Fired when the user presses 'Next colour' on the Create Project screen. Takes no input — the handler reads the current selection (ProjectColourSelectionView, or the auto-suggested default if none yet), ProjectColourPaletteView, and ProjectSettingsListView.colour (already-used colours) to compute the next value.",
+    "changedAttributes": [
+      "meta.description"
+    ]
   },
-  "hash": "6ysqc3"
+  "hash": "2e4e5q",
+  "timestamp": 1798866625445,
+  "userId": null
 }
