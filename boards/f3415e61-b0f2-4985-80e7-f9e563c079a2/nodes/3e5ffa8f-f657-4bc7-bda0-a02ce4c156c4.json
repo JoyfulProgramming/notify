@@ -11,7 +11,7 @@
   },
   "meta": {
     "type": "READMODEL",
-    "title": "ProjectRosterView (Create Project)",
+    "title": "ProjectSettingsListView (Create Project)",
     "fields": [
       {
         "name": "projectId",
@@ -62,10 +62,10 @@
     "todoListElement": false,
     "createsAggregate": false,
     "changedAttributes": [
-      "meta.fields"
+      "meta.title"
     ]
   },
-  "hash": "1l4lzld",
-  "timestamp": 1798593251405,
+  "hash": "dfp3bv",
+  "timestamp": 1798866625445,
   "userId": null
 }

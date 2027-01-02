@@ -2,9 +2,7 @@
   "id": "b365b59c-9ebe-4d51-bd2f-34af3c7cc28a",
   "type": "html_screen",
   "parentId": "bb4f520b-d356-44cb-beff-86a59e23d021",
-  "data": {
-    "backgroundColor": "#ffffff"
-  },
+  "data": {},
   "meta": {
     "type": "HTML_SCREEN",
     "pages": [
@@ -44,7 +42,7 @@
         "name": "usedColours",
         "type": "String",
         "example": "Blue, Green",
-        "mapping": "ProjectRosterView.colour",
+        "mapping": "ProjectSettingsListView.colour",
         "cardinality": "List"
       },
       {
@@ -54,7 +52,14 @@
         "mapping": "derived:previewShorthand(name)",
         "cardinality": "Single"
       }
+    ],
+    "linkedTo": null,
+    "backgroundColor": "#ffffff",
+    "changedAttributes": [
+      "meta.fields"
     ]
   },
-  "hash": "1or3caa"
+  "hash": "1nm8nvt",
+  "timestamp": 1798866625445,
+  "userId": null
 }

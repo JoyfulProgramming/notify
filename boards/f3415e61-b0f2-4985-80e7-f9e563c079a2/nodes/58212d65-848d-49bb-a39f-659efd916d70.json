@@ -34,14 +34,14 @@
         "name": "assignedProjectNumber",
         "type": "String",
         "example": "1W",
-        "mapping": "ProjectRosterView.number+shorthand (looked up by assignedProject), blank/dash for Unassigned, or a 'Mixed' badge when the contact's signals span more than one project",
+        "mapping": "ProjectSettingsListView.number+shorthand (looked up by assignedProject), blank/dash for Unassigned, or a 'Mixed' badge when the contact's signals span more than one project",
         "cardinality": "List"
       },
       {
         "name": "assignedProjectColour",
         "type": "String",
         "example": "Blue",
-        "mapping": "ProjectRosterView.colour (looked up by assignedProject), or a neutral grey 'Mixed' badge colour when spanning more than one project",
+        "mapping": "ProjectSettingsListView.colour (looked up by assignedProject), or a neutral grey 'Mixed' badge colour when spanning more than one project",
         "cardinality": "List"
       },
       {
@@ -124,7 +124,7 @@
       "meta.fields"
     ]
   },
-  "hash": "79omq0",
-  "timestamp": 1798682339709,
+  "hash": "1d34dag",
+  "timestamp": 1798866625445,
   "userId": null
 }

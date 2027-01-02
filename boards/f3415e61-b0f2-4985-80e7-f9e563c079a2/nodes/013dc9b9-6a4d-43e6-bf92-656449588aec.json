@@ -9,13 +9,19 @@
   "data": {
     "type": "SLICE_BORDER",
     "colId": "1cd5ba72-27a8-4446-8351-41fced3269c7",
-    "title": "ProjectRosterView"
+    "title": "ProjectSettingsListView"
   },
   "meta": {
     "type": "SLICE_BORDER",
     "colId": "1cd5ba72-27a8-4446-8351-41fced3269c7",
-    "title": "ProjectRosterView (Delete Project)",
-    "linkedTo": null
+    "title": "ProjectSettingsListView (Delete Project)",
+    "linkedTo": null,
+    "changedAttributes": [
+      "meta.title",
+      "data.title"
+    ]
   },
-  "hash": "7lrnqn"
+  "hash": "10ss8at",
+  "timestamp": 1798866625445,
+  "userId": null
 }

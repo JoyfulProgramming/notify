@@ -27,7 +27,7 @@
         "name": "assignedProjectNumber",
         "type": "String",
         "example": "2M",
-        "mapping": "ProjectRosterView.number+shorthand (looked up by assignedProject), blank/dash for Unassigned",
+        "mapping": "ProjectSettingsListView.number+shorthand (looked up by assignedProject), blank/dash for Unassigned",
         "cardinality": "List"
       },
       {
@@ -58,13 +58,10 @@
     ],
     "description": "Page 1: result of confirming the By Contact assignment (Mike and Kathleen to 2M Mum). Both of Mike's signals and Kathleen's signal now show the 2M badge. Nothing is ticked, so Archive and Assign are disabled. Page 2: the user has ticked only Bobby Willis's signal, which starts the By Group part of the walkthrough. Archive and Assign are active.",
     "changedAttributes": [
-      "meta.pages",
-      "meta.fields",
-      "meta.title",
-      "meta.description"
+      "meta.fields"
     ]
   },
-  "hash": "1ba2dfv",
-  "timestamp": 1798683671021,
+  "hash": "jgryn5",
+  "timestamp": 1798866625445,
   "userId": null
 }

@@ -9,9 +9,6 @@
     "type": "SCENARIO",
     "title": "",
     "linkedTo": null,
-    "changedAttributes": [
-      "meta.givenWhenThenScenario"
-    ],
     "givenWhenThenScenario": {
       "scenarios": [
         {
@@ -20,12 +17,12 @@
             {
               "id": "5585badb-6ab6-4e54-8f44-1310a0aca80e",
               "type": "READMODEL",
-              "title": "ProjectRosterView"
+              "title": "ProjectSettingsListView (Delete Project)"
             }
           ],
           "when": [],
           "given": [],
-          "title": "Roster is empty before any project is created",
+          "title": "List is empty before any project is created",
           "examples": [],
           "expectEmptyList": true
         },
@@ -35,7 +32,7 @@
             {
               "id": "5585badb-6ab6-4e54-8f44-1310a0aca80e",
               "type": "READMODEL",
-              "title": "ProjectRosterView"
+              "title": "ProjectSettingsListView (Delete Project)"
             }
           ],
           "when": [],
@@ -87,7 +84,7 @@
               ]
             }
           ],
-          "title": "Roster shows created projects to choose from before deleting one",
+          "title": "List shows created projects to choose from before deleting one",
           "examples": [
             {
               "name": "Work",
@@ -109,7 +106,7 @@
             {
               "id": "5585badb-6ab6-4e54-8f44-1310a0aca80e",
               "type": "READMODEL",
-              "title": "ProjectRosterView"
+              "title": "ProjectSettingsListView (Delete Project)"
             }
           ],
           "when": [],
@@ -180,7 +177,7 @@
               ]
             }
           ],
-          "title": "Roster no longer shows a project once it is deleted",
+          "title": "List no longer shows a project once it is deleted",
           "examples": [
             {
               "name": "Work",
@@ -193,7 +190,7 @@
       ]
     }
   },
-  "hash": "24e69d",
-  "timestamp": 1798593251405,
+  "hash": "btbrzt",
+  "timestamp": 1798866625445,
   "userId": null
 }

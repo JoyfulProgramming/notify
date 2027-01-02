@@ -12,9 +12,6 @@
     "title": "",
     "version": 12,
     "linkedTo": null,
-    "changedAttributes": [
-      "meta.givenWhenThenScenario"
-    ],
     "givenWhenThenScenario": {
       "scenarios": [
         {
@@ -23,12 +20,12 @@
             {
               "id": "3e5ffa8f-f657-4bc7-bda0-a02ce4c156c4",
               "type": "READMODEL",
-              "title": "ProjectRosterView"
+              "title": "ProjectSettingsListView (Create Project)"
             }
           ],
           "when": [],
           "given": [],
-          "title": "Roster is empty before any project is created",
+          "title": "List is empty before any project is created",
           "examples": [],
           "expectEmptyList": true
         },
@@ -38,7 +35,7 @@
             {
               "id": "3e5ffa8f-f657-4bc7-bda0-a02ce4c156c4",
               "type": "READMODEL",
-              "title": "ProjectRosterView"
+              "title": "ProjectSettingsListView (Create Project)"
             }
           ],
           "when": [],
@@ -98,7 +95,7 @@
               ]
             }
           ],
-          "title": "Roster shows the projects created so far",
+          "title": "List shows the projects created so far",
           "examples": [
             {
               "name": "Work",
@@ -122,7 +119,7 @@
             {
               "id": "3e5ffa8f-f657-4bc7-bda0-a02ce4c156c4",
               "type": "READMODEL",
-              "title": "ProjectRosterView"
+              "title": "ProjectSettingsListView (Create Project)"
             }
           ],
           "when": [],
@@ -290,7 +287,7 @@
               ]
             }
           ],
-          "title": "Roster shows all 6 projects once the 6th is created",
+          "title": "List shows all 6 projects once the 6th is created",
           "examples": [
             {
               "name": "Work",
@@ -521,7 +518,7 @@
             {
               "id": "3e5ffa8f-f657-4bc7-bda0-a02ce4c156c4",
               "type": "READMODEL",
-              "title": "ProjectRosterView"
+              "title": "ProjectSettingsListView (Create Project)"
             }
           ],
           "when": [],
@@ -600,7 +597,7 @@
               ]
             }
           ],
-          "title": "Roster no longer shows a project once it is deleted",
+          "title": "List no longer shows a project once it is deleted",
           "examples": [
             {
               "name": "Work",
@@ -614,7 +611,7 @@
       ]
     }
   },
-  "hash": "1qkxhmo",
-  "timestamp": 1798593251405,
+  "hash": "8w7u8w",
+  "timestamp": 1798866625445,
   "userId": null
 }
