@@ -2,7 +2,8 @@
 # Installed via: git config core.hooksPath .githooks (run once per clone).
 #
 # Deterministically builds notify-local on every push (bin/build — a failed
-# build blocks the push), and for pushes that move refs/heads/main, uploads
+# build blocks the push). Publishing is currently off (see below); when it is
+# on, for pushes that move refs/heads/main, uploads
 # the linux/amd64 artifact to a GitHub Release tagged with the commit SHA.
 # .github/workflows/deploy.yml downloads that release asset instead of
 # compiling anything, so CI deploys are just a download + copy + restart.
@@ -28,6 +29,12 @@ while read -r local_ref local_sha remote_ref _remote_sha; do
 done
 
 [[ -n "$main_sha" ]] || exit 0
+
+# Deployment is off: the Deploy workflow is disabled on GitHub, so there is
+# nothing to download a release. To turn it back on, run
+# `gh workflow enable deploy.yml` and delete this block.
+echo "pre-push: deployment is off, skipping release"
+exit 0
 
 if ! command -v gh >/dev/null 2>&1; then
   echo "pre-push: gh CLI is required to publish the deploy artifact (brew install gh)" >&2
