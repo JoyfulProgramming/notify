@@ -5,7 +5,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "bash bin/check-specs"
+            "command": "cd \"$CLAUDE_PROJECT_DIR\" && bash bin/check-specs"
           }
         ]
       }
